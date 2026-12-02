@@ -936,3 +936,73 @@ salamandra
 tokenizer
 embedding
 quantisation
+
+# ------------------------------------------ registre religieux et invocations
+# Ajoutés le 2026-12-02, captures à l'appui : « bismillah on y va » recevait
+# « Basmallah », « Bilan », « Billet », « Bilal », « Bischwiller ». Le mot est
+# dans le corpus — dix occurrences à l'échelle du pack — mais le PLANCHER DES
+# MIETTES de `build_fr_permissif` est à douze, et il tombe juste dessous.
+#
+# Descendre ce plancher a été mesuré avant d'y renoncer : la bande 8–11
+# occurrences absente du pack compte 22 148 formes, et l'échantillon en est à
+# l'écrasante majorité du polonais (« polska », « polski »), de l'allemand
+# (« eigenen »), du tchèque (« vltavou »), des noms propres (« comboni »,
+# « tonino », « nadhir »), des sigles (« qml », « e-sidoc », « usbg », « rfds »)
+# et des élisions recollées (« dexécuter », « lopéra », « quaucun »). Les
+# nommer ici coûte dix-huit lignes ; baisser le plancher coûterait vingt-deux
+# mille entrées de bruit, dont le correcteur se servirait pour proposer.
+#
+# Ces formules sont d'un usage parfaitement courant en français de France, et
+# elles s'écrivent de plusieurs façons : les graphies concurrentes sont toutes
+# là, puisque c'est l'utilisateur qui choisit la sienne.
+bismillah
+bismillahi
+inshallah
+incha'Allah
+machallah
+mashallah
+masha'Allah
+machaallah
+hamdoullah
+hamdoulah
+hamdoulillah
+alhamdoulillah
+barakallah
+barakAllah
+wallahi
+starfoullah
+astaghfirullah
+subhanallah
+soubhanallah
+doua
+sadaqa
+haram
+mabrouk
+hamdoullilah
+
+# ------------------------------------------------ argot que le corpus ignore
+# Même journée, même capture : « quel baltrous celui-là » proposait
+# « bal trous », « Baliros », « Balthus », « baroeul », « Bagnols ». Celui-là
+# n'est PAS dans le corpus — zéro occurrence sur 1,5 Gc — et aucun réglage de
+# plancher ne l'y mettra : c'est de l'argot régional et récent, que le web
+# n'écrit pas. Une liste nommée est le seul endroit où il puisse vivre, et
+# c'est précisément à ça qu'elle sert.
+baltrous
+bader
+bade
+bado
+gova
+hagra
+bedo
+charo
+tchoin
+srx
+mdrrr
+ptdrr
+cheh
+narvalo
+renoi
+babtou
+blédard
+blédarde
+starfullah

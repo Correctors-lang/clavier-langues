@@ -1,0 +1,12 @@
+{
+  "id": "sat",
+  "name": "ᱥᱟᱱᱛᱟᱲᱤ",
+  "locale": "sat-IN",
+  "version": 1,
+  "layout": "olck_sat.json",
+  "files": {
+    "words": "words.txt",
+    "typography": "typography.json",
+    "bigrams": "bigrams.txt"
+  }
+}

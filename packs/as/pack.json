@@ -1,0 +1,12 @@
+{
+  "id": "as",
+  "name": "অসমীয়া",
+  "locale": "as-IN",
+  "version": 1,
+  "layout": "beng_as.json",
+  "files": {
+    "words": "words.txt",
+    "typography": "typography.json",
+    "bigrams": "bigrams.txt"
+  }
+}

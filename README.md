@@ -1,6 +1,6 @@
 # Langues du clavier AZERTY
 
-919 packs de langue (dictionnaire, paires de mots, disposition, règles), téléchargés par le
+921 packs de langue (dictionnaire, paires de mots, disposition, règles), téléchargés par le
 clavier depuis ses réglages ou au moment de choisir une langue.
 
 - `packs/<id>/` : les fichiers de chaque pack, en texte.

@@ -5,12 +5,12 @@ sources ci-dessous, dont les licences demandent d'être citées :
 
 - FineWeb-2 (Hugging Face) — ODC-By 1.0 — https://huggingface.co/datasets/HuggingFaceFW/fineweb-2
   extrait d'octobre 2026
-  utilisé par : ab, abq, abt, ace, acf, acu, ada, ady, aeb-dz, aeb-ly, af, agg … (460 packs)
+  utilisé par : ab, abq, abt, ace, acf, acu, ada, ady, aeb-dz, aeb-ly, af, agg … (462 packs)
 - FineWeb (Hugging Face, anglais) — ODC-By 1.0 — https://huggingface.co/datasets/HuggingFaceFW/fineweb
   extrait d'octobre 2026
   utilisé par : en
 - HPLT 2.0 (cleaned) — CC0 — https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned
-  utilisé par : ace, ak, am, ar, ast, awa, ay, azb, ba, ban, bar, bg … (131 packs)
+  utilisé par : ace, ak, am, ar, as, ast, awa, ay, azb, ba, ban, bar … (133 packs)
 - Unicode CLDR — Unicode License v3 — https://cldr.unicode.org
   extrait le 15 octobre 2026
   utilisé par : interface
