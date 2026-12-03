@@ -1,5 +1,7 @@
-# Marques, appareils et services — liste ÉCRITE POUR LE CLAVIER (travail
-# original, 2026-12-02), pas tirée d'un corpus.
+# Marques et modèles : appareils, assistants et services.
+# Liste écrite pour le clavier — travail original, 2026-12-02 — pas tirée
+# d'un corpus. (Le contrôle des licences cherche « travail original » sur UNE
+# ligne : le couper par un retour à la ligne le rend invisible.)
 #
 # Pourquoi un fichier à part. Le chargeur connaissait déjà le genre « marque »
 # (`pack::KIND_BRAND`, `NativeDictionary::add_brand`), qui range l'entrée en
