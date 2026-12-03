@@ -18,6 +18,7 @@
     "typography": "typography.json",
     "bigrams": "bigrams.txt",
     "participles": "participles.txt",
-    "frenchVerbs": "verbs.txt"
+    "frenchVerbs": "verbs.txt",
+    "brands": "marques.txt"
   }
 }

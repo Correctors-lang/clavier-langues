@@ -1,0 +1,46 @@
+# Marques, appareils et services — liste ÉCRITE POUR LE CLAVIER (travail
+# original, 2026-12-02), pas tirée d'un corpus.
+#
+# Pourquoi un fichier à part. Le chargeur connaissait déjà le genre « marque »
+# (`pack::KIND_BRAND`, `NativeDictionary::add_brand`), qui range l'entrée en
+# NOM PROPRE CHOISI — celui que le correcteur traite à part, parce qu'il n'a
+# pas de fréquence de corpus à opposer aux mots communs. Mais aucun fichier ne
+# l'alimentait : le genre existait sans source. Il en a une.
+#
+# Demandé le 2026-12-02 : « faudra ajouter echo spot ». Le corpus ne peut pas
+# les donner — « alexa », « nest », « firestick » y sont à ZÉRO, et les noms
+# de produits naissent plus vite qu'un corpus ne se refait.
+#
+# Un nom par ligne, avec sa CAPITALE : c'est elle que le clavier proposera.
+# Un nom en DEUX MOTS s'écrit mot par mot (« Echo Spot » → « Echo », « Spot »),
+# le découpage ne gardant jamais l'espace à l'intérieur d'un jeton.
+
+# ---------------------------------------------------- assistants et enceintes
+Alexa
+Echo
+Siri
+Cortana
+HomePod
+Nest
+Sonos
+Bose
+Firestick
+Chromecast
+Roku
+Shield
+
+# ------------------------------------------------------ systèmes et matériels
+Android
+iPhone
+iPad
+iOS
+macOS
+Windows
+Linux
+Ubuntu
+Debian
+Fedora
+Raspberry
+Arduino
+Bluetooth
+Wifi
