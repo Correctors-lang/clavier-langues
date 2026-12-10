@@ -4,107 +4,107 @@
 # Le reste (dictionnaire, lexique, conjugaison, règles) est hérité
 # du pack « fr » — voir pack.json et tools/generateurs/build_fr_variants.py.
 # mot<TAB>fréquence
-AI	11973
+AI	11591
 AVS	30226
-LAMal	11973
+LAMal	11591
 action	30226
-bancomat	11973
-bobet	3007
-boguet	3007
-bricelet	3007
+bancomat	11591
+bobet	3000
+boguet	3000
+bricelet	3000
 caisse maladie	30226
 canton	30226
 cantonal	30226
-carnotzet	3007
-cheni	11973
+carnotzet	3000
+cheni	11591
 commune	30226
-conseiller fédéral	11973
+conseiller fédéral	11591
 cornet	30226
-cuchaule	3007
-cuissettes	3007
-cycle d'orientation	3007
-cédule	3007
+cuchaule	3000
+cuissettes	3000
+cycle d'orientation	3000
+cédule	3000
 déjeuner	30226
 dîner	30226
-encoubler	3007
-foehn	11973
+encoubler	3000
+foehn	11591
 fondue	30226
-fourre	11973
-föhn	11973
+fourre	11591
+föhn	11591
 gymnase	30226
 huitante	30226
-huitante et un	11973
-huitante-cinq	11973
-huitante-deux	11973
-huitante-huit	11973
-huitante-neuf	11973
-huitante-quatre	11973
-huitante-sept	11973
-huitante-six	11973
-huitante-trois	11973
-huitante-un	11973
+huitante et un	11591
+huitante-cinq	11591
+huitante-deux	11591
+huitante-huit	11591
+huitante-neuf	11591
+huitante-quatre	11591
+huitante-sept	11591
+huitante-six	11591
+huitante-trois	11591
+huitante-un	11591
 initiative	30226
-landsgemeinde	3007
+landsgemeinde	3000
 linge	30226
-malakoff	3007
+malakoff	3000
 maturité	30226
 natel	30226
 nonante	30226
-nonante et un	11973
-nonante-cinq	11973
-nonante-deux	11973
-nonante-huit	11973
-nonante-neuf	11973
-nonante-quatre	11973
-nonante-sept	11973
-nonante-six	11973
-nonante-trois	11973
-nonante-un	11973
-octante	3007
-panosse	11973
-panosser	3007
-papet	3007
-papier ménage	3007
-permis B	3007
-pive	3007
-postomat	3007
-poutze	3007
-poutzer	11973
+nonante et un	11591
+nonante-cinq	11591
+nonante-deux	11591
+nonante-huit	11591
+nonante-neuf	11591
+nonante-quatre	11591
+nonante-sept	11591
+nonante-six	11591
+nonante-trois	11591
+nonante-un	11591
+octante	3000
+panosse	11591
+panosser	3000
+papet	3000
+papier ménage	3000
+permis B	3000
+pive	3000
+postomat	3000
+poutze	3000
+poutzer	11591
 raclette	30226
-roesti	11973
-roiller	3007
-réclame	11973
+roesti	11591
+roiller	3000
+réclame	11591
 rösti	30226
-s'encoubler	3007
+s'encoubler	3000
 septante	30226
-septante et un	11973
-septante-cinq	11973
-septante-deux	11973
-septante-dix	3007
-septante-dix-huit	3007
-septante-dix-neuf	3007
-septante-dix-sept	3007
-septante-douze	3007
-septante-huit	11973
-septante-neuf	11973
-septante-onze	3007
-septante-quatorze	3007
-septante-quatre	11973
-septante-quinze	3007
-septante-seize	3007
-septante-sept	11973
-septante-six	11973
-septante-treize	3007
-septante-trois	11973
-septante-un	11973
-services	11973
+septante et un	11591
+septante-cinq	11591
+septante-deux	11591
+septante-dix	3000
+septante-dix-huit	3000
+septante-dix-neuf	3000
+septante-dix-sept	3000
+septante-douze	3000
+septante-huit	11591
+septante-neuf	11591
+septante-onze	3000
+septante-quatorze	3000
+septante-quatre	11591
+septante-quinze	3000
+septante-seize	3000
+septante-sept	11591
+septante-six	11591
+septante-treize	3000
+septante-trois	11591
+septante-un	11591
+services	11591
 souper	30226
-sérac	3007
-tablard	3007
-taillé aux greubons	3007
-taupinière	3007
-torrée	3007
-verrée	11973
-vin cuit	3007
+sérac	3000
+tablard	3000
+taillé aux greubons	3000
+taupinière	3000
+torrée	3000
+verrée	11591
+vin cuit	3000
 votation	30226
-witz	3007
+witz	3000

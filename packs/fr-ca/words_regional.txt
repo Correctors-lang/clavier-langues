@@ -4,113 +4,113 @@
 # Le reste (dictionnaire, lexique, conjugaison, règles) est hérité
 # du pack « fr » — voir pack.json et tools/generateurs/build_fr_variants.py.
 # mot<TAB>fréquence
-abreuvoir	11973
-achalandage	11973
-achalé	11973
+abreuvoir	11591
+achalandage	11591
+achalé	11591
 arrêt	30226
-aréna	11973
-astheure	3007
-atoca	3007
-badtripper	3007
-baladodiffusion	3007
-balayeuse	11973
-banc de neige	11973
+aréna	11591
+astheure	3000
+atoca	3000
+badtripper	3000
+baladodiffusion	3000
+balayeuse	11591
+banc de neige	11591
 barrer	30226
 bec	30226
-bibitte	3007
+bibitte	3000
 bienvenue	30226
 bleuet	30226
 blonde	30226
-blé d'Inde	11973
-breuvage	11973
-broue	11973
-cabane à sucre	11973
-calisse	3007
+blé d'Inde	11591
+breuvage	11591
+broue	11591
+cabane à sucre	11591
+calisse	3000
 canneberge	30226
 capoter	30226
 cellulaire	30226
 char	30226
 chialer	30226
 chum	30226
-clavardage	11973
-clavarder	11973
+clavardage	11591
+clavarder	11591
 courriel	30226
-crisse	11973
-croustilles	11973
-câline	3007
-câlisse	11973
+crisse	11591
+croustilles	11591
+câline	3000
+câlisse	11591
 cégep	30226
-cégépien	3007
-dispendieux	11973
-débarbouillette	11973
-débarrer	11973
+cégépien	3000
+dispendieux	11591
+débarbouillette	11591
+débarrer	11591
 déjeuner	30226
 dépanneur	30226
-dépanneuse	11973
+dépanneuse	11591
 dîner	30226
-efface	11973
-espadrilles	11973
-estie	3007
+efface	11591
+espadrilles	11591
+estie	3000
 fin de semaine	30226
-frencher	11973
-gosses	11973
-gougounes	3007
-grafigner	3007
-guedille	3007
-icitte	11973
+frencher	11591
+gosses	11591
+gougounes	3000
+grafigner	3000
+guedille	3000
+icitte	11591
 jaser	30226
-kétaine	3007
+kétaine	3000
 linge	30226
 liqueur	30226
-lousse	11973
-magané	11973
+lousse	11591
+magané	11591
 magasinage	30226
 magasiner	30226
-maringouin	11973
-matante	11973
-minou	11973
-mitaines	11973
-mononcle	11973
-motoneige	11973
+maringouin	11591
+matante	11591
+minou	11591
+mitaines	11591
+mononcle	11591
+motoneige	11591
 niaiser	30226
-niaiseux	11973
-ostie	11973
-pantoute	11973
+niaiseux	11591
+ostie	11591
+pantoute	11591
 party	30226
-patates pilées	3007
-patente	11973
-piastre	11973
-placoter	3007
+patates pilées	3000
+patente	11591
+piastre	11591
+placoter	3000
 plate	30226
 pogner	30226
-polyvalente	11973
-poudrerie	11973
-pourriel	11973
+polyvalente	11591
+poudrerie	11591
+pourriel	11591
 poutine	30226
-pâté chinois	11973
-quétaine	11973
+pâté chinois	11591
+quétaine	11591
 sacoche	30226
-sacrament	3007
-siffleux	3007
-simonac	3007
-sloche	3007
-slush	3007
-smoked meat	3007
+sacrament	3000
+siffleux	3000
+simonac	3000
+sloche	3000
+slush	3000
+smoked meat	3000
 souliers	30226
 souper	30226
 stationnement	30226
-tabagie	11973
-tabarnac	3007
-tabarnak	11973
+tabagie	11591
+tabarnac	3000
+tabarnak	11591
 tanné	30226
 tantôt	30226
-tire d'érable	3007
-toune	11973
-tourtière	11973
-traversier	11973
+tire d'érable	3000
+toune	11591
+tourtière	11591
+traversier	11591
 tuque	30226
 valise	30226
-viarge	3007
-vidanges	11973
+viarge	3000
+vidanges	11591
 écœurant	30226
-épluchette	3007
+épluchette	3000

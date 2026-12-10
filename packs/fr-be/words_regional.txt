@@ -4,96 +4,96 @@
 # Le reste (dictionnaire, lexique, conjugaison, règles) est hérité
 # du pack « fr » — voir pack.json et tools/generateurs/build_fr_variants.py.
 # mot<TAB>fréquence
-athénée	11973
-aubette	3007
-avaloir	3007
-babelutte	3007
-baraki	3007
+athénée	11591
+aubette	3000
+avaloir	3000
+babelutte	3000
+baraki	3000
 bic	30226
 bourgmestre	30226
-brol	11973
-carabistouille	3007
-caricole	3007
-chicon	11973
-chique	11973
-clignoteur	3007
+brol	11591
+carabistouille	3000
+caricole	3000
+chicon	11591
+chique	11591
+clignoteur	3000
 commune	30226
-cougnou	3007
-couque	11973
-crolle	3007
-crollé	3007
-dikkenek	3007
-drache	11973
-dracher	3007
+cougnou	3000
+couque	11591
+crolle	3000
+crollé	3000
+dikkenek	3000
+drache	11591
+dracher	3000
 déjeuner	30226
 dîner	30226
-essuie	11973
-farde	11973
-filet américain	3007
+essuie	11591
+farde	11591
+filet américain	3000
 gsm	30226
-humanités	11973
+humanités	11591
 kot	30226
-koter	3007
-kotteur	3007
-latte	11973
-loque	11973
-mallette	11973
+koter	3000
+kotteur	3000
+latte	11591
+loque	11591
+mallette	11591
 maïs	30226
-non peut-être	3007
+non peut-être	3000
 nonante	30226
-nonante et un	11973
-nonante-cinq	11973
-nonante-deux	11973
-nonante-huit	11973
-nonante-neuf	11973
-nonante-quatre	11973
-nonante-sept	11973
-nonante-six	11973
-nonante-trois	11973
-nonante-un	11973
-pain français	3007
-pistolet	11973
-pour une fois	3007
+nonante et un	11591
+nonante-cinq	11591
+nonante-deux	11591
+nonante-huit	11591
+nonante-neuf	11591
+nonante-quatre	11591
+nonante-sept	11591
+nonante-six	11591
+nonante-trois	11591
+nonante-un	11591
+pain français	3000
+pistolet	11591
+pour une fois	3000
 praline	30226
-précompte	11973
-ramasette	3007
-rhétorique	11973
-régendat	3007
+précompte	11591
+ramasette	3000
+rhétorique	11591
+régendat	3000
 sacoche	30226
 savoir	30226
 secondaire	30226
 septante	30226
-septante et un	11973
-septante-cinq	11973
-septante-deux	11973
-septante-dix	3007
-septante-dix-huit	3007
-septante-dix-neuf	3007
-septante-dix-sept	3007
-septante-douze	3007
-septante-huit	11973
-septante-neuf	11973
-septante-onze	3007
-septante-quatorze	3007
-septante-quatre	11973
-septante-quinze	3007
-septante-seize	3007
-septante-sept	11973
-septante-six	11973
-septante-treize	3007
-septante-trois	11973
-septante-un	11973
+septante et un	11591
+septante-cinq	11591
+septante-deux	11591
+septante-dix	3000
+septante-dix-huit	3000
+septante-dix-neuf	3000
+septante-dix-sept	3000
+septante-douze	3000
+septante-huit	11591
+septante-neuf	11591
+septante-onze	3000
+septante-quatorze	3000
+septante-quatre	11591
+septante-quinze	3000
+septante-seize	3000
+septante-sept	11591
+septante-six	11591
+septante-treize	3000
+septante-trois	11591
+septante-un	11591
 souper	30226
 spéculoos	30226
-stoemp	3007
-syndic	3007
+stoemp	3000
+syndic	3000
 tartine	30226
-tirette	11973
-une fois	11973
-unif	11973
-zwanze	3007
-zwanzer	3007
-à tantôt	11973
-ça va savoir	3007
+tirette	11591
+une fois	11591
+unif	11591
+zwanze	3000
+zwanzer	3000
+à tantôt	11591
+ça va savoir	3000
 échevin	30226
-échevinat	3007
+échevinat	3000
