@@ -935,3 +935,17 @@ Rocca di Papa
 Rocca
 Papa
 Montichiari
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Africa
+Asia
+Europa
+Oceania
+Antartide
+Americhe
+Nord America
+America del Sud
+America Centrale
+Nordafrica
+Asia occidentale
+America

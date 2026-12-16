@@ -496,3 +496,16 @@ Ransiki
 Paropo
 Tongging
 Leuwiliang
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Asia
+Eropa
+Oseania
+Antarktika
+Amerika
+Amerika Utara
+Amerika Selatan
+Amerika Tengah
+Afrika Bagian Utara
+Asia Bagian Barat

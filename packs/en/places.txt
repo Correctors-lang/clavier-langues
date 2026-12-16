@@ -3754,3 +3754,17 @@ Gloversville
 Hereford
 Eggertsville
 Dumas
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Africa
+Asia
+Europe
+Oceania
+Antarctica
+Americas
+North America
+South America
+Central America
+Northern Africa
+Western Asia
+America

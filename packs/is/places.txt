@@ -8,3 +8,16 @@ Hafnarfjörður
 Reykjanesbær
 Akureyri
 Keflavík
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afríka
+Asía
+Evrópa
+Eyjaálfa
+Suðurskautslandið
+Ameríka
+Norður-Ameríka
+Suður-Ameríka
+Mið-Ameríka
+Norður-Afríka
+Vestur-Asía

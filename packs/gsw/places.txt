@@ -115,3 +115,15 @@ Seen (Kreis 3)
 Seen
 Adliswil
 Schwyz
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Aasie
+Euroopa
+Ozeaanie
+Antarktis
+Nordameerika
+Süüdameerika
+Mittelameerika
+Nordafrika
+Weschtaasie

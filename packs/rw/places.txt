@@ -1,0 +1,12 @@
+# Continents et grandes régions, d'après Wikidata (libellés, CC0), posés par
+# tools/generateurs/continents.py. Aucun pack n'en portait : le
+# correcteur, faute de « Afrique », proposait « Affrique » — un morceau
+# de la commune Saint-Affrique-les-Montagnes.
+Afurika
+Aziya
+Burayi
+Oseyaniya
+Antarigitika
+Amerika
+Amerika ya Ruguru
+Amerika y’Epfo

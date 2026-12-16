@@ -1318,3 +1318,12 @@ Brackenheim
 Künzelsau
 Trossingen
 Weißwasser
+
+# ---- Continents (Wikidata (libellés, CC0))
+Afrika
+Asien
+Eiropa
+Antarktika
+Amerika
+Noadamerika
+Siidamerika

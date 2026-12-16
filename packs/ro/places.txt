@@ -178,3 +178,17 @@ Zimnicea
 Adjud
 Cisnădie
 Găești
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Africa
+Asia
+Europa
+Oceania
+Antarctica
+Americi
+America de Nord
+America de Sud
+America Centrală
+Africa Septentrională
+Asia Occidentală
+America

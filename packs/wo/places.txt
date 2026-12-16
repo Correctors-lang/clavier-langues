@@ -100,3 +100,16 @@ Village
 Kbombole
 Kanel
 Thilogne
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Africa
+Asia
+Europe
+Oseani
+Antarktik
+Amerika
+North America
+Amerique du Sud
+Amerique Centrale
+Afrique du Nord
+Asie sowwu jàng

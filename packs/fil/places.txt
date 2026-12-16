@@ -634,3 +634,16 @@ Dologon
 Domalanoan
 Ramos
 Babo-Pangulo
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Africa
+Asya
+Europe
+Oceania
+Antarctica
+Americas
+Hilagang Amerika
+Timog Amerika
+Gitnang Amerika
+Hilagang Africa
+Kanlurang Asya

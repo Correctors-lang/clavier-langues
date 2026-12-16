@@ -74,3 +74,16 @@ Middelfart
 Kalundborg
 Tilst
 Virum
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Asien
+Europa
+Oceanien
+Antarktis
+Nordamerika
+Sydamerika
+Mellemamerika
+Nordafrika
+Vestasien
+Amerika

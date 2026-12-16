@@ -271,3 +271,17 @@ Alfena
 Tavira
 Torres Novas
 Novas
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+África
+Ásia
+Europa
+Oceania
+Antártida
+Américas
+América do Norte
+América do Sul
+América Central
+África Setentrional
+Ásia Ocidental
+América

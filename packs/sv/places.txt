@@ -120,3 +120,17 @@ Ljungby
 Staffanstorp
 Ludvika
 Kinna
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Asien
+Europa
+Oceanien
+Antarktis
+Nord- och Sydamerika
+Nordamerika
+Sydamerika
+Centralamerika
+Nordafrika
+Västasien
+Amerika

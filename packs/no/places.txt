@@ -45,3 +45,16 @@ Kongsberg
 Gjøvik
 Stjørdalshalsen
 Alta
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Asia
+Europa
+Oseania
+Antarktis
+Amerika
+Nord-Amerika
+Sør-Amerika
+Mellom-Amerika
+Nord-Afrika
+Vest-Asia

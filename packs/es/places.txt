@@ -1099,3 +1099,16 @@ Cehegín
 Béjar
 Campo de Criptana
 Criptana
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+África
+Asia
+Europa
+Oceanía
+Antártida
+América
+América del Norte
+Sudamérica
+Centroamérica
+África septentrional
+Asia occidental

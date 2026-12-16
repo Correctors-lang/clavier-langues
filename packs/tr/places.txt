@@ -436,3 +436,16 @@ Bigadiç
 Taşucu
 Kocaali
 Espiye
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Asya
+Avrupa
+Okyanusya
+Antarktika
+Amerika
+Kuzey Amerika
+Güney Amerika
+Orta Amerika
+Kuzey Afrika
+Batı Asya

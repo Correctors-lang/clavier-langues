@@ -384,3 +384,16 @@ Thomas Magena home
 Thomas
 Magena
 home
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Asia
+Ulaya
+Oceania
+Antaktiki
+Amerika
+Amerika Kaskazini
+Amerika Kusini
+Amerika ya Kati
+Afrika ya Kaskazini
+Asia ya Magharibi

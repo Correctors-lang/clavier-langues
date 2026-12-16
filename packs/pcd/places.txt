@@ -1,0 +1,13 @@
+# Continents et grandes régions, d'après Wikidata (libellés, CC0), posés par
+# tools/generateurs/continents.py. Aucun pack n'en portait : le
+# correcteur, faute de « Afrique », proposait « Affrique » — un morceau
+# de la commune Saint-Affrique-les-Montagnes.
+Afrike
+Asie
+Urope
+Ochéanie
+Intarktike
+Anmérikes
+Anmérike du Nord
+Anmérike du Sud
+Anmérike chintrale

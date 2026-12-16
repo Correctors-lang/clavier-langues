@@ -176,3 +176,16 @@ Horní Měcholupy
 Horní
 Měcholupy
 Poděbrady
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Asie
+Evropa
+Oceánie
+Antarktida
+Amerika
+Severní Amerika
+Jižní Amerika
+Střední Amerika
+severní Afrika
+západní Asie

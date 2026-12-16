@@ -1,0 +1,15 @@
+# Continents et grandes régions, d'après Unicode CLDR (licence Unicode), posés par
+# tools/generateurs/continents.py. Aucun pack n'en portait : le
+# correcteur, faute de « Afrique », proposait « Affrique » — un morceau
+# de la commune Saint-Affrique-les-Montagnes.
+अफ्रिका
+एशिया
+युरोप
+ओसनिया
+अन्टारटिका
+अमेरिकास
+उत्तर अमेरिका
+दक्षिण अमेरिका
+केन्द्रीय अमेरिका
+उत्तरी अफ्रिका
+पश्चिमी एशिया

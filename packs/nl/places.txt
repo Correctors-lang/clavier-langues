@@ -280,3 +280,16 @@ Boskoop
 Bennekom
 Julianadorp
 Badhoevedorp
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Azië
+Europa
+Oceanië
+Antarctica
+Amerika
+Noord-Amerika
+Zuid-Amerika
+Midden-Amerika
+Noord-Afrika
+West-Azië

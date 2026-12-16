@@ -1521,3 +1521,17 @@ Chợ Lớn
 Chợ
 Lớn
 Wenchang
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrique
+Asie
+Europe
+Océanie
+Antarctique
+Amériques
+Amérique du Nord
+Amérique du Sud
+Amérique centrale
+Afrique septentrionale
+Asie de l’Ouest
+Amérique

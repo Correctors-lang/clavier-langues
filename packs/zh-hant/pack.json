@@ -8,6 +8,7 @@
     "words": "words.txt",
     "readings": "readings.txt",
     "typography": "typography.json",
-    "bigrams": "bigrams.txt"
+    "bigrams": "bigrams.txt",
+    "places": "places.txt"
   }
 }

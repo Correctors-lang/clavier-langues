@@ -1318,3 +1318,16 @@ Brackenheim
 Künzelsau
 Trossingen
 Weißwasser
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Asien
+Europa
+Ozeanien
+Antarktis
+Amerika
+Nordamerika
+Südamerika
+Mittelamerika
+Nordafrika
+Westasien

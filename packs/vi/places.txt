@@ -597,3 +597,16 @@ Ea T’ling
 T’ling
 Bà Nà
 Phú Lộc
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Châu Phi
+Châu Á
+Châu Âu
+Châu Đại Dương
+Nam Cực
+Châu Mỹ
+Bắc Mỹ
+Nam Mỹ
+Trung Mỹ
+Bắc Phi
+Tây Á

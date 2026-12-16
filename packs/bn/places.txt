@@ -99,3 +99,16 @@ Ayla Patakata
 Ayla
 Patakata
 Natona
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+আফ্রিকা
+এশিয়া
+ইউরোপ
+ওশিয়ানিয়া
+অ্যান্টার্কটিকা
+আমেরিকা
+উত্তর আমেরিকা
+দক্ষিণ আমেরিকা
+মধ্য আমেরিকা
+উত্তর আফ্রিকা
+পশ্চিম এশিয়া

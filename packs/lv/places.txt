@@ -17,3 +17,16 @@ Salaspils
 Dārzciems
 Tukums
 Cēsis
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Āfrika
+Āzija
+Eiropa
+Okeānija
+Antarktika
+Amerika
+Ziemeļamerika
+Dienvidamerika
+Centrālamerika
+Ziemeļāfrika
+Rietumāzija

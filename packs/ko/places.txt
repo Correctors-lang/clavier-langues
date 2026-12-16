@@ -104,3 +104,16 @@ Yŏngwŏl
 화천군
 주문진
 Pŏlgyo
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+아프리카
+아시아
+유럽
+오세아니아
+남극 대륙
+아메리카 대륙
+북아메리카
+남아메리카
+중앙 아메리카
+북부 아프리카
+서아시아

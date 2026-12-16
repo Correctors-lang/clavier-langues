@@ -17,3 +17,16 @@ Kristiine
 Pirita
 Viljandi
 Maardu
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Aafrika
+Aasia
+Euroopa
+Okeaania
+Antarktika
+Ameerika
+Põhja-Ameerika
+Lõuna-Ameerika
+Kesk-Ameerika
+Põhja-Aafrika
+Lääne-Aasia

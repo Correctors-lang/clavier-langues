@@ -778,3 +778,16 @@ Louvre
 Porte Saint-Denis
 Brignoles
 Avon
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Azia
+Europa
+Oseania
+Antarktika
+Amerikaoù
+Norzhamerika
+Suamerika
+Kreizamerika
+Afrika an Norzh
+Azia ar Cʼhornôg

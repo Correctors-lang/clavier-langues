@@ -462,3 +462,16 @@ Głowno
 Ząbkowice Śląskie
 Ząbkowice
 Kartuzy
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afryka
+Azja
+Europa
+Oceania
+Antarktyda
+Ameryka
+Ameryka Północna
+Ameryka Południowa
+Ameryka Środkowa
+Afryka Północna
+Azja Zachodnia

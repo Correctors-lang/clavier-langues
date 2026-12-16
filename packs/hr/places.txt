@@ -32,3 +32,17 @@ Samobor
 Požega
 Čakovec
 Liberpolis
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Azija
+Europa
+Oceanija
+Antarktika
+Amerike
+Sjevernoamerički kontinent
+Južna Amerika
+Centralna Amerika
+Sjeverna Afrika
+Zapadna Azija
+Amerika

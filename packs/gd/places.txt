@@ -1059,3 +1059,15 @@ Newport Pagnell
 Pagnell
 Tottenham Hale
 Larkhall
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afraga
+Àisia
+An Roinn-Eòrpa
+An Antartaig
+An Dà Aimeireaga
+Aimeireaga a Tuath
+Aimeireaga a Deas
+Meadhan Aimeireaga
+Afraga a Tuath
+Àisia an Iar

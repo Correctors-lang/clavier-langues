@@ -105,3 +105,16 @@ Loimaa
 Viikki
 Kontiolahti
 Kauhava
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrikka
+Aasia
+Eurooppa
+Oseania
+Antarktis
+Amerikka
+Pohjois-Amerikka
+Etelä-Amerikka
+Väli-Amerikka
+Pohjois-Afrikka
+Länsi-Aasia

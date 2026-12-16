@@ -41,3 +41,16 @@ Visaginas
 Kretinga
 Gargždai
 Radviliskis
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+Afrika
+Azija
+Europa
+Okeanija
+Antarktida
+Amerika
+Šiaurės Amerika
+Pietų Amerika
+Centrinė Amerika
+Šiaurės Afrika
+Vakarų Azija

@@ -54,3 +54,16 @@ Tullamore
 Leixlip
 Donaghmede
 Lucan
+
+# ---- Continents (Unicode CLDR (licence Unicode))
+an Afraic
+an Áise
+an Eoraip
+an Aigéine
+Antartaice
+Críocha Mheiriceá
+Meiriceá Thuaidh
+Meiriceá Theas
+Meiriceá Láir
+Tuaisceart na hAfraice
+Iarthar na hÁise
