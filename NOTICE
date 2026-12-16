@@ -13,7 +13,7 @@ sources ci-dessous, dont les licences demandent d'être citées :
   utilisé par : ace, ak, am, ar, as, ast, awa, ay, azb, ba, ban, bar … (133 packs)
 - Unicode CLDR — Unicode License v3 — https://cldr.unicode.org
   extrait le 15 octobre 2026
-  utilisé par : interface
+  utilisé par : af, ak, am, as, ast, az, ba, be, brx, bs, ce, ceb … (91 packs)
 - Unicode emoji (UTS #51) — Unicode License v3 — https://unicode.org/Public/emoji/
   extrait le 15 octobre 2026
   utilisé par : interface
@@ -35,6 +35,8 @@ sources ci-dessous, dont les licences demandent d'être citées :
 - GeoNames — CC BY 4.0 — https://www.geonames.org
   extrait le 15 octobre 2026
   utilisé par : ar, bar, bg, bn, br, ca, ckb, cs, da, de, el, en … (49 packs)
+- Wikidata (libellés) — CC0 — https://www.wikidata.org
+  utilisé par : ab, ace, ady, an, av, awa, ay, azb, ban, bbc, bcl, bho … (121 packs)
 - AnCora (Universal Dependencies) — CC BY 4.0 — https://github.com/UniversalDependencies/UD_Spanish-AnCora
   extrait le 15 octobre 2026
   utilisé par : ca, es

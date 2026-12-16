@@ -56,7 +56,7 @@ qui GARDENT la licence d'origine (voir `REUSE.toml` et `LICENSES/`).
 - Licence conservée : `Unicode-3.0`
 - Repris : le nom de chaque langue dans chaque langue
 - Modifié : réduit aux langues du clavier, une ligne par couple
-- Packs : interface
+- Packs : af, ak, am, as, ast, az, ba, be, brx, bs, ce, ceb, chr, cv, cy, dsb, dz, ee, fa, fo …
 
 ### Unicode emoji (UTS #51)
 - Origine : https://unicode.org/Public/emoji/ — Unicode, Inc.
