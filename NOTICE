@@ -37,6 +37,8 @@ sources ci-dessous, dont les licences demandent d'être citées :
   utilisé par : ar, bar, bg, bn, br, ca, ckb, cs, da, de, el, en … (49 packs)
 - Wikidata (libellés) — CC0 — https://www.wikidata.org
   utilisé par : ab, ace, ady, an, av, awa, ay, azb, ban, bbc, bcl, bho … (121 packs)
+- awras/algerian-darija-dictionary-v1 — CC BY 4.0 — https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1
+  utilisé par : ar-dz
 - AnCora (Universal Dependencies) — CC BY 4.0 — https://github.com/UniversalDependencies/UD_Spanish-AnCora
   extrait le 15 octobre 2026
   utilisé par : ca, es
