@@ -36,7 +36,13 @@ sources ci-dessous, dont les licences demandent d'être citées :
   extrait le 15 octobre 2026
   utilisé par : ar, bar, bg, bn, br, ca, ckb, cs, da, de, el, en … (49 packs)
 - Wikidata (libellés) — CC0 — https://www.wikidata.org
-  utilisé par : ab, ace, ady, an, av, awa, ay, azb, ban, bbc, bcl, bho … (121 packs)
+  utilisé par : ab, ace, ady, an, av, awa, ay, azb, ban, bbc, bcl, bho … (122 packs)
+- bourbouh/moroccan-darija-youtube-subtitles — CC BY 4.0 — https://huggingface.co/datasets/bourbouh/moroccan-darija-youtube-subtitles
+  utilisé par : ar-ma
+- Syrinesmati/tunisian-dialect-corpus — Apache-2.0 — https://huggingface.co/datasets/Syrinesmati/tunisian-dialect-corpus
+  utilisé par : ar-ly, ar-tn
+- HeshamHaroon/saudi-dialect-conversations — Apache-2.0 — https://huggingface.co/datasets/HeshamHaroon/saudi-dialect-conversations
+  utilisé par : ar-ae, ar-bh, ar-kw, ar-om, ar-qa, ar-sa, ar-ye
 - awras/algerian-darija-dictionary-v1 — CC BY 4.0 — https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1
   utilisé par : ar-dz
 - AnCora (Universal Dependencies) — CC BY 4.0 — https://github.com/UniversalDependencies/UD_Spanish-AnCora

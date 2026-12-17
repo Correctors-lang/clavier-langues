@@ -7,6 +7,7 @@
   "inherits": "ar",
   "files": {
     "regionalWords": "words_regional.txt",
-    "regionalBigrams": "bigrams_regional.txt"
+    "regionalBigrams": "bigrams_regional.txt",
+    "dialectWords": "words_darja.txt"
   }
 }
