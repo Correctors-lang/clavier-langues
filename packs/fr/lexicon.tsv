@@ -171,7 +171,7 @@ abbesse	abbesse	NOM	f	s
 abbesses	abbesse	NOM	f	p
 abbé	abbé	NOM	m	s
 abbés	abbé	NOM	m	p
-abc	ABC	NOM	m	s
+abc	abc	NOM	m	s
 abcd	abcd	NOM	m	s
 abcds	abcd	NOM	m	p
 abcs	abc	NOM	m	p
@@ -19315,7 +19315,7 @@ beé	beer	VER	m	s
 beée	beer	VER	f	s
 beées	beer	VER	f	p
 beés	beer	VER	m	p
-bi-départementalisation	bidépartementalisation	NOM	f	s
+bi-départementalisation	bi-départementalisation	NOM	f	s
 biais	biais	NOM	m	s
 biaisa	biaiser	VER	-	-
 biaisai	biaiser	VER	-	-
@@ -21697,7 +21697,7 @@ bougé	bouger	VER	m	s
 bougée	bouger	VER	f	s
 bougées	bouger	VER	f	p
 bougés	bouger	VER	m	p
-boui-boui	bouiboui	NOM	m	s
+boui-boui	boui-boui	NOM	m	s
 bouillabaisse	bouillabaisse	NOM	f	s
 bouillabaisses	bouillabaisse	NOM	f	p
 bouillaient	bouillir	VER	-	-
@@ -22335,7 +22335,7 @@ boutasses	bouter	VER	-	-
 boutassiez	bouter	VER	-	-
 boutassions	bouter	VER	-	-
 boute	bouter	VER	-	-
-boute-en-train	boutentrain	NOM	m	s
+boute-en-train	boute-en-train	NOM	m	s
 bouteille	bouteille	NOM	f	s
 bouteilles	bouteille	NOM	f	p
 boutent	bouter	VER	-	-
@@ -29943,7 +29943,7 @@ chaussasses	chausser	VER	-	-
 chaussassiez	chausser	VER	-	-
 chaussassions	chausser	VER	-	-
 chausse	chausser	VER	-	-
-chausse-trappes	chaussetrappe	NOM	f	p
+chausse-trappes	chausse-trappe	NOM	f	p
 chaussent	chausser	VER	-	-
 chausser	chausser	VER	-	-
 chaussera	chausser	VER	-	-
@@ -111046,7 +111046,7 @@ magouilles	magouille	NOM	-	p
 magret	magret	NOM	m	s
 magrets	magret	NOM	-	p
 mags	mag	NOM	m	p
-mah-jong	majong	NOM	m	s
+mah-jong	mahjong	NOM	m	s
 maha	maher	VER	-	-
 mahai	maher	VER	-	-
 mahaient	maher	VER	-	-
@@ -111077,7 +111077,7 @@ mahes	maher	VER	-	-
 mahez	maher	VER	-	-
 mahiez	maher	VER	-	-
 mahions	maher	VER	-	-
-mahjong	majong	NOM	m	s
+mahjong	mahjong	NOM	m	s
 mahjongs	mahjong	NOM	m	p
 mahons	maher	VER	-	-
 mahorais	mahorais	ADJ	m	s
@@ -115461,7 +115461,7 @@ mille	mille	NUM	-	p
 mille	miller	VER	-	-
 mille-feuille	mille-feuille	NOM	m	s
 mille-feuilles	mille-feuille	NOM	m	p
-mille-pattes	mille-patte	NOM	m	p
+mille-pattes	mille-pattes	NOM	m	p
 millent	miller	VER	-	-
 miller	miller	VER	-	-
 millera	miller	VER	-	-
@@ -136488,7 +136488,7 @@ poussassiez	pousser	VER	-	-
 poussassions	pousser	VER	-	-
 pousse	pousse	NOM	-	s
 pousse	pousser	VER	-	-
-pousse-pousse	poussepousse	NOM	m	s
+pousse-pousse	pousse-pousse	NOM	m	s
 poussent	pousser	VER	-	-
 pousser	pousser	VER	-	-
 poussera	pousser	VER	-	-
@@ -142466,7 +142466,7 @@ pèze	pèze	NOM	m	s
 pèzes	pèze	NOM	m	p
 péage	péage	NOM	m	s
 péages	péage	NOM	-	p
-pécan	pékan	NOM	m	s
+pécan	pécan	NOM	m	s
 pécans	pécan	NOM	m	p
 pécha	pécher	VER	-	-
 péchai	pécher	VER	-	-
