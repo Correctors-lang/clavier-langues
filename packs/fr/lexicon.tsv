@@ -166,7 +166,7 @@ abattîtes	abattre	VER	-	-
 abbatiale	abbatiale	NOM	f	s
 abbatiales	abbatiale	NOM	f	p
 abbaye	abbaye	NOM	e	s
-abbayes	abbay	NOM	-	p
+abbayes	abbaye	NOM	-	p
 abbesse	abbesse	NOM	f	s
 abbesses	abbesse	NOM	f	p
 abbé	abbé	NOM	m	s
@@ -1150,7 +1150,7 @@ abusées	abuser	VER	f	p
 abusés	abusé	ADJ	m	p
 abusés	abuser	VER	m	p
 abysse	abysse	NOM	-	s
-abysses	abyss	NOM	-	p
+abysses	abysse	NOM	-	p
 abâmes	aber	VER	-	-
 abât	aber	VER	-	-
 abâtardissement	abâtardissement	NOM	m	s
@@ -2712,7 +2712,7 @@ achèverons	achever	VER	-	-
 achèveront	achever	VER	-	-
 achèves	achever	VER	-	-
 acide	acide	NOM	-	s
-acides	acid	NOM	-	p
+acides	acide	NOM	-	p
 acidifia	acidifier	VER	-	-
 acidifiai	acidifier	VER	-	-
 acidifiaient	acidifier	VER	-	-
@@ -2982,7 +2982,7 @@ acteriez	acter	VER	-	-
 acterions	acter	VER	-	-
 acterons	acter	VER	-	-
 acteront	acter	VER	-	-
-actes	act	NOM	-	p
+actes	acte	NOM	-	p
 actes	acter	VER	-	-
 acteur	acteur	NOM	m	s
 acteurs	acteur	NOM	f	p
@@ -3083,7 +3083,7 @@ activions	activer	VER	-	-
 activisme	activisme	NOM	m	s
 activismes	activisme	NOM	m	p
 activiste	activiste	NOM	m	s
-activistes	activist	NOM	-	p
+activistes	activiste	NOM	-	p
 activité	activité	NOM	f	s
 activités	activité	NOM	f	p
 activons	activer	VER	-	-
@@ -3302,7 +3302,7 @@ adducteurs	adducteur	NOM	-	p
 adduction	adduction	NOM	f	s
 adductions	adduction	NOM	f	p
 adepte	adepte	NOM	e	s
-adeptes	adept	NOM	-	p
+adeptes	adepte	NOM	-	p
 adhère	adhérer	VER	-	-
 adhèrent	adhérer	VER	-	-
 adhèrera	adhérer	VER	-	-
@@ -3976,7 +3976,7 @@ aduliez	aduler	VER	-	-
 adulions	aduler	VER	-	-
 adulons	aduler	VER	-	-
 adulte	adulte	NOM	m	s
-adultes	adult	NOM	-	p
+adultes	adulte	NOM	-	p
 adultère	adultère	NOM	m	s
 adultères	adultère	NOM	m	p
 adulâmes	aduler	VER	-	-
@@ -4174,7 +4174,7 @@ affaire	affaire	NOM	f	s
 affairement	affairement	NOM	m	s
 affairements	affairement	NOM	m	p
 affairent	affair	VER	-	-
-affaires	affair	NOM	f	p
+affaires	affaire	NOM	f	p
 affairez	affair	VER	-	-
 affairiez	affair	VER	-	-
 affairions	affair	VER	-	-
@@ -5933,7 +5933,7 @@ aiderions	aider	VER	-	-
 aiderons	aider	VER	-	-
 aideront	aider	VER	-	-
 aiders	aider	NOM	f	p
-aides	aid	NOM	-	p
+aides	aide	NOM	-	p
 aides	aider	VER	-	-
 aidez	aider	VER	-	-
 aidiez	aider	VER	-	-
@@ -6262,7 +6262,7 @@ airs	air	NOM	-	p
 aisance	aisance	NOM	f	s
 aisances	aisance	NOM	f	p
 aise	aise	NOM	m	s
-aises	ais	NOM	-	p
+aises	aise	NOM	-	p
 aisselle	aisselle	NOM	-	s
 aisselles	aisselle	NOM	-	p
 aisé	aisé	ADJ	m	s
@@ -6445,7 +6445,7 @@ alarmeriez	alarmer	VER	-	-
 alarmerions	alarmer	VER	-	-
 alarmerons	alarmer	VER	-	-
 alarmeront	alarmer	VER	-	-
-alarmes	alarm	NOM	-	p
+alarmes	alarme	NOM	-	p
 alarmes	alarmer	VER	-	-
 alarmez	alarmer	VER	-	-
 alarmiez	alarmer	VER	-	-
@@ -6572,7 +6572,7 @@ alerteriez	alerter	VER	-	-
 alerterions	alerter	VER	-	-
 alerterons	alerter	VER	-	-
 alerteront	alerter	VER	-	-
-alertes	alert	NOM	f	p
+alertes	alerte	NOM	f	p
 alertes	alerter	VER	-	-
 alertez	alerter	VER	-	-
 alertiez	alerter	VER	-	-
@@ -6635,7 +6635,7 @@ alexandîmes	alexandre	VER	-	-
 alexandît	alexandre	VER	-	-
 alexandîtes	alexandre	VER	-	-
 algorithme	algorithme	NOM	m	s
-algorithmes	algorithm	NOM	-	p
+algorithmes	algorithme	NOM	-	p
 algorithmique	algorithmique	NOM	f	s
 algue	algue	NOM	m	s
 algues	algue	NOM	m	p
@@ -7186,7 +7186,7 @@ allée	allé	ADJ	f	s
 allée	allée	NOM	-	s
 allée	aller	VER	f	s
 allées	allé	ADJ	f	p
-allées	allé	NOM	-	p
+allées	allée	NOM	-	p
 allées	aller	VER	f	p
 allégation	allégation	NOM	f	s
 allégations	allégation	NOM	f	p
@@ -7311,7 +7311,7 @@ alourdîtes	alourdir	VER	-	-
 alpage	alpage	NOM	-	s
 alpages	alpage	NOM	-	p
 alpe	alpe	NOM	-	s
-alpes	alp	NOM	-	p
+alpes	alpe	NOM	-	p
 alpes-de-haute-provence	alpes-de-haute-provence	NOM	f	s
 alpes-de-haute-provences	alpes-de-haute-provence	NOM	f	p
 alpha-hydroxy-acide	alpha-hydroxy-acide	NOM	m	s
@@ -7380,7 +7380,7 @@ alternassiez	alterner	VER	-	-
 alternassions	alterner	VER	-	-
 alternative	alternative	NOM	f	s
 alternativement	alternativement	ADV	-	-
-alternatives	alternatif	NOM	f	p
+alternatives	alternative	NOM	f	p
 alterne	alterner	VER	-	-
 alternent	alterner	VER	-	-
 alterner	alterner	VER	-	-
@@ -7582,7 +7582,7 @@ amalgameriez	amalgamer	VER	-	-
 amalgamerions	amalgamer	VER	-	-
 amalgamerons	amalgamer	VER	-	-
 amalgameront	amalgamer	VER	-	-
-amalgames	amalgam	NOM	-	p
+amalgames	amalgame	NOM	-	p
 amalgames	amalgamer	VER	-	-
 amalgamez	amalgamer	VER	-	-
 amalgamiez	amalgamer	VER	-	-
@@ -7597,7 +7597,7 @@ amalgamée	amalgamer	VER	f	s
 amalgamées	amalgamer	VER	f	p
 amalgamés	amalgamer	VER	m	p
 amande	amande	NOM	-	s
-amandes	amand	NOM	-	p
+amandes	amande	NOM	-	p
 amandier	amandier	NOM	m	s
 amandiers	amandier	NOM	m	p
 amant	amant	NOM	m	s
@@ -7816,7 +7816,7 @@ amenderiez	amender	VER	-	-
 amenderions	amender	VER	-	-
 amenderons	amender	VER	-	-
 amenderont	amender	VER	-	-
-amendes	amend	NOM	f	p
+amendes	amende	NOM	f	p
 amendes	amender	VER	-	-
 amendez	amender	VER	-	-
 amendiez	amender	VER	-	-
@@ -8748,7 +8748,7 @@ anarchiquement	anarchiquement	ADV	-	-
 anarchisme	anarchisme	NOM	m	s
 anarchismes	anarchisme	NOM	m	p
 anarchiste	anarchiste	NOM	-	s
-anarchistes	anarchist	NOM	-	p
+anarchistes	anarchiste	NOM	-	p
 anarcho-syndicalisme	anarcho-syndicalisme	NOM	m	s
 anarcho-syndicalismes	anarcho-syndicalisme	NOM	m	p
 anatomie	anatomie	NOM	e	s
@@ -8990,7 +8990,7 @@ anglais	anglais	NOM	m	p
 anglaise	anglais	ADJ	f	s
 anglaise	anglais	NOM	f	s
 anglaises	anglais	ADJ	f	p
-anglaises	anglais	NOM	f	p
+anglaises	anglaise	NOM	f	p
 angle	angle	NOM	m	s
 angles	angle	NOM	-	p
 anglicanisme	anglicanisme	NOM	m	s
@@ -9180,7 +9180,7 @@ annexassiez	annexer	VER	-	-
 annexassions	annexer	VER	-	-
 annexe	annexe	NOM	e	s
 annexer	annexer	VER	-	-
-annexes	annex	NOM	-	p
+annexes	annexe	NOM	-	p
 annexez	annexer	VER	-	-
 annexiez	annexer	VER	-	-
 annexion	annexion	NOM	f	s
@@ -9513,11 +9513,11 @@ anormalités	anormalité	NOM	f	p
 anormaux	anormal	ADJ	m	p
 ans	an	NOM	m	p
 anse	anse	NOM	f	s
-anses	ans	NOM	-	p
+anses	anse	NOM	-	p
 antagonisme	antagonisme	NOM	m	s
 antagonismes	antagonisme	NOM	m	p
 antagoniste	antagoniste	NOM	m	s
-antagonistes	antagonist	NOM	-	p
+antagonistes	antagoniste	NOM	-	p
 antalgique	antalgique	NOM	-	s
 antalgiques	antalgique	NOM	-	p
 antenne	antenne	NOM	f	s
@@ -9600,7 +9600,7 @@ antiaméricanismes	antiaméricanisme	NOM	m	p
 antibiorésistance	antibiorésistance	NOM	f	s
 antibiorésistances	antibiorésistance	NOM	f	p
 antibiotique	antibiotique	NOM	m	s
-antibiotiques	antibiotic	NOM	-	p
+antibiotiques	antibiotique	NOM	-	p
 anticapitalisme	anticapitalisme	NOM	m	s
 anticapitalismes	anticapitalisme	NOM	m	p
 anticapitaliste	anticapitaliste	NOM	f	s
@@ -9709,7 +9709,7 @@ antipsychotiques	antipsychotique	NOM	m	p
 antiquaire	antiquaire	NOM	m	s
 antiquaires	antiquaire	NOM	-	p
 antique	antique	NOM	-	s
-antiques	antic	NOM	-	p
+antiques	antique	NOM	-	p
 antiquité	antiquité	NOM	f	s
 antiquités	antiquité	NOM	f	p
 antiracisme	antiracisme	NOM	m	s
@@ -10369,7 +10369,7 @@ appelais	appeler	VER	-	-
 appelait	appeler	VER	-	-
 appelant	appeler	VER	-	-
 appelante	appelante	NOM	-	s
-appelantes	appelant	NOM	-	p
+appelantes	appelante	NOM	-	p
 appelants	appelant	NOM	m	p
 appelas	appeler	VER	-	-
 appelasse	appeler	VER	-	-
@@ -11287,7 +11287,7 @@ aquaculteurs	aquaculteur	NOM	m	p
 aquaculture	aquaculture	NOM	f	s
 aquacultures	aquaculture	NOM	f	p
 aquarelle	aquarelle	NOM	-	s
-aquarelles	aquarel	NOM	-	p
+aquarelles	aquarelle	NOM	-	p
 aquarelliste	aquarelliste	NOM	f	s
 aquarellistes	aquarelliste	NOM	f	p
 aquariophilie	aquariophilie	NOM	f	s
@@ -11309,7 +11309,7 @@ arabismes	arabisme	NOM	m	p
 arabité	arabité	NOM	f	s
 arabités	arabité	NOM	f	p
 araignée	araignée	NOM	f	s
-araignées	araigné	NOM	-	p
+araignées	araignée	NOM	-	p
 araméen	araméen	NOM	m	s
 araméens	araméen	NOM	m	p
 arasa	araser	VER	-	-
@@ -11456,9 +11456,9 @@ arc	arc	NOM	m	s
 arc-en-ciel	arc-en-ciel	NOM	m	s
 arc-en-ciels	arc-en-ciel	NOM	m	p
 arcade	arcade	NOM	-	s
-arcades	arcad	NOM	-	p
+arcades	arcade	NOM	-	p
 arcane	arcane	NOM	-	s
-arcanes	arcan	NOM	-	p
+arcanes	arcane	NOM	-	p
 arceaux	arceau	NOM	m	p
 archa	archer	VER	-	-
 archai	archer	VER	-	-
@@ -11489,7 +11489,7 @@ archerions	archer	VER	-	-
 archerons	archer	VER	-	-
 archeront	archer	VER	-	-
 archers	archer	NOM	m	p
-arches	arch	NOM	-	p
+arches	arche	NOM	-	p
 arches	archer	VER	-	-
 archet	archet	NOM	m	s
 archets	archet	NOM	m	p
@@ -11503,7 +11503,7 @@ archipels	archipel	NOM	-	p
 archiprêtre	archiprêtre	NOM	m	s
 archiprêtres	archiprêtre	NOM	m	p
 architecte	architecte	NOM	e	s
-architectes	architect	NOM	-	p
+architectes	architecte	NOM	-	p
 architecture	architecture	NOM	f	s
 architectures	architecture	NOM	f	p
 archiva	archiver	VER	-	-
@@ -11535,7 +11535,7 @@ archiveriez	archiver	VER	-	-
 archiverions	archiver	VER	-	-
 archiverons	archiver	VER	-	-
 archiveront	archiver	VER	-	-
-archives	archiv	NOM	-	p
+archives	archive	NOM	-	p
 archives	archiver	VER	-	-
 archivez	archiver	VER	-	-
 archiviez	archiver	VER	-	-
@@ -11755,7 +11755,7 @@ armeriez	armer	VER	-	-
 armerions	armer	VER	-	-
 armerons	armer	VER	-	-
 armeront	armer	VER	-	-
-armes	arm	NOM	-	p
+armes	arme	NOM	-	p
 armes	armer	VER	-	-
 armez	armer	VER	-	-
 armiez	armer	VER	-	-
@@ -11781,7 +11781,7 @@ armée	armé	ADJ	f	s
 armée	armée	NOM	e	s
 armée	armer	VER	f	s
 armées	armé	ADJ	f	p
-armées	armé	NOM	f	p
+armées	armée	NOM	f	p
 armées	armer	VER	f	p
 arménien	arménien	ADJ	m	s
 arménien	arménien	NOM	m	s
@@ -11820,7 +11820,7 @@ arnaqueriez	arnaquer	VER	-	-
 arnaquerions	arnaquer	VER	-	-
 arnaquerons	arnaquer	VER	-	-
 arnaqueront	arnaquer	VER	-	-
-arnaques	arnac	NOM	-	p
+arnaques	arnaque	NOM	-	p
 arnaques	arnaquer	VER	-	-
 arnaqueur	arnaqueur	NOM	-	s
 arnaqueurs	arnaqueur	NOM	-	p
@@ -12073,7 +12073,7 @@ arrivée	arrivé	ADJ	f	s
 arrivée	arrivée	NOM	e	s
 arrivée	arriver	VER	f	s
 arrivées	arrivé	ADJ	f	p
-arrivées	arrivé	NOM	-	p
+arrivées	arrivée	NOM	-	p
 arrivées	arriver	VER	f	p
 arrivés	arrivé	ADJ	e	p
 arrivés	arriver	VER	m	p
@@ -12354,11 +12354,11 @@ artisanes	artisane	NOM	f	p
 artisans	artisan	NOM	-	p
 artiste	artiste	NOM	e	s
 artistement	artistement	ADV	-	-
-artistes	artist	NOM	m	p
+artistes	artiste	NOM	m	p
 artistiquement	artistiquement	ADV	-	-
 arts	art	NOM	-	p
 artère	artère	NOM	f	s
-artères	arter	NOM	-	p
+artères	artère	NOM	-	p
 artéfact	artéfact	NOM	m	s
 artéfacts	artéfact	NOM	m	p
 artériopathie	artériopathie	NOM	f	s
@@ -12804,7 +12804,7 @@ assemblée	assemblé	ADJ	f	s
 assemblée	assemblée	NOM	f	s
 assemblée	assembler	VER	f	s
 assemblées	assemblé	ADJ	f	p
-assemblées	assemblé	NOM	f	p
+assemblées	assemblée	NOM	f	p
 assemblées	assembler	VER	f	p
 assemblés	assemblé	ADJ	e	p
 assemblés	assembler	VER	m	p
@@ -12976,7 +12976,7 @@ assise	assis	ADJ	f	s
 assise	assise	NOM	e	s
 assise	asseoir	VER	-	-
 assises	assis	ADJ	f	p
-assises	assis	NOM	-	p
+assises	assise	NOM	-	p
 assises	asseoir	VER	-	-
 assisse	asseoir	VER	-	-
 assissent	asseoir	VER	-	-
@@ -13738,10 +13738,10 @@ astreins	astreindre	VER	-	-
 astreint	astreindre	VER	m	s
 astreinte	astreinte	NOM	f	s
 astreinte	astreindre	VER	f	s
-astreintes	astreint	NOM	-	p
+astreintes	astreinte	NOM	-	p
 astreintes	astreindre	VER	f	p
 astreints	astreindre	VER	m	p
-astres	astr	NOM	-	p
+astres	astre	NOM	-	p
 astringence	astringence	NOM	f	s
 astringences	astringence	NOM	f	p
 astrologie	astrologie	NOM	f	s
@@ -13751,7 +13751,7 @@ astrologues	astrologue	NOM	-	p
 astrométrie	astrométrie	NOM	f	s
 astrométries	astrométrie	NOM	f	p
 astronaute	astronaute	NOM	m	s
-astronautes	astronaut	NOM	-	p
+astronautes	astronaute	NOM	-	p
 astronef	astronef	NOM	m	s
 astronefs	astronef	NOM	m	p
 astronome	astronome	NOM	m	s
@@ -13844,7 +13844,7 @@ atlas	atlas	NOM	m	s
 atmosphère	atmosphère	NOM	f	s
 atmosphères	atmosphère	NOM	f	p
 atome	atome	NOM	m	s
-atomes	atom	NOM	-	p
+atomes	atome	NOM	-	p
 atomisa	atomiser	VER	-	-
 atomisai	atomiser	VER	-	-
 atomisaient	atomiser	VER	-	-
@@ -14005,7 +14005,7 @@ attacheriez	attacher	VER	-	-
 attacherions	attacher	VER	-	-
 attacherons	attacher	VER	-	-
 attacheront	attacher	VER	-	-
-attaches	attach	NOM	-	p
+attaches	attache	NOM	-	p
 attaches	attacher	VER	-	-
 attachez	attacher	VER	-	-
 attachiez	attacher	VER	-	-
@@ -14053,7 +14053,7 @@ attaqueriez	attaquer	VER	-	-
 attaquerions	attaquer	VER	-	-
 attaquerons	attaquer	VER	-	-
 attaqueront	attaquer	VER	-	-
-attaques	attac	NOM	f	p
+attaques	attaque	NOM	f	p
 attaques	attaquer	VER	-	-
 attaquez	attaquer	VER	-	-
 attaquiez	attaquer	VER	-	-
@@ -14151,7 +14151,7 @@ atteinte	atteint	ADJ	f	s
 atteinte	atteinte	NOM	f	s
 atteinte	atteindre	VER	f	s
 atteintes	atteint	ADJ	f	p
-atteintes	atteint	NOM	f	p
+atteintes	atteinte	NOM	f	p
 atteintes	atteindre	VER	f	p
 atteints	atteint	ADJ	e	p
 atteints	atteindre	VER	m	p
@@ -14779,7 +14779,7 @@ auba	auber	VER	-	-
 aubai	auber	VER	-	-
 aubaient	auber	VER	-	-
 aubaine	aubaine	NOM	f	s
-aubaines	aubain	NOM	-	p
+aubaines	aubaine	NOM	-	p
 aubais	auber	VER	-	-
 aubait	auber	VER	-	-
 aubant	auber	VER	-	-
@@ -15158,7 +15158,7 @@ aurons	avoir	VER	-	-
 auront	avoir	AUX	-	-
 auront	avoir	VER	-	-
 aurore	aurore	NOM	f	s
-aurores	auror	NOM	-	p
+aurores	aurore	NOM	-	p
 auréole	auréole	NOM	f	s
 auréoles	auréole	NOM	f	p
 ausculta	ausculter	VER	-	-
@@ -15502,9 +15502,9 @@ autogestion	autogestion	NOM	f	s
 autogestions	autogestion	NOM	f	p
 autogouvernement	autogouvernement	ADV	-	-
 autographe	autographe	NOM	-	s
-autographes	autograph	NOM	-	p
+autographes	autographe	NOM	-	p
 automate	automate	NOM	m	s
-automates	automat	NOM	-	p
+automates	automate	NOM	-	p
 automaticité	automaticité	NOM	f	s
 automaticités	automaticité	NOM	f	p
 automation	automation	NOM	f	s
@@ -15936,7 +15936,7 @@ avancée	avancé	ADJ	f	s
 avancée	avancée	NOM	f	s
 avancée	avancer	VER	f	s
 avancées	avancé	ADJ	f	p
-avancées	avancé	NOM	f	p
+avancées	avancée	NOM	f	p
 avancées	avancer	VER	f	p
 avancés	avancé	ADJ	e	p
 avancés	avancer	VER	m	p
@@ -16086,7 +16086,7 @@ aventurées	aventurer	VER	f	p
 aventurés	aventuré	ADJ	m	p
 aventurés	aventurer	VER	m	p
 avenue	avenue	NOM	e	s
-avenues	avenu	NOM	-	p
+avenues	avenue	NOM	-	p
 averse	averse	NOM	f	s
 averses	averse	NOM	-	p
 aversion	aversion	NOM	e	s
@@ -16540,7 +16540,7 @@ axeriez	axer	VER	-	-
 axerions	axer	VER	-	-
 axerons	axer	VER	-	-
 axeront	axer	VER	-	-
-axes	ax	NOM	f	p
+axes	axe	NOM	f	p
 axes	axer	VER	-	-
 axez	axer	VER	-	-
 axiez	axer	VER	-	-
@@ -17033,7 +17033,7 @@ bafferiez	baffer	VER	-	-
 bafferions	baffer	VER	-	-
 bafferons	baffer	VER	-	-
 bafferont	baffer	VER	-	-
-baffes	baff	NOM	-	p
+baffes	baffe	NOM	-	p
 baffes	baffer	VER	-	-
 baffez	baffer	VER	-	-
 baffiez	baffer	VER	-	-
@@ -17195,7 +17195,7 @@ baguages	baguage	NOM	m	p
 bague	bague	NOM	f	s
 bagues	bague	NOM	f	p
 baguette	baguette	NOM	f	s
-baguettes	baguet	NOM	-	p
+baguettes	baguette	NOM	-	p
 bahut	bahut	NOM	m	s
 bahuts	bahut	NOM	m	p
 baie	baie	NOM	m	s
@@ -17212,7 +17212,7 @@ baieriez	bayer	VER	-	-
 baierions	bayer	VER	-	-
 baierons	bayer	VER	-	-
 baieront	bayer	VER	-	-
-baies	bai	NOM	m	p
+baies	baie	NOM	m	p
 baies	bayer	VER	-	-
 baiez	baer	VER	-	-
 baigna	baigner	VER	-	-
@@ -17252,7 +17252,7 @@ baignez	baigner	VER	-	-
 baigniez	baigner	VER	-	-
 baignions	baigner	VER	-	-
 baignoire	baignoire	NOM	f	s
-baignoires	baignoir	NOM	f	p
+baignoires	baignoire	NOM	f	p
 baignons	baigner	VER	-	-
 baignâmes	baigner	VER	-	-
 baignât	baigner	VER	-	-
@@ -17383,7 +17383,7 @@ baladeriez	balader	VER	-	-
 baladerions	balader	VER	-	-
 baladerons	balader	VER	-	-
 baladeront	balader	VER	-	-
-balades	balad	NOM	f	p
+balades	balade	NOM	f	p
 balades	balader	VER	-	-
 baladeur	baladeur	NOM	m	s
 baladeurs	baladeur	NOM	m	p
@@ -17639,7 +17639,7 @@ balladeriez	ballader	VER	-	-
 balladerions	ballader	VER	-	-
 balladerons	ballader	VER	-	-
 balladeront	ballader	VER	-	-
-ballades	ballad	NOM	-	p
+ballades	ballade	NOM	-	p
 ballades	ballader	VER	-	-
 balladez	ballader	VER	-	-
 balladiez	ballader	VER	-	-
@@ -17656,7 +17656,7 @@ balladés	ballader	VER	m	p
 balle	balle	NOM	f	s
 ballerine	ballerine	NOM	f	s
 ballerines	ballerine	NOM	-	p
-balles	ball	NOM	f	p
+balles	balle	NOM	f	p
 ballet	ballet	NOM	m	s
 ballets	ballet	NOM	-	p
 ballon	ballon	NOM	m	s
@@ -17730,7 +17730,7 @@ banalisés	banaliser	VER	m	p
 banalité	banalité	NOM	f	s
 banalités	banalité	NOM	f	p
 banane	banane	NOM	f	s
-bananes	banan	NOM	-	p
+bananes	banane	NOM	-	p
 bananier	bananier	NOM	m	s
 bananiers	bananier	NOM	m	p
 banaux	banal	ADJ	m	p
@@ -17784,7 +17784,7 @@ banderole	banderole	NOM	f	s
 banderoles	banderole	NOM	-	p
 banderons	bander	VER	-	-
 banderont	bander	VER	-	-
-bandes	band	NOM	f	p
+bandes	bande	NOM	f	p
 bandes	bander	VER	-	-
 bandes-annonce	bandes-annonce	NOM	-	s
 bandes-annonces	bandes-annonce	NOM	-	p
@@ -17817,7 +17817,7 @@ banjoïstes	banjoïste	NOM	m	p
 bankroll	bankroll	NOM	e	s
 bankrolls	bankroll	NOM	e	p
 banlieue	banlieue	NOM	f	s
-banlieues	banlieu	NOM	-	p
+banlieues	banlieue	NOM	-	p
 banna	banner	VER	-	-
 bannai	banner	VER	-	-
 bannaient	banner	VER	-	-
@@ -17886,7 +17886,7 @@ bannissions	bannir	VER	-	-
 bannissons	bannir	VER	-	-
 bannit	bannir	VER	-	-
 bannière	bannière	NOM	f	s
-bannières	bannier	NOM	-	p
+bannières	bannière	NOM	-	p
 bannons	banner	VER	-	-
 bannâmes	banner	VER	-	-
 bannât	banner	VER	-	-
@@ -18204,7 +18204,7 @@ barreriez	barrer	VER	-	-
 barrerions	barrer	VER	-	-
 barrerons	barrer	VER	-	-
 barreront	barrer	VER	-	-
-barres	barr	NOM	f	p
+barres	barre	NOM	f	p
 barres	barrer	VER	-	-
 barrette	barrette	NOM	f	s
 barrettes	barrette	NOM	f	p
@@ -18290,7 +18290,7 @@ barriât	barrier	VER	-	-
 barriâtes	barrier	VER	-	-
 barrière	barrière	NOM	f	s
 barrièrent	barrier	VER	-	-
-barrières	barrier	NOM	f	p
+barrières	barrière	NOM	f	p
 barrié	barrier	VER	m	s
 barriée	barrier	VER	f	s
 barriées	barrier	VER	f	p
@@ -18413,7 +18413,7 @@ basique	basic	ADJ	f	s
 basique	basique	NOM	-	s
 basiquement	basiquement	ADV	-	-
 basiques	basic	ADJ	f	p
-basiques	basic	NOM	-	p
+basiques	basique	NOM	-	p
 basket	basket	NOM	e	s
 basket-ball	basket-ball	NOM	m	s
 basket-balls	basket-ball	NOM	m	p
@@ -18436,7 +18436,7 @@ basse-cour	basse-cour	NOM	f	s
 basse-cours	basse-cour	NOM	f	p
 bassement	bassement	ADV	-	-
 basses	bass	ADJ	f	p
-basses	bass	NOM	-	p
+basses	basse	NOM	-	p
 bassesse	bassesse	NOM	f	s
 bassesses	bassesse	NOM	f	p
 bassin	bassin	NOM	m	s
@@ -18649,7 +18649,7 @@ battue	battu	ADJ	f	s
 battue	battue	NOM	f	s
 battue	battre	VER	f	s
 battues	battu	ADJ	f	p
-battues	battu	NOM	-	p
+battues	battue	NOM	-	p
 battues	battre	VER	f	p
 battus	battu	ADJ	e	p
 battus	battre	VER	m	p
@@ -18933,7 +18933,7 @@ benjamines	benjamine	NOM	f	p
 benjoin	benjoin	NOM	m	s
 benjoins	benjoin	NOM	m	p
 benne	benne	NOM	f	s
-bennes	benn	NOM	f	p
+bennes	benne	NOM	f	p
 benoitement	benoitement	ADV	-	-
 benoîtement	benoîtement	ADV	-	-
 bento	bento	NOM	m	s
@@ -19007,7 +19007,7 @@ bergerions	berger	VER	-	-
 bergerons	berger	VER	-	-
 bergeront	berger	VER	-	-
 bergers	berger	NOM	-	p
-berges	berg	NOM	-	p
+berges	berge	NOM	-	p
 berges	berger	VER	-	-
 bergez	berger	VER	-	-
 bergeâmes	berger	VER	-	-
@@ -19049,7 +19049,7 @@ berlineriez	berliner	VER	-	-
 berlinerions	berliner	VER	-	-
 berlinerons	berliner	VER	-	-
 berlineront	berliner	VER	-	-
-berlines	berlin	NOM	-	p
+berlines	berline	NOM	-	p
 berlines	berliner	VER	-	-
 berlinez	berliner	VER	-	-
 berlingot	berlingot	NOM	m	s
@@ -19690,7 +19690,7 @@ bilités	bilité	NOM	f	p
 billard	billard	NOM	m	s
 billards	billard	NOM	m	p
 bille	bille	NOM	f	s
-billes	bill	NOM	-	p
+billes	bille	NOM	-	p
 billet	billet	NOM	m	s
 billets	billet	NOM	-	p
 billetterie	billetterie	NOM	f	s
@@ -19795,7 +19795,7 @@ biologie	biologie	NOM	f	s
 biologies	biologie	NOM	f	p
 biologiquement	biologiquement	ADV	-	-
 biologiste	biologiste	NOM	e	s
-biologistes	biologist	NOM	-	p
+biologistes	biologiste	NOM	-	p
 biomarqueur	biomarqueur	NOM	m	s
 biomarqueurs	biomarqueur	NOM	m	p
 biomasse	biomasse	NOM	f	s
@@ -20752,7 +20752,7 @@ board	board	NOM	e	s
 boards	board	NOM	e	p
 boas	boa	NOM	m	p
 bobine	bobine	NOM	f	s
-bobines	bobin	NOM	-	p
+bobines	bobine	NOM	-	p
 bobo	bobo	NOM	m	s
 bobos	bobo	NOM	-	p
 bocage	bocage	NOM	m	s
@@ -20860,7 +20860,7 @@ boiteriez	boiter	VER	-	-
 boiterions	boiter	VER	-	-
 boiterons	boiter	VER	-	-
 boiteront	boiter	VER	-	-
-boites	boit	NOM	f	p
+boites	boite	NOM	f	p
 boites	boiter	VER	-	-
 boiteu	boiteu	NOM	m	s
 boiteux	boiteux	NOM	m	p
@@ -20968,7 +20968,7 @@ bomberiez	bomber	VER	-	-
 bomberions	bomber	VER	-	-
 bomberons	bomber	VER	-	-
 bomberont	bomber	VER	-	-
-bombes	bomb	NOM	f	p
+bombes	bombe	NOM	f	p
 bombes	bomber	VER	-	-
 bombez	bomber	VER	-	-
 bombiez	bomber	VER	-	-
@@ -21215,7 +21215,7 @@ bordelais	bordelais	NOM	m	p
 bordelaise	bordelais	ADJ	f	s
 bordelaise	bordelais	NOM	f	s
 bordelaises	bordelais	ADJ	f	p
-bordelaises	bordelais	NOM	f	p
+bordelaises	bordelaise	NOM	f	p
 bordels	bordel	NOM	m	p
 bordent	border	VER	-	-
 border	border	VER	-	-
@@ -21281,7 +21281,7 @@ borneriez	borner	VER	-	-
 bornerions	borner	VER	-	-
 bornerons	borner	VER	-	-
 borneront	borner	VER	-	-
-bornes	born	NOM	m	p
+bornes	borne	NOM	m	p
 bornes	borner	VER	-	-
 bornez	borner	VER	-	-
 borniez	borner	VER	-	-
@@ -21394,7 +21394,7 @@ bottier	bottier	NOM	m	s
 bottiers	bottier	NOM	m	p
 bottiez	botter	VER	-	-
 bottine	bottine	NOM	-	s
-bottines	bottin	NOM	-	p
+bottines	bottine	NOM	-	p
 bottions	botter	VER	-	-
 bottons	botter	VER	-	-
 bottâmes	botter	VER	-	-
@@ -21460,7 +21460,7 @@ bouchée	bouché	ADJ	f	s
 bouchée	bouchée	NOM	f	s
 bouchée	boucher	VER	f	s
 bouchées	bouché	ADJ	f	p
-bouchées	bouché	NOM	-	p
+bouchées	bouchée	NOM	-	p
 bouchées	boucher	VER	f	p
 bouchés	bouché	ADJ	m	p
 bouchés	boucher	VER	m	p
@@ -21566,7 +21566,7 @@ boudée	bouder	VER	f	s
 boudées	bouder	VER	f	p
 boudés	bouder	VER	m	p
 boue	boue	NOM	f	s
-boues	bou	NOM	-	p
+boues	boue	NOM	-	p
 bouffa	bouffer	VER	-	-
 bouffai	bouffer	VER	-	-
 bouffaient	bouffer	VER	-	-
@@ -21609,7 +21609,7 @@ bouffèrent	bouffer	VER	-	-
 bouffé	bouffer	VER	m	s
 bouffée	bouffée	NOM	f	s
 bouffée	bouffer	VER	f	s
-bouffées	bouffé	NOM	-	p
+bouffées	bouffée	NOM	-	p
 bouffées	bouffer	VER	f	p
 bouffés	bouffer	VER	m	p
 bouge	bouger	VER	-	-
@@ -21712,7 +21712,7 @@ bouille	bouillir	VER	-	-
 bouillent	bouillir	VER	-	-
 bouilles	bouillir	VER	-	-
 bouillette	bouillette	NOM	f	s
-bouillettes	bouillet	NOM	f	p
+bouillettes	bouillette	NOM	f	p
 bouillez	bouillir	VER	-	-
 bouilli	bouillir	VER	m	s
 bouillie	bouillie	NOM	f	s
@@ -22804,7 +22804,7 @@ brancherions	brancher	VER	-	-
 brancherons	brancher	VER	-	-
 brancheront	brancher	VER	-	-
 branchers	brancher	NOM	m	p
-branches	branch	NOM	f	p
+branches	branche	NOM	f	p
 branches	brancher	VER	-	-
 branchette	branchette	NOM	-	s
 branchettes	branchette	NOM	-	p
@@ -23091,7 +23091,7 @@ brennée	brenner	VER	f	s
 brennées	brenner	VER	f	p
 brennés	brenner	VER	m	p
 bretelle	bretelle	NOM	f	s
-bretelles	bretel	NOM	-	p
+bretelles	bretelle	NOM	-	p
 breton	breton	ADJ	m	s
 breton	breton	NOM	m	s
 bretonne	breton	ADJ	f	s
@@ -23419,7 +23419,7 @@ briqueriez	briquer	VER	-	-
 briquerions	briquer	VER	-	-
 briquerons	briquer	VER	-	-
 briqueront	briquer	VER	-	-
-briques	bric	NOM	-	p
+briques	brique	NOM	-	p
 briques	briquer	VER	-	-
 briquet	briquet	NOM	m	s
 briqueterie	briqueterie	NOM	f	s
@@ -23542,7 +23542,7 @@ brocardés	brocarder	VER	m	p
 brocart	brocart	NOM	m	s
 brocarts	brocart	NOM	m	p
 broche	broche	NOM	f	s
-broches	broch	NOM	-	p
+broches	broche	NOM	-	p
 brochet	brochet	NOM	m	s
 brochets	brochet	NOM	m	p
 brochette	brochette	NOM	f	s
@@ -23732,7 +23732,7 @@ brosseriez	brosser	VER	-	-
 brosserions	brosser	VER	-	-
 brosserons	brosser	VER	-	-
 brosseront	brosser	VER	-	-
-brosses	bross	NOM	f	p
+brosses	brosse	NOM	f	p
 brosses	brosser	VER	-	-
 brosseur	brosseur	NOM	m	s
 brosseurs	brosseur	NOM	m	p
@@ -24080,7 +24080,7 @@ brutaux	brutal	ADJ	m	p
 brute	brut	ADJ	f	s
 brute	brute	NOM	f	s
 brutes	brut	ADJ	f	p
-brutes	brut	NOM	-	p
+brutes	brute	NOM	-	p
 bruts	brut	ADJ	m	p
 bruxellois	bruxellois	ADJ	m	s
 bruxellois	bruxellois	NOM	m	s
@@ -24272,7 +24272,7 @@ bulleriez	buller	VER	-	-
 bullerions	buller	VER	-	-
 bullerons	buller	VER	-	-
 bulleront	buller	VER	-	-
-bulles	bull	NOM	f	p
+bulles	bulle	NOM	f	p
 bulles	buller	VER	-	-
 bullet	bullet	NOM	m	s
 bulletin	bulletin	NOM	m	s
@@ -25171,7 +25171,7 @@ c'	c'	PRO	m	s
 cabale	cabale	NOM	f	s
 cabales	cabale	NOM	f	p
 cabane	cabane	NOM	f	s
-cabanes	caban	NOM	-	p
+cabanes	cabane	NOM	-	p
 cabaret	cabaret	NOM	m	s
 cabaretier	cabaretier	NOM	m	s
 cabaretiers	cabaretier	NOM	m	p
@@ -25184,7 +25184,7 @@ cabestans	cabestan	NOM	m	p
 cabillaud	cabillaud	NOM	m	s
 cabillauds	cabillaud	NOM	m	p
 cabine	cabine	NOM	f	s
-cabines	cabin	NOM	f	p
+cabines	cabine	NOM	f	p
 cabinet	cabinet	NOM	m	s
 cabinets	cabinet	NOM	-	p
 cable	cable	NOM	m	s
@@ -25918,7 +25918,7 @@ calomniées	calomnier	VER	f	p
 calomniés	calomnier	VER	m	p
 calons	caler	VER	-	-
 calorie	calorie	NOM	f	s
-calories	calori	NOM	f	p
+calories	calorie	NOM	f	p
 calorimétrie	calorimétrie	NOM	f	s
 calorimétries	calorimétrie	NOM	f	p
 calotte	calotte	NOM	f	s
@@ -25950,7 +25950,7 @@ calqueriez	calquer	VER	-	-
 calquerions	calquer	VER	-	-
 calquerons	calquer	VER	-	-
 calqueront	calquer	VER	-	-
-calques	calc	NOM	-	p
+calques	calque	NOM	-	p
 calques	calquer	VER	-	-
 calquez	calquer	VER	-	-
 calquiez	calquer	VER	-	-
@@ -26440,7 +26440,7 @@ candides	candide	NOM	f	p
 cane	cane	NOM	f	s
 canes	cane	NOM	f	p
 canette	canette	NOM	f	s
-canettes	canet	NOM	-	p
+canettes	canette	NOM	-	p
 canevas	canevas	NOM	m	s
 canicule	canicule	NOM	f	s
 canicules	canicule	NOM	f	p
@@ -26449,7 +26449,7 @@ canidés	canidé	NOM	m	p
 canif	canif	NOM	m	s
 canifs	canif	NOM	m	p
 canine	canine	NOM	-	s
-canines	canin	NOM	-	p
+canines	canine	NOM	-	p
 caniveau	caniveau	NOM	m	s
 caniveaux	caniveau	NOM	-	p
 cannabis	cannabis	NOM	m	s
@@ -26462,7 +26462,7 @@ cannelloni	cannelloni	NOM	m	s
 cannellonis	cannelloni	NOM	m	p
 cannelure	cannelure	NOM	f	s
 cannelures	cannelure	NOM	f	p
-cannes	cann	NOM	-	p
+cannes	canne	NOM	-	p
 cannibale	cannibale	NOM	m	s
 cannibales	cannibale	NOM	m	p
 cannibalisa	cannibaliser	VER	-	-
@@ -26528,13 +26528,13 @@ canots	canot	NOM	-	p
 canoë	canoë	NOM	m	s
 canoës	canoë	NOM	m	p
 cantine	cantine	NOM	f	s
-cantines	cantin	NOM	-	p
+cantines	cantine	NOM	-	p
 cantique	cantique	NOM	m	s
 cantiques	cantique	NOM	-	p
 canton	canton	NOM	m	s
 cantonais	cantonais	NOM	m	s
 cantonale	cantonale	NOM	m	s
-cantonales	cantonal	NOM	m	p
+cantonales	cantonale	NOM	m	p
 cantonna	cantonner	VER	-	-
 cantonnai	cantonner	VER	-	-
 cantonnaient	cantonner	VER	-	-
@@ -26642,7 +26642,7 @@ capitalisme	capitalisme	NOM	m	s
 capitalismes	capitalisme	NOM	m	p
 capitalisons	capitaliser	VER	-	-
 capitaliste	capitaliste	NOM	-	s
-capitalistes	capitalist	NOM	-	p
+capitalistes	capitaliste	NOM	-	p
 capitalisâmes	capitaliser	VER	-	-
 capitalisât	capitaliser	VER	-	-
 capitalisâtes	capitaliser	VER	-	-
@@ -26869,7 +26869,7 @@ captureriez	capturer	VER	-	-
 capturerions	capturer	VER	-	-
 capturerons	capturer	VER	-	-
 captureront	capturer	VER	-	-
-captures	captur	NOM	-	p
+captures	capture	NOM	-	p
 captures	capturer	VER	-	-
 capturez	capturer	VER	-	-
 capturiez	capturer	VER	-	-
@@ -26908,7 +26908,7 @@ caquets	caquet	NOM	m	p
 car	car	CON	-	-
 car	car	NOM	-	s
 carabine	carabine	NOM	f	s
-carabines	carabin	NOM	-	p
+carabines	carabine	NOM	-	p
 carabinier	carabinier	NOM	m	s
 carabiniers	carabinier	NOM	m	p
 caracola	caracoler	VER	-	-
@@ -26953,7 +26953,7 @@ caracolés	caracoler	VER	m	p
 caract	caract	NOM	m	s
 caracts	caract	NOM	m	p
 caractère	caractère	NOM	m	s
-caractères	caracter	NOM	m	p
+caractères	caractère	NOM	m	p
 caractérisa	caractériser	VER	-	-
 caractérisai	caractériser	VER	-	-
 caractérisaient	caractériser	VER	-	-
@@ -27096,7 +27096,7 @@ caraques	caraque	NOM	f	p
 carat	carat	NOM	m	s
 carats	carat	NOM	m	p
 caravane	caravane	NOM	f	s
-caravanes	caravan	NOM	-	p
+caravanes	caravane	NOM	-	p
 caravelle	caravelle	NOM	f	s
 caravelles	caravelle	NOM	f	p
 caraïbe	caraïbe	NOM	-	s
@@ -27196,7 +27196,7 @@ carburés	carburer	VER	m	p
 carcan	carcan	NOM	m	s
 carcans	carcan	NOM	m	p
 carcasse	carcasse	NOM	f	s
-carcasses	carcass	NOM	-	p
+carcasses	carcasse	NOM	-	p
 carcinome	carcinome	NOM	m	s
 carcinomes	carcinome	NOM	m	p
 card	card	NOM	m	s
@@ -27248,7 +27248,7 @@ caresseriez	caresser	VER	-	-
 caresserions	caresser	VER	-	-
 caresserons	caresser	VER	-	-
 caresseront	caresser	VER	-	-
-caresses	caress	NOM	-	p
+caresses	caresse	NOM	-	p
 caresses	caresser	VER	-	-
 caressez	caresser	VER	-	-
 caressiez	caresser	VER	-	-
@@ -27379,7 +27379,7 @@ carreriez	carrer	VER	-	-
 carrerions	carrer	VER	-	-
 carrerons	carrer	VER	-	-
 carreront	carrer	VER	-	-
-carres	carr	NOM	-	p
+carres	carre	NOM	-	p
 carres	carrer	VER	-	-
 carrez	carrer	VER	-	-
 carria	carrier	VER	-	-
@@ -27419,7 +27419,7 @@ carriât	carrier	VER	-	-
 carriâtes	carrier	VER	-	-
 carrière	carrière	NOM	f	s
 carrièrent	carrier	VER	-	-
-carrières	carrier	NOM	f	p
+carrières	carrière	NOM	f	p
 carrié	carrier	VER	m	s
 carriée	carrier	VER	f	s
 carriées	carrier	VER	f	p
@@ -27489,7 +27489,7 @@ carterions	carter	VER	-	-
 carterons	carter	VER	-	-
 carteront	carter	VER	-	-
 carters	carter	NOM	m	p
-cartes	cart	NOM	f	p
+cartes	carte	NOM	f	p
 cartes	carter	VER	-	-
 cartes-cadeau	cartes-cadeau	NOM	-	s
 cartes-cadeaux	cartes-cadeau	NOM	-	p
@@ -28020,7 +28020,7 @@ catapultée	catapulter	VER	f	s
 catapultées	catapulter	VER	f	p
 catapultés	catapulter	VER	m	p
 cataracte	cataracte	NOM	f	s
-cataractes	cataract	NOM	-	p
+cataractes	cataracte	NOM	-	p
 catas	cata	NOM	f	p
 catastrophe	catastrophe	NOM	f	s
 catastrophes	catastrophe	NOM	f	p
@@ -28035,7 +28035,7 @@ catcheur	catcheur	NOM	m	s
 catcheurs	catcheur	NOM	m	p
 catchs	catch	NOM	m	p
 cathare	cathare	NOM	-	s
-cathares	cathar	NOM	-	p
+cathares	cathare	NOM	-	p
 catharisme	catharisme	NOM	m	s
 catharismes	catharisme	NOM	m	p
 catharsis	catharsis	NOM	f	s
@@ -28044,9 +28044,9 @@ catholicismes	catholicisme	NOM	m	p
 catholicité	catholicité	NOM	f	s
 catholicités	catholicité	NOM	f	p
 catholique	catholique	NOM	-	s
-catholiques	catholic	NOM	-	p
+catholiques	catholique	NOM	-	p
 cathédrale	cathédrale	NOM	f	s
-cathédrales	cathédral	NOM	-	p
+cathédrales	cathédrale	NOM	-	p
 cathéter	cathéter	NOM	m	s
 cathéters	cathéter	NOM	m	p
 cathétérisme	cathétérisme	NOM	m	s
@@ -28262,7 +28262,7 @@ cave	cave	NOM	f	s
 caveau	caveau	NOM	m	s
 caveaux	caveau	NOM	-	p
 caverne	caverne	NOM	f	s
-cavernes	cavern	NOM	-	p
+cavernes	caverne	NOM	-	p
 caves	cave	NOM	f	p
 caviar	caviar	NOM	m	s
 caviars	caviar	NOM	m	p
@@ -28457,7 +28457,7 @@ centrais	centrer	VER	-	-
 centrait	centrer	VER	-	-
 centrale	centrale	NOM	f	s
 centralement	centralement	ADV	-	-
-centrales	central	NOM	f	p
+centrales	centrale	NOM	f	p
 centralisa	centraliser	VER	-	-
 centralisai	centraliser	VER	-	-
 centralisaient	centraliser	VER	-	-
@@ -28849,7 +28849,7 @@ chahutés	chahuter	VER	m	p
 chai	cher	VER	-	-
 chaient	cher	VER	-	-
 chaine	chaine	NOM	f	s
-chaines	chain	NOM	-	p
+chaines	chaine	NOM	-	p
 chainette	chainette	NOM	f	s
 chainettes	chainette	NOM	f	p
 chair	chair	NOM	f	s
@@ -28858,7 +28858,7 @@ chaires	chair	NOM	f	p
 chairs	chair	NOM	f	p
 chais	cher	VER	-	-
 chaise	chaise	NOM	f	s
-chaises	chais	NOM	f	p
+chaises	chaise	NOM	f	p
 chait	cher	VER	-	-
 chakra	chakra	NOM	m	s
 chakras	chakra	NOM	-	p
@@ -29171,7 +29171,7 @@ changerions	changer	VER	-	-
 changerons	changer	VER	-	-
 changeront	changer	VER	-	-
 changers	changer	NOM	e	p
-changes	chang	NOM	m	p
+changes	change	NOM	m	p
 changes	changer	VER	-	-
 changeur	changeur	NOM	-	s
 changeurs	changeurs	NOM	-	p
@@ -29395,7 +29395,7 @@ chapeliers	chapelier	NOM	m	p
 chapelle	chapelle	NOM	f	s
 chapellerie	chapellerie	NOM	f	s
 chapelleries	chapellerie	NOM	f	p
-chapelles	chapel	NOM	f	p
+chapelles	chapelle	NOM	f	p
 chapelure	chapelure	NOM	f	s
 chapelures	chapelure	NOM	f	p
 chaperon	chaperon	NOM	m	s
@@ -29565,7 +29565,7 @@ charmeriez	charmer	VER	-	-
 charmerions	charmer	VER	-	-
 charmerons	charmer	VER	-	-
 charmeront	charmer	VER	-	-
-charmes	charm	NOM	-	p
+charmes	charme	NOM	-	p
 charmes	charmer	VER	-	-
 charmez	charmer	VER	-	-
 charmiez	charmer	VER	-	-
@@ -29581,7 +29581,7 @@ charmées	charmer	VER	f	p
 charmés	charmer	VER	m	p
 charnellement	charnellement	ADV	-	-
 charnière	charnière	NOM	f	s
-charnières	charnier	NOM	-	p
+charnières	charnière	NOM	-	p
 charpente	charpente	NOM	f	s
 charpenterie	charpenterie	NOM	f	s
 charpenteries	charpenterie	NOM	f	p
@@ -29929,7 +29929,7 @@ chauffés	chauffer	VER	m	p
 chaume	chaume	NOM	m	s
 chaumes	chaume	NOM	m	p
 chaumière	chaumière	NOM	f	s
-chaumières	chaumier	NOM	-	p
+chaumières	chaumière	NOM	-	p
 chaussa	chausser	VER	-	-
 chaussai	chausser	VER	-	-
 chaussaient	chausser	VER	-	-
@@ -29975,7 +29975,7 @@ chaussèrent	chausser	VER	-	-
 chaussé	chausser	VER	m	s
 chaussée	chaussée	NOM	f	s
 chaussée	chausser	VER	f	s
-chaussées	chaussé	NOM	-	p
+chaussées	chaussée	NOM	-	p
 chaussées	chausser	VER	f	p
 chaussés	chausser	VER	m	p
 chauve-souris	chauve-souris	NOM	f	s
@@ -30139,7 +30139,7 @@ cheminèrent	cheminer	VER	-	-
 cheminé	cheminer	VER	m	s
 cheminée	cheminée	NOM	f	s
 cheminée	cheminer	VER	f	s
-cheminées	cheminé	NOM	f	p
+cheminées	cheminée	NOM	f	p
 cheminées	cheminer	VER	f	p
 cheminés	cheminer	VER	m	p
 chemisa	chemiser	VER	-	-
@@ -30631,7 +30631,7 @@ chinois	chinois	NOM	m	p
 chinoise	chinois	ADJ	f	s
 chinoise	chinois	NOM	f	s
 chinoises	chinois	ADJ	f	p
-chinoises	chinois	NOM	f	p
+chinoises	chinoise	NOM	f	p
 chinons	chiner	VER	-	-
 chinâmes	chiner	VER	-	-
 chinât	chiner	VER	-	-
@@ -31076,7 +31076,7 @@ chouets	chouet	ADJ	m	p
 chouette	chouet	ADJ	f	s
 chouette	chouette	NOM	e	s
 chouettes	chouet	ADJ	f	p
-chouettes	chouet	NOM	-	p
+chouettes	chouette	NOM	-	p
 chouina	chouiner	VER	-	-
 chouinai	chouiner	VER	-	-
 chouinaient	chouiner	VER	-	-
@@ -31196,7 +31196,7 @@ chroniqueriez	chroniquer	VER	-	-
 chroniquerions	chroniquer	VER	-	-
 chroniquerons	chroniquer	VER	-	-
 chroniqueront	chroniquer	VER	-	-
-chroniques	chronic	NOM	m	p
+chroniques	chronique	NOM	m	p
 chroniques	chroniquer	VER	-	-
 chroniqueur	chroniqueur	NOM	m	s
 chroniqueurs	chroniqueur	NOM	-	p
@@ -31367,7 +31367,7 @@ chuteriez	chuter	VER	-	-
 chuterions	chuter	VER	-	-
 chuterons	chuter	VER	-	-
 chuteront	chuter	VER	-	-
-chutes	chut	NOM	f	p
+chutes	chute	NOM	f	p
 chutes	chuter	VER	-	-
 chutez	chuter	VER	-	-
 chutiez	chuter	VER	-	-
@@ -31734,7 +31734,7 @@ cieux	cieux	NOM	-	p
 cigale	cigale	NOM	-	s
 cigales	cigale	NOM	-	p
 cigare	cigare	NOM	m	s
-cigares	cigar	NOM	-	p
+cigares	cigare	NOM	-	p
 cigarette	cigarette	NOM	f	s
 cigarettes	cigarette	NOM	f	p
 cigogne	cigogne	NOM	f	s
@@ -31788,7 +31788,7 @@ cimenté	cimenter	VER	m	s
 cimentée	cimenter	VER	f	s
 cimentées	cimenter	VER	f	p
 cimentés	cimenter	VER	m	p
-cimes	cim	NOM	-	p
+cimes	cime	NOM	-	p
 cimetière	cimetière	NOM	m	s
 cimetières	cimetière	NOM	-	p
 cinq	cinq	NUM	-	p
@@ -32493,7 +32493,7 @@ classerions	classer	VER	-	-
 classerons	classer	VER	-	-
 classeront	classer	VER	-	-
 classers	classer	NOM	m	p
-classes	class	NOM	f	p
+classes	classe	NOM	f	p
 classes	classer	VER	-	-
 classeur	classeur	NOM	m	s
 classeurs	classeur	NOM	m	p
@@ -32549,7 +32549,7 @@ classique	classic	ADJ	f	s
 classique	classique	NOM	e	s
 classiquement	classiquement	ADV	-	-
 classiques	classic	ADJ	f	p
-classiques	classic	NOM	-	p
+classiques	classique	NOM	-	p
 classons	classer	VER	-	-
 classâmes	classer	VER	-	-
 classât	classer	VER	-	-
@@ -32566,7 +32566,7 @@ classés	classer	VER	m	p
 claudication	claudication	NOM	f	s
 claudications	claudication	NOM	f	p
 clause	clause	NOM	f	s
-clauses	claus	NOM	f	p
+clauses	clause	NOM	f	p
 claustration	claustration	NOM	f	s
 claustrations	claustration	NOM	f	p
 claustrophobie	claustrophobie	NOM	f	s
@@ -32753,7 +32753,7 @@ cliniciennes	clinicienne	NOM	f	p
 cliniciens	clinicien	NOM	-	p
 clinique	clinique	NOM	f	s
 cliniquement	cliniquement	ADV	-	-
-cliniques	clinic	NOM	f	p
+cliniques	clinique	NOM	f	p
 clins	clin	NOM	-	p
 clip	clip	NOM	m	s
 clippa	clipper	VER	-	-
@@ -33534,7 +33534,7 @@ coderiez	coder	VER	-	-
 coderions	coder	VER	-	-
 coderons	coder	VER	-	-
 coderont	coder	VER	-	-
-codes	cod	NOM	-	p
+codes	code	NOM	-	p
 codes	coder	VER	-	-
 codes-barres	code-barres	NOM	m	p
 codex	codex	NOM	m	s
@@ -33880,7 +33880,7 @@ cohabitée	cohabiter	VER	f	s
 cohabitées	cohabiter	VER	f	p
 cohabités	cohabiter	VER	m	p
 cohorte	cohorte	NOM	f	s
-cohortes	cohort	NOM	-	p
+cohortes	cohorte	NOM	-	p
 cohue	cohue	NOM	f	s
 cohues	cohue	NOM	f	p
 cohérence	cohérence	NOM	f	s
@@ -34109,7 +34109,7 @@ collecteriez	collecter	VER	-	-
 collecterions	collecter	VER	-	-
 collecterons	collecter	VER	-	-
 collecteront	collecter	VER	-	-
-collectes	collect	NOM	f	p
+collectes	collecte	NOM	f	p
 collectes	collecter	VER	-	-
 collecteur	collecteur	NOM	m	s
 collecteurs	collecteur	NOM	m	p
@@ -34201,7 +34201,7 @@ collerions	coller	VER	-	-
 collerons	coller	VER	-	-
 colleront	coller	VER	-	-
 collers	coller	NOM	m	p
-colles	coll	NOM	-	p
+colles	colle	NOM	-	p
 colles	coller	VER	-	-
 collet	collet	NOM	m	s
 collets	collet	NOM	m	p
@@ -34243,7 +34243,7 @@ collimateurs	collimateur	NOM	m	p
 collimation	collimation	NOM	f	s
 collimations	collimation	NOM	f	p
 colline	colline	NOM	f	s
-collines	collin	NOM	f	p
+collines	colline	NOM	f	p
 collions	coller	VER	-	-
 collision	collision	NOM	f	s
 collisions	collision	NOM	-	p
@@ -34259,7 +34259,7 @@ collocation	collocation	NOM	f	s
 collocations	collocation	NOM	f	p
 collons	coller	VER	-	-
 colloque	colloque	NOM	m	s
-colloques	colloc	NOM	-	p
+colloques	colloque	NOM	-	p
 colloïde	colloïde	NOM	m	s
 colloïdes	colloïde	NOM	m	p
 collusion	collusion	NOM	f	s
@@ -34396,7 +34396,7 @@ colonialismes	colonialisme	NOM	m	p
 colonialiste	colonialiste	NOM	f	s
 colonialistes	colonialiste	NOM	f	p
 colonie	colonie	NOM	f	s
-colonies	coloni	NOM	m	p
+colonies	colonie	NOM	m	p
 colonisa	coloniser	VER	-	-
 colonisai	coloniser	VER	-	-
 colonisaient	coloniser	VER	-	-
@@ -34818,7 +34818,7 @@ commanderions	commander	VER	-	-
 commanderons	commander	VER	-	-
 commanderont	commander	VER	-	-
 commanders	commander	NOM	e	p
-commandes	command	NOM	f	p
+commandes	commande	NOM	f	p
 commandes	commander	VER	-	-
 commandeur	commandeur	NOM	m	s
 commandeurs	commandeur	NOM	m	p
@@ -36286,7 +36286,7 @@ compresseriez	compresser	VER	-	-
 compresserions	compresser	VER	-	-
 compresserons	compresser	VER	-	-
 compresseront	compresser	VER	-	-
-compresses	compress	NOM	-	p
+compresses	compresse	NOM	-	p
 compresses	compresser	VER	-	-
 compresseur	compresseur	NOM	m	s
 compresseurs	compresseur	NOM	-	p
@@ -39158,7 +39158,7 @@ consigneriez	consigner	VER	-	-
 consignerions	consigner	VER	-	-
 consignerons	consigner	VER	-	-
 consigneront	consigner	VER	-	-
-consignes	consign	NOM	f	p
+consignes	consigne	NOM	f	p
 consignes	consigner	VER	-	-
 consignez	consigner	VER	-	-
 consigniez	consigner	VER	-	-
@@ -39251,7 +39251,7 @@ consolerions	consoler	VER	-	-
 consolerons	consoler	VER	-	-
 consoleront	consoler	VER	-	-
 consolers	consoler	NOM	e	p
-consoles	consol	NOM	f	p
+consoles	console	NOM	f	p
 consoles	consoler	VER	-	-
 consolez	consoler	VER	-	-
 consolida	consolider	VER	-	-
@@ -39457,7 +39457,7 @@ constant	constant	ADJ	m	s
 constante	constant	ADJ	f	s
 constante	constante	NOM	f	s
 constantes	constant	ADJ	f	p
-constantes	constant	NOM	-	p
+constantes	constante	NOM	-	p
 constants	constant	ADJ	e	p
 constat	constat	NOM	m	s
 constata	constater	VER	-	-
@@ -40067,7 +40067,7 @@ contestés	contester	VER	m	p
 conteur	conteur	NOM	m	s
 conteurs	conteur	NOM	-	p
 contexte	contexte	NOM	m	s
-contextes	context	NOM	-	p
+contextes	contexte	NOM	-	p
 contextualisa	contextualiser	VER	-	-
 contextualisai	contextualiser	VER	-	-
 contextualisaient	contextualiser	VER	-	-
@@ -40448,7 +40448,7 @@ contrainte	contraint	ADJ	f	s
 contrainte	contrainte	NOM	f	s
 contrainte	contraindre	VER	f	s
 contraintes	contraint	ADJ	f	p
-contraintes	contraint	NOM	f	p
+contraintes	contrainte	NOM	f	p
 contraintes	contraindre	VER	f	p
 contraints	contraint	ADJ	e	p
 contraints	contraindre	VER	m	p
@@ -40534,7 +40534,7 @@ contrasteriez	contraster	VER	-	-
 contrasterions	contraster	VER	-	-
 contrasterons	contraster	VER	-	-
 contrasteront	contraster	VER	-	-
-contrastes	contrast	NOM	-	p
+contrastes	contraste	NOM	-	p
 contrastes	contraster	VER	-	-
 contrastez	contraster	VER	-	-
 contrastiez	contraster	VER	-	-
@@ -40959,7 +40959,7 @@ contrèrent	contrer	VER	-	-
 contré	contrer	VER	m	s
 contrée	contrée	NOM	f	s
 contrée	contrer	VER	f	s
-contrées	contré	NOM	f	p
+contrées	contrée	NOM	f	p
 contrées	contrer	VER	f	p
 contrés	contrer	VER	m	p
 contrôla	contrôler	VER	-	-
@@ -41569,7 +41569,7 @@ coopérateurs	coopérateur	NOM	-	p
 coopération	coopération	NOM	f	s
 coopérations	coopération	NOM	f	p
 coopérative	coopérative	NOM	f	s
-coopératives	coopératif	NOM	-	p
+coopératives	coopérative	NOM	-	p
 coopérer	coopérer	VER	-	-
 coopérera	coopérer	VER	-	-
 coopérerai	coopérer	VER	-	-
@@ -41899,7 +41899,7 @@ cordelette	cordelette	NOM	f	s
 cordelettes	cordelette	NOM	f	p
 corderie	corderie	NOM	f	s
 corderies	corderie	NOM	f	p
-cordes	cord	NOM	f	p
+cordes	corde	NOM	f	p
 cordial	cordial	ADJ	m	s
 cordiale	cordial	ADJ	f	s
 cordialement	cordialement	ADJ	m	s
@@ -41974,7 +41974,7 @@ cornerions	corner	VER	-	-
 cornerons	corner	VER	-	-
 corneront	corner	VER	-	-
 corners	corner	NOM	m	p
-cornes	corn	NOM	-	p
+cornes	corne	NOM	-	p
 cornes	corner	VER	-	-
 cornet	cornet	NOM	m	s
 cornets	cornet	NOM	-	p
@@ -42352,7 +42352,7 @@ corsages	corsage	NOM	m	p
 corsai	corser	VER	-	-
 corsaient	corser	VER	-	-
 corsaire	corsaire	NOM	m	s
-corsaires	corsair	NOM	-	p
+corsaires	corsaire	NOM	-	p
 corsais	corser	VER	-	-
 corsait	corser	VER	-	-
 corsant	corser	VER	-	-
@@ -42427,7 +42427,7 @@ coréennes	coréen	NOM	f	p
 coréens	coréen	ADJ	m	p
 coréens	coréen	NOM	m	p
 cosaque	cosaque	NOM	m	s
-cosaques	cosac	NOM	m	p
+cosaques	cosaque	NOM	m	p
 cosigna	cosigner	VER	-	-
 cosignai	cosigner	VER	-	-
 cosignaient	cosigner	VER	-	-
@@ -42579,7 +42579,7 @@ coteriez	coter	VER	-	-
 coterions	coter	VER	-	-
 coterons	coter	VER	-	-
 coteront	coter	VER	-	-
-cotes	cot	NOM	m	p
+cotes	cote	NOM	m	p
 cotes	coter	VER	-	-
 cotez	coter	VER	-	-
 cotiez	coter	VER	-	-
@@ -42725,7 +42725,7 @@ coucherions	coucher	VER	-	-
 coucherons	coucher	VER	-	-
 coucheront	coucher	VER	-	-
 couchers	coucher	NOM	-	p
-couches	couch	NOM	f	p
+couches	couche	NOM	f	p
 couches	coucher	VER	-	-
 couchette	couchette	NOM	f	s
 couchettes	couchette	NOM	f	p
@@ -42751,7 +42751,7 @@ coucou	coucou	NOM	m	s
 coucous	coucou	NOM	m	p
 coud	coudre	VER	-	-
 coude	coude	NOM	m	s
-coudes	coud	NOM	-	p
+coudes	coude	NOM	-	p
 coudra	coudre	VER	-	-
 coudrai	coudre	VER	-	-
 coudraient	coudre	VER	-	-
@@ -42910,7 +42910,7 @@ coulèrent	couler	VER	-	-
 coulé	couler	VER	m	s
 coulée	coulée	NOM	f	s
 coulée	couler	VER	f	s
-coulées	coulé	NOM	-	p
+coulées	coulée	NOM	-	p
 coulées	couler	VER	f	p
 coulés	couler	VER	m	p
 counseling	counseling	NOM	m	s
@@ -43604,7 +43604,7 @@ coûtés	coûter	VER	m	p
 cpu	cpu	NOM	m	s
 cpus	cpu	NOM	m	p
 crabe	crabe	NOM	m	s
-crabes	crab	NOM	-	p
+crabes	crabe	NOM	-	p
 cracha	cracher	VER	-	-
 crachai	cracher	VER	-	-
 crachaient	cracher	VER	-	-
@@ -43686,7 +43686,7 @@ crains	craindre	VER	-	-
 craint	craindre	VER	m	s
 crainte	crainte	NOM	f	s
 crainte	craindre	VER	f	s
-craintes	craint	NOM	-	p
+craintes	crainte	NOM	-	p
 craintes	craindre	VER	f	p
 craints	craindre	VER	m	p
 crama	cramer	VER	-	-
@@ -43953,7 +43953,7 @@ crashés	crasher	VER	m	p
 crasse	crasse	NOM	f	s
 crasses	crasse	NOM	f	p
 cratère	cratère	NOM	m	s
-cratères	crater	NOM	-	p
+cratères	cratère	NOM	-	p
 cravacha	cravacher	VER	-	-
 cravachai	cravacher	VER	-	-
 cravachaient	cravacher	VER	-	-
@@ -44214,7 +44214,7 @@ criez	crier	VER	-	-
 criiez	crier	VER	-	-
 criions	crier	VER	-	-
 crime	crime	NOM	m	s
-crimes	crim	NOM	-	p
+crimes	crime	NOM	-	p
 criminalisa	criminaliser	VER	-	-
 criminalisai	criminaliser	VER	-	-
 criminalisaient	criminaliser	VER	-	-
@@ -44280,7 +44280,7 @@ criquet	criquet	NOM	m	s
 criquets	criquet	NOM	-	p
 cris	cri	NOM	m	p
 crise	crise	NOM	f	s
-crises	cris	NOM	f	p
+crises	crise	NOM	f	p
 crispa	crisper	VER	-	-
 crispai	crisper	VER	-	-
 crispaient	crisper	VER	-	-
@@ -44442,7 +44442,7 @@ critiqueriez	critiquer	VER	-	-
 critiquerions	critiquer	VER	-	-
 critiquerons	critiquer	VER	-	-
 critiqueront	critiquer	VER	-	-
-critiques	critic	NOM	m	p
+critiques	critique	NOM	m	p
 critiques	critiquer	VER	-	-
 critiquez	critiquer	VER	-	-
 critiquiez	critiquer	VER	-	-
@@ -44953,7 +44953,7 @@ cruelles	cruel	ADJ	f	p
 cruelles	cruelle	NOM	f	p
 cruels	cruel	ADJ	e	p
 cruels	cruel	NOM	m	p
-crues	cru	NOM	-	p
+crues	crue	NOM	-	p
 crues	croire	VER	f	p
 cruisa	cruiser	VER	-	-
 cruisai	cruiser	VER	-	-
@@ -45436,7 +45436,7 @@ crêpée	crêper	VER	f	s
 crêpées	crêper	VER	f	p
 crêpés	crêper	VER	m	p
 crête	crête	NOM	f	s
-crêtes	crêt	NOM	-	p
+crêtes	crête	NOM	-	p
 crû	croître	VER	m	s
 crûment	crûment	ADV	-	-
 crûmes	croire	VER	-	-
@@ -45454,7 +45454,7 @@ cubaines	cubain	NOM	f	p
 cubains	cubain	ADJ	m	p
 cubains	cubain	NOM	m	p
 cube	cube	NOM	m	s
-cubes	cub	NOM	-	p
+cubes	cube	NOM	-	p
 cubisme	cubisme	NOM	m	s
 cubismes	cubisme	NOM	m	p
 cueillaient	cueillir	VER	-	-
@@ -45764,7 +45764,7 @@ culpabilité	culpabilité	NOM	f	s
 culpabilités	culpabilité	NOM	f	p
 culs	cul	NOM	m	p
 culte	culte	NOM	m	s
-cultes	cult	NOM	-	p
+cultes	culte	NOM	-	p
 cultissime	cultissime	NOM	m	s
 cultissimes	cultissime	NOM	m	p
 cultiva	cultiver	VER	-	-
@@ -46057,7 +46057,7 @@ cuvèrent	cuver	VER	-	-
 cuvé	cuver	VER	m	s
 cuvée	cuvée	NOM	f	s
 cuvée	cuver	VER	f	s
-cuvées	cuvé	NOM	-	p
+cuvées	cuvée	NOM	-	p
 cuvées	cuver	VER	f	p
 cuvés	cuver	VER	m	p
 cuîmes	cuir	VER	-	-
@@ -46108,7 +46108,7 @@ cycliquement	cycliquement	ADV	-	-
 cyclisme	cyclisme	NOM	m	s
 cyclismes	cyclisme	NOM	m	p
 cycliste	cycliste	NOM	m	s
-cyclistes	cyclist	NOM	-	p
+cyclistes	cycliste	NOM	-	p
 cyclomoteur	cyclomoteur	NOM	m	s
 cyclomoteurs	cyclomoteur	NOM	m	p
 cyclone	cyclone	NOM	m	s
@@ -46126,7 +46126,7 @@ cylindres	cylindre	NOM	m	p
 cylindrée	cylindrée	NOM	f	s
 cylindrées	cylindrée	NOM	-	p
 cymbale	cymbale	NOM	f	s
-cymbales	cymbal	NOM	-	p
+cymbales	cymbale	NOM	-	p
 cyniquement	cyniquement	ADV	-	-
 cynisme	cynisme	NOM	m	s
 cynismes	cynisme	NOM	m	p
@@ -46407,7 +46407,7 @@ céramologues	céramologue	NOM	m	p
 cérium	cérium	NOM	m	s
 cériums	cérium	NOM	m	p
 céréale	céréale	NOM	m	s
-céréales	céréal	NOM	m	p
+céréales	céréale	NOM	m	p
 céréaliculture	céréaliculture	NOM	f	s
 céréalicultures	céréaliculture	NOM	f	p
 céréalier	céréalier	NOM	m	s
@@ -46434,7 +46434,7 @@ cétones	cétone	NOM	f	p
 côlon	côlon	NOM	m	s
 côlons	côlon	NOM	m	p
 cône	cône	NOM	m	s
-cônes	côn	NOM	-	p
+cônes	cône	NOM	-	p
 côte	côte	NOM	f	s
 côtelette	côtelette	NOM	-	s
 côtelettes	côtelette	NOM	-	p
@@ -46810,7 +46810,7 @@ danois	danois	NOM	m	p
 danoise	danois	ADJ	f	s
 danoise	danois	NOM	f	s
 danoises	danois	ADJ	f	p
-danoises	danois	NOM	f	p
+danoises	danoise	NOM	f	p
 dans	dans	PRE	-	-
 dansa	danser	VER	-	-
 dansai	danser	VER	-	-
@@ -46839,7 +46839,7 @@ danseriez	danser	VER	-	-
 danserions	danser	VER	-	-
 danserons	danser	VER	-	-
 danseront	danser	VER	-	-
-danses	dans	NOM	f	p
+danses	danse	NOM	f	p
 danses	danser	VER	-	-
 danseur	danseur	NOM	m	s
 danseurs	danseur	NOM	-	p
@@ -46924,7 +46924,7 @@ dateriez	dater	VER	-	-
 daterions	dater	VER	-	-
 daterons	dater	VER	-	-
 dateront	dater	VER	-	-
-dates	dat	NOM	f	p
+dates	date	NOM	f	p
 dates	dater	VER	-	-
 datez	dater	VER	-	-
 datiez	dater	VER	-	-
@@ -47140,7 +47140,7 @@ demanderions	demander	VER	-	-
 demanderons	demander	VER	-	-
 demanderont	demander	VER	-	-
 demanders	demander	NOM	e	p
-demandes	demand	NOM	f	p
+demandes	demande	NOM	f	p
 demandes	demander	VER	-	-
 demandeur	demandeur	ADJ	m	s
 demandeur	demandeur	NOM	m	s
@@ -47219,7 +47219,7 @@ demi-cercles	demi-cercle	NOM	m	p
 demi-douzaine	demi-douzaine	NOM	f	s
 demi-douzaines	demi-douzaine	NOM	f	p
 demi-finale	demi-finale	NOM	f	s
-demi-finales	demi-final	NOM	-	p
+demi-finales	demi-finale	NOM	-	p
 demi-frère	demi-frère	NOM	m	s
 demi-frères	demi-frère	NOM	m	p
 demi-heure	demi-heure	NOM	f	s
@@ -47327,7 +47327,7 @@ dentellières	dentellière	NOM	f	p
 dentifrice	dentifrice	NOM	m	s
 dentifrices	dentifrice	NOM	m	p
 dentiste	dentiste	NOM	m	s
-dentistes	dentist	NOM	-	p
+dentistes	dentiste	NOM	-	p
 dentition	dentition	NOM	f	s
 dentitions	dentition	NOM	f	p
 dentraînement	dentraînement	ADV	-	-
@@ -47423,7 +47423,7 @@ descendîmes	descendre	VER	-	-
 descendît	descendre	VER	-	-
 descendîtes	descendre	VER	-	-
 descente	descente	NOM	f	s
-descentes	descent	NOM	f	p
+descentes	descente	NOM	f	p
 descripteur	descripteur	NOM	-	s
 descripteurs	descripteur	NOM	-	p
 descriptif	descriptif	NOM	m	s
@@ -47854,7 +47854,7 @@ destructions	destruction	NOM	f	p
 destructivité	destructivité	NOM	f	s
 destructivités	destructivité	NOM	f	p
 dette	dette	NOM	f	s
-dettes	det	NOM	f	p
+dettes	dette	NOM	f	p
 deuil	deuil	NOM	m	s
 deuils	deuil	NOM	m	p
 deutscha	deutscher	VER	-	-
@@ -48228,13 +48228,13 @@ diagnostiquées	diagnostiquer	VER	f	p
 diagnostiqués	diagnostiquer	VER	m	p
 diagonale	diagonale	NOM	f	s
 diagonalement	diagonalement	ADV	-	-
-diagonales	diagonal	NOM	-	p
+diagonales	diagonale	NOM	-	p
 diagramme	diagramme	NOM	m	s
 diagrammes	diagramme	NOM	-	p
 diakité	diakité	NOM	f	s
 diakités	diakité	NOM	f	p
 dialecte	dialecte	NOM	m	s
-dialectes	dialect	NOM	-	p
+dialectes	dialecte	NOM	-	p
 dialectique	dialectique	NOM	f	s
 dialectiques	dialectique	NOM	f	p
 dialectologie	dialectologie	NOM	f	s
@@ -49080,7 +49080,7 @@ dingue	dingue	NOM	m	s
 dingues	dingue	ADJ	e	p
 dingues	dingue	NOM	m	p
 dinosaure	dinosaure	NOM	m	s
-dinosaures	dinosaur	NOM	-	p
+dinosaures	dinosaure	NOM	-	p
 dinspection	dinspection	NOM	f	s
 dinspections	dinspection	NOM	f	p
 dinsuffisance	dinsuffisance	NOM	f	s
@@ -49102,7 +49102,7 @@ dioxygènes	dioxygène	NOM	m	p
 diphtérie	diphtérie	NOM	f	s
 diphtéries	diphtérie	NOM	f	p
 diplomate	diplomate	NOM	m	s
-diplomates	diplomat	NOM	-	p
+diplomates	diplomate	NOM	-	p
 diplomatie	diplomatie	NOM	f	s
 diplomaties	diplomatie	NOM	f	p
 diplomation	diplomation	NOM	f	s
@@ -49138,7 +49138,7 @@ directions	direction	NOM	f	p
 directive	directive	NOM	f	s
 directive-cadre	directive-cadre	NOM	f	s
 directive-cadres	directive-cadre	NOM	f	p
-directives	directif	NOM	f	p
+directives	directive	NOM	f	p
 directivité	directivité	NOM	f	s
 directivités	directivité	NOM	f	p
 directoire	directoire	NOM	m	s
@@ -50010,7 +50010,7 @@ disqualifiée	disqualifier	VER	f	s
 disqualifiées	disqualifier	VER	f	p
 disqualifiés	disqualifier	VER	m	p
 disque	disque	NOM	m	s
-disques	disc	NOM	m	p
+disques	disque	NOM	m	p
 disquette	disquette	NOM	f	s
 disquettes	disquette	NOM	-	p
 disruption	disruption	NOM	f	s
@@ -50856,7 +50856,7 @@ divertîmes	divertir	VER	-	-
 divertît	divertir	VER	-	-
 divertîtes	divertir	VER	-	-
 dividende	dividende	NOM	m	s
-dividendes	dividend	NOM	-	p
+dividendes	dividende	NOM	-	p
 divin	divin	NOM	m	s
 divination	divination	NOM	f	s
 divinations	divination	NOM	f	p
@@ -51152,7 +51152,7 @@ dolomies	dolomie	NOM	f	p
 doléance	doléance	NOM	f	s
 doléances	doléance	NOM	f	p
 domaine	domaine	NOM	m	s
-domaines	domain	NOM	m	p
+domaines	domaine	NOM	m	p
 domanialité	domanialité	NOM	f	s
 domanialités	domanialité	NOM	f	p
 domestication	domestication	NOM	f	s
@@ -51419,7 +51419,7 @@ donnée	donné	ADJ	f	s
 donnée	donnée	NOM	f	s
 donnée	donner	VER	f	s
 données	donné	ADJ	f	p
-données	donné	NOM	f	p
+données	donnée	NOM	f	p
 données	donner	VER	f	p
 donnés	donné	ADJ	e	p
 donnés	donner	VER	m	p
@@ -52109,7 +52109,7 @@ dramaturges	dramaturge	NOM	e	p
 dramaturgie	dramaturgie	NOM	f	s
 dramaturgies	dramaturgie	NOM	f	p
 drame	drame	NOM	m	s
-drames	dram	NOM	-	p
+drames	drame	NOM	-	p
 drap	drap	NOM	m	s
 drapa	draper	VER	-	-
 drapai	draper	VER	-	-
@@ -52394,7 +52394,7 @@ droppées	dropper	VER	f	p
 droppés	dropper	VER	m	p
 drops	drop	NOM	m	p
 druide	druide	NOM	-	s
-druides	druid	NOM	-	p
+druides	druide	NOM	-	p
 druidisme	druidisme	NOM	m	s
 druidismes	druidisme	NOM	m	p
 drum	drum	NOM	m	s
@@ -52438,7 +52438,7 @@ dument	dument	ADV	-	-
 dumping	dumping	NOM	m	s
 dumpings	dumping	NOM	m	p
 dune	dune	NOM	-	s
-dunes	dun	NOM	-	p
+dunes	dune	NOM	-	p
 duo	duo	NOM	m	s
 duodénum	duodénum	NOM	m	s
 duodénums	duodénum	NOM	m	p
@@ -52624,7 +52624,7 @@ durée	duré	ADJ	f	s
 durée	durée	NOM	f	s
 durée	durer	VER	f	s
 durées	duré	ADJ	f	p
-durées	duré	NOM	f	p
+durées	durée	NOM	f	p
 durées	durer	VER	f	p
 durés	duré	ADJ	m	p
 durés	durer	VER	m	p
@@ -52646,7 +52646,7 @@ dynamique	dynamic	ADJ	f	s
 dynamique	dynamique	NOM	f	s
 dynamiquement	dynamiquement	ADV	-	-
 dynamiques	dynamic	ADJ	f	p
-dynamiques	dynamic	NOM	f	p
+dynamiques	dynamique	NOM	f	p
 dynamisa	dynamiser	VER	-	-
 dynamisai	dynamiser	VER	-	-
 dynamisaient	dynamiser	VER	-	-
@@ -55815,7 +55815,7 @@ décontractés	décontracté	ADJ	m	p
 décontractés	décontracter	VER	m	p
 déconventionnement	déconventionnement	ADV	-	-
 déconvenue	déconvenue	NOM	f	s
-déconvenues	déconvenu	NOM	-	p
+déconvenues	déconvenue	NOM	-	p
 décor	décor	NOM	m	s
 décora	décorer	VER	-	-
 décorai	décorer	VER	-	-
@@ -56004,7 +56004,7 @@ découperions	découper	VER	-	-
 découperons	découper	VER	-	-
 découperont	découper	VER	-	-
 découpers	découper	NOM	f	p
-découpes	découp	NOM	-	p
+découpes	découpe	NOM	-	p
 découpes	découper	VER	-	-
 découpez	découper	VER	-	-
 découpiez	découper	VER	-	-
@@ -56137,7 +56137,7 @@ découverte	découvert	ADJ	f	s
 découverte	découverte	NOM	f	s
 découverte	découvrir	VER	f	s
 découvertes	découvert	ADJ	f	p
-découvertes	découvert	NOM	f	p
+découvertes	découverte	NOM	f	p
 découvertes	découvrir	VER	f	p
 découverts	découvert	ADJ	e	p
 découverts	découvrir	VER	m	p
@@ -57122,7 +57122,7 @@ défaisons	défaire	VER	-	-
 défait	défaire	VER	m	s
 défaite	défaite	NOM	f	s
 défaite	défaire	VER	f	s
-défaites	défait	NOM	f	p
+défaites	défaite	NOM	f	p
 défaites	défaire	VER	f	p
 défaitisme	défaitisme	NOM	m	s
 défaitismes	défaitisme	NOM	m	p
@@ -61883,7 +61883,7 @@ dépenseriez	dépenser	VER	-	-
 dépenserions	dépenser	VER	-	-
 dépenserons	dépenser	VER	-	-
 dépenseront	dépenser	VER	-	-
-dépenses	dépens	NOM	f	p
+dépenses	dépense	NOM	f	p
 dépenses	dépenser	VER	-	-
 dépensez	dépenser	VER	-	-
 dépensiez	dépenser	VER	-	-
@@ -68110,7 +68110,7 @@ ejaculations	ejaculation	NOM	f	p
 eldorado	eldorado	NOM	m	s
 eldorados	eldorado	NOM	m	p
 elfe	elfe	NOM	-	s
-elfes	elf	NOM	-	p
+elfes	elfe	NOM	-	p
 elite	elite	NOM	m	s
 elites	elite	NOM	m	p
 elle	elle	PRO	f	s
@@ -68118,7 +68118,7 @@ elles	elles	PRO	f	p
 elles-même	elles-même	ADJ	m	s
 elles-mêmes	elles-même	ADJ	e	p
 ellipse	ellipse	NOM	f	s
-ellipses	ellips	NOM	-	p
+ellipses	ellipse	NOM	-	p
 email	email	NOM	m	s
 emails	email	NOM	-	p
 emballa	emballer	VER	-	-
@@ -69628,7 +69628,7 @@ empreint	empreint	ADJ	m	s
 empreinte	empreint	ADJ	f	s
 empreinte	empreinte	NOM	f	s
 empreintes	empreint	ADJ	f	p
-empreintes	empreint	NOM	f	p
+empreintes	empreinte	NOM	f	p
 empreints	empreint	ADJ	m	p
 empressa	empresser	VER	-	-
 empressai	empresser	VER	-	-
@@ -70087,7 +70087,7 @@ enceint	enceint	ADJ	m	s
 enceinte	enceint	ADJ	f	s
 enceinte	enceinte	NOM	f	s
 enceintes	enceint	ADJ	f	p
-enceintes	enceint	NOM	f	p
+enceintes	enceinte	NOM	f	p
 enceints	enceint	ADJ	m	p
 encellulement	encellulement	ADV	-	-
 encens	encens	NOM	m	s
@@ -70916,7 +70916,7 @@ endiguées	endiguer	VER	f	p
 endigués	endiguer	VER	m	p
 endions	ender	VER	-	-
 endive	endive	NOM	-	s
-endives	endif	NOM	-	p
+endives	endive	NOM	-	p
 endocrinologie	endocrinologie	NOM	f	s
 endocrinologies	endocrinologie	NOM	f	p
 endocrinologue	endocrinologue	NOM	m	s
@@ -73780,7 +73780,7 @@ entendît	entendre	VER	-	-
 entendîtes	entendre	VER	-	-
 entent	enter	VER	-	-
 entente	entente	NOM	f	s
-ententes	entent	NOM	f	p
+ententes	entente	NOM	f	p
 enter	enter	VER	-	-
 entera	enter	VER	-	-
 enterai	enter	VER	-	-
@@ -74479,7 +74479,7 @@ entreprirent	entreprendre	VER	-	-
 entrepris	entreprendre	VER	-	-
 entreprise	entreprise	NOM	e	s
 entreprise	entreprendre	VER	-	-
-entreprises	entrepris	NOM	m	p
+entreprises	entreprise	NOM	m	p
 entreprises	entreprendre	VER	-	-
 entreprisse	entreprendre	VER	-	-
 entreprissent	entreprendre	VER	-	-
@@ -74626,7 +74626,7 @@ entrevoyons	entrevoir	VER	-	-
 entrevu	entrevoir	VER	m	s
 entrevue	entrevue	NOM	f	s
 entrevue	entrevoir	VER	f	s
-entrevues	entrevu	NOM	f	p
+entrevues	entrevue	NOM	f	p
 entrevues	entrevoir	VER	f	p
 entrevus	entrevoir	VER	m	p
 entrevîmes	entrevoir	VER	-	-
@@ -74688,7 +74688,7 @@ entrée	entré	ADJ	f	s
 entrée	entrée	NOM	e	s
 entrée	entrer	VER	f	s
 entrées	entré	ADJ	f	p
-entrées	entré	NOM	-	p
+entrées	entrée	NOM	-	p
 entrées	entrer	VER	f	p
 entrés	entré	ADJ	e	p
 entrés	entrer	VER	m	p
@@ -74950,7 +74950,7 @@ envieriez	envier	VER	-	-
 envierions	envier	VER	-	-
 envierons	envier	VER	-	-
 envieront	envier	VER	-	-
-envies	envi	NOM	-	p
+envies	envie	NOM	-	p
 envies	envier	VER	-	-
 enviez	envier	VER	-	-
 enviiez	envier	VER	-	-
@@ -75066,7 +75066,7 @@ envolée	envolé	ADJ	f	s
 envolée	envolée	NOM	f	s
 envolée	envoler	VER	f	s
 envolées	envolé	ADJ	f	p
-envolées	envolé	NOM	-	p
+envolées	envolée	NOM	-	p
 envolées	envoler	VER	f	p
 envolés	envolé	ADJ	m	p
 envolés	envoler	VER	m	p
@@ -75351,7 +75351,7 @@ escaladée	escalader	VER	f	s
 escaladées	escalader	VER	f	p
 escaladés	escalader	VER	m	p
 escale	escale	NOM	f	s
-escales	escal	NOM	-	p
+escales	escale	NOM	-	p
 escalier	escalier	NOM	m	s
 escaliers	escalier	NOM	-	p
 escalope	escalope	NOM	-	s
@@ -75396,7 +75396,7 @@ escamotée	escamoter	VER	f	s
 escamotées	escamoter	VER	f	p
 escamotés	escamoter	VER	m	p
 escapade	escapade	NOM	f	s
-escapades	escapad	NOM	f	p
+escapades	escapade	NOM	f	p
 escarcelle	escarcelle	NOM	f	s
 escarcelles	escarcelle	NOM	f	p
 escargot	escargot	NOM	m	s
@@ -77889,7 +77889,7 @@ exorcisme	exorcisme	NOM	m	s
 exorcismes	exorcisme	NOM	m	p
 exorcisons	exorciser	VER	-	-
 exorciste	exorciste	NOM	f	s
-exorcistes	exorcist	NOM	-	p
+exorcistes	exorciste	NOM	-	p
 exorcisâmes	exorciser	VER	-	-
 exorcisât	exorciser	VER	-	-
 exorcisâtes	exorciser	VER	-	-
@@ -79267,7 +79267,7 @@ fabriqueriez	fabriquer	VER	-	-
 fabriquerions	fabriquer	VER	-	-
 fabriquerons	fabriquer	VER	-	-
 fabriqueront	fabriquer	VER	-	-
-fabriques	fabric	NOM	-	p
+fabriques	fabrique	NOM	-	p
 fabriques	fabriquer	VER	-	-
 fabriquez	fabriquer	VER	-	-
 fabriquiez	fabriquer	VER	-	-
@@ -79603,7 +79603,7 @@ faillissiez	faillir	VER	-	-
 faillissions	faillir	VER	-	-
 faillit	faillir	VER	-	-
 faillite	faillite	NOM	f	s
-faillites	faillit	NOM	-	p
+faillites	faillite	NOM	-	p
 faillons	faillir	VER	-	-
 faillîmes	faillir	VER	-	-
 faillît	faillir	VER	-	-
@@ -79808,7 +79808,7 @@ familiés	familier	VER	m	p
 famille	famille	NOM	f	s
 familles	famille	NOM	f	p
 famine	famine	NOM	f	s
-famines	famin	NOM	-	p
+famines	famine	NOM	-	p
 fan	fan	ADJ	m	s
 fan	fan	NOM	e	s
 fan-fiction	fan-fiction	NOM	f	s
@@ -79827,7 +79827,7 @@ fanasses	faner	VER	-	-
 fanassiez	faner	VER	-	-
 fanassions	faner	VER	-	-
 fanatique	fanatique	NOM	e	s
-fanatiques	fanatic	NOM	-	p
+fanatiques	fanatique	NOM	-	p
 fanatisme	fanatisme	NOM	m	s
 fanatismes	fanatisme	NOM	m	p
 fanaux	fanal	NOM	m	p
@@ -79977,7 +79977,7 @@ fanés	faner	VER	m	p
 faon	faon	NOM	f	s
 faons	faon	NOM	f	p
 farce	farce	NOM	f	s
-farces	farc	NOM	-	p
+farces	farce	NOM	-	p
 farci	farcir	VER	m	s
 farcie	farcir	VER	f	s
 farcies	farcir	VER	f	p
@@ -80082,7 +80082,7 @@ farineriez	fariner	VER	-	-
 farinerions	fariner	VER	-	-
 farinerons	fariner	VER	-	-
 farineront	fariner	VER	-	-
-farines	farin	NOM	-	p
+farines	farine	NOM	-	p
 farines	fariner	VER	-	-
 farinez	fariner	VER	-	-
 fariniez	fariner	VER	-	-
@@ -80204,7 +80204,7 @@ fascisations	fascisation	NOM	f	p
 fascisme	fascisme	NOM	m	s
 fascismes	fascisme	NOM	m	p
 fasciste	fasciste	NOM	-	s
-fascistes	fascist	NOM	-	p
+fascistes	fasciste	NOM	-	p
 fashion	fashion	NOM	e	s
 fashionista	fashionista	NOM	-	s
 fashionistas	fashionista	NOM	-	p
@@ -80486,7 +80486,7 @@ faut-ile	faut-il	ADJ	f	s
 faut-iles	faut-il	ADJ	f	p
 faut-ils	faut-il	ADJ	m	p
 faute	faute	NOM	f	s
-fautes	faut	NOM	f	p
+fautes	faute	NOM	f	p
 fauteuil	fauteuil	NOM	m	s
 fauteuils	fauteuil	NOM	m	p
 fauteur	fauteur	NOM	m	s
@@ -80561,7 +80561,7 @@ favorisées	favoriser	VER	f	p
 favorisés	favorisé	ADJ	m	p
 favorisés	favoriser	VER	m	p
 favorite	favorite	NOM	f	s
-favorites	favorit	NOM	-	p
+favorites	favorite	NOM	-	p
 favoritisme	favoritisme	NOM	m	s
 favoritismes	favoritisme	NOM	m	p
 fax	fax	NOM	m	s
@@ -81531,7 +81531,7 @@ figiez	figer	VER	-	-
 figions	figer	VER	-	-
 figs	fig	NOM	f	p
 figue	figue	NOM	-	s
-figues	figu	NOM	-	p
+figues	figue	NOM	-	p
 figuier	figuier	NOM	m	s
 figuiers	figuier	NOM	m	p
 figura	figurer	VER	-	-
@@ -81638,7 +81638,7 @@ fileur	fileur	NOM	m	s
 fileurs	fileur	NOM	m	p
 filez	filer	VER	-	-
 filiale	filiale	NOM	f	s
-filiales	filial	NOM	f	p
+filiales	filiale	NOM	f	p
 filialisation	filialisation	NOM	f	s
 filialisations	filialisation	NOM	f	p
 filiation	filiation	NOM	f	s
@@ -81650,7 +81650,7 @@ filions	filer	VER	-	-
 filière	filière	NOM	f	s
 filières	filière	NOM	f	p
 fille	fille	NOM	f	s
-filles	fill	NOM	f	p
+filles	fille	NOM	f	p
 fillette	fillette	NOM	f	s
 fillettes	fillette	NOM	f	p
 filleul	filleul	NOM	m	s
@@ -81810,7 +81810,7 @@ finalisiez	finaliser	VER	-	-
 finalisions	finaliser	VER	-	-
 finalisons	finaliser	VER	-	-
 finaliste	finaliste	NOM	-	s
-finalistes	finalist	NOM	-	p
+finalistes	finaliste	NOM	-	p
 finalisâmes	finaliser	VER	-	-
 finalisât	finaliser	VER	-	-
 finalisâtes	finaliser	VER	-	-
@@ -81939,7 +81939,7 @@ finlandais	finlandais	NOM	m	p
 finlandaise	finlandais	ADJ	f	s
 finlandaise	finlandais	NOM	f	s
 finlandaises	finlandais	ADJ	f	p
-finlandaises	finlandais	NOM	f	p
+finlandaises	finlandaise	NOM	f	p
 finnois	finnois	NOM	m	s
 fins	fin	ADJ	m	p
 fins	fin	NOM	m	p
@@ -81959,7 +81959,7 @@ firewalls	firewall	NOM	m	p
 firmament	firmament	NOM	m	s
 firmaments	firmament	NOM	m	p
 firme	firme	NOM	f	s
-firmes	firm	NOM	-	p
+firmes	firme	NOM	-	p
 firmware	firmware	NOM	m	s
 firmwares	firmware	NOM	m	p
 fis	fi	NOM	f	p
@@ -82219,7 +82219,7 @@ flambèrent	flamber	VER	-	-
 flambé	flamber	VER	m	s
 flambée	flambée	NOM	f	s
 flambée	flamber	VER	f	s
-flambées	flambé	NOM	-	p
+flambées	flambée	NOM	-	p
 flambées	flamber	VER	f	p
 flambés	flamber	VER	m	p
 flamenco	flamenco	NOM	m	s
@@ -82310,7 +82310,7 @@ flanquées	flanquer	VER	f	p
 flanqués	flanquer	VER	m	p
 flans	flan	NOM	m	p
 flaque	flaque	NOM	f	s
-flaques	flac	NOM	-	p
+flaques	flaque	NOM	-	p
 flash	flash	NOM	e	s
 flash-back	flash-back	NOM	m	s
 flash-backs	flash-back	NOM	m	p
@@ -82844,7 +82844,7 @@ fluide	fluid	ADJ	f	s
 fluide	fluide	NOM	m	s
 fluidement	fluidement	ADV	-	-
 fluides	fluid	ADJ	f	p
-fluides	fluid	NOM	-	p
+fluides	fluide	NOM	-	p
 fluidifia	fluidifier	VER	-	-
 fluidifiai	fluidifier	VER	-	-
 fluidifiaient	fluidifier	VER	-	-
@@ -83203,7 +83203,7 @@ folkloristes	folkloriste	NOM	m	p
 folks	folk	NOM	e	p
 folle	folle	NOM	f	s
 follement	follement	ADV	-	-
-folles	foll	NOM	f	p
+folles	folle	NOM	f	p
 follower	follower	NOM	-	s
 followers	follower	NOM	-	p
 fomenta	fomenter	VER	-	-
@@ -83426,7 +83426,7 @@ fonds-en-dépôts	fonds-en-dépôt	NOM	m	p
 fondu	fondre	VER	m	s
 fondue	fondue	NOM	f	s
 fondue	fondre	VER	f	s
-fondues	fondu	NOM	-	p
+fondues	fondue	NOM	-	p
 fondues	fondre	VER	f	p
 fondus	fondre	VER	m	p
 fondâmes	fonder	VER	-	-
@@ -83763,7 +83763,7 @@ formeriez	former	VER	-	-
 formerions	former	VER	-	-
 formerons	former	VER	-	-
 formeront	former	VER	-	-
-formes	form	NOM	m	p
+formes	forme	NOM	m	p
 formes	former	VER	-	-
 formez	former	VER	-	-
 formidable	formidable	ADJ	e	s
@@ -83982,7 +83982,7 @@ fosses	fosse	NOM	-	p
 fossette	fossette	NOM	f	s
 fossettes	fossette	NOM	f	p
 fossile	fossile	NOM	m	s
-fossiles	fossil	NOM	-	p
+fossiles	fossile	NOM	-	p
 fossilisation	fossilisation	NOM	f	s
 fossilisations	fossilisation	NOM	f	p
 fossoyeur	fossoyeur	NOM	m	s
@@ -84191,7 +84191,7 @@ fouleriez	fouler	VER	-	-
 foulerions	fouler	VER	-	-
 foulerons	fouler	VER	-	-
 fouleront	fouler	VER	-	-
-foules	foul	NOM	f	p
+foules	foule	NOM	f	p
 foules	fouler	VER	-	-
 foulez	fouler	VER	-	-
 fouliez	fouler	VER	-	-
@@ -84208,7 +84208,7 @@ foulèrent	fouler	VER	-	-
 foulé	fouler	VER	m	s
 foulée	foulée	NOM	f	s
 foulée	fouler	VER	f	s
-foulées	foulé	NOM	-	p
+foulées	foulée	NOM	-	p
 foulées	fouler	VER	f	p
 foulés	fouler	VER	m	p
 foundation	foundation	NOM	f	s
@@ -84784,7 +84784,7 @@ fraiseriez	fraiser	VER	-	-
 fraiserions	fraiser	VER	-	-
 fraiserons	fraiser	VER	-	-
 fraiseront	fraiser	VER	-	-
-fraises	frais	NOM	-	p
+fraises	fraise	NOM	-	p
 fraises	fraiser	VER	-	-
 fraiseur	fraiseur	NOM	m	s
 fraiseurs	fraiseur	NOM	m	p
@@ -84856,7 +84856,7 @@ franchiront	franchir	VER	-	-
 franchis	franchi	ADJ	m	p
 franchis	franchir	VER	m	p
 franchise	franchise	NOM	f	s
-franchises	franchis	NOM	f	p
+franchises	franchise	NOM	f	p
 franchiseur	franchiseur	NOM	m	s
 franchiseurs	franchiseur	NOM	m	p
 franchissaient	franchir	VER	-	-
@@ -84984,7 +84984,7 @@ frapperions	frapper	VER	-	-
 frapperons	frapper	VER	-	-
 frapperont	frapper	VER	-	-
 frappers	frapper	NOM	m	p
-frappes	frapp	NOM	f	p
+frappes	frappe	NOM	f	p
 frappes	frapper	VER	-	-
 frappeur	frappeur	NOM	m	s
 frappeurs	frappeur	NOM	m	p
@@ -85120,7 +85120,7 @@ frauderiez	frauder	VER	-	-
 frauderions	frauder	VER	-	-
 frauderons	frauder	VER	-	-
 frauderont	frauder	VER	-	-
-fraudes	fraud	NOM	-	p
+fraudes	fraude	NOM	-	p
 fraudes	frauder	VER	-	-
 fraudeur	fraudeur	NOM	-	s
 fraudeurs	fraudeur	NOM	-	p
@@ -85385,7 +85385,7 @@ fricadelles	fricadelle	NOM	f	p
 fricassée	fricassée	NOM	f	s
 fricassées	fricassée	NOM	f	p
 friche	friche	NOM	-	s
-friches	frich	NOM	-	p
+friches	friche	NOM	-	p
 fricota	fricoter	VER	-	-
 fricotai	fricoter	VER	-	-
 fricotaient	fricoter	VER	-	-
@@ -85635,7 +85635,7 @@ frisées	friser	VER	f	p
 frisés	friser	VER	m	p
 frit	frire	VER	-	-
 frite	frite	NOM	f	s
-frites	frit	NOM	-	p
+frites	frite	NOM	-	p
 fritta	fritter	VER	-	-
 frittai	fritter	VER	-	-
 frittaient	fritter	VER	-	-
@@ -85818,7 +85818,7 @@ frontalités	frontalité	NOM	f	p
 frontispice	frontispice	NOM	m	s
 frontispices	frontispice	NOM	m	p
 frontière	frontière	NOM	f	s
-frontières	frontier	NOM	-	p
+frontières	frontière	NOM	-	p
 frontman	frontman	NOM	m	s
 frontmans	frontman	NOM	m	p
 fronton	fronton	NOM	m	s
@@ -86278,7 +86278,7 @@ fuiteriez	fuiter	VER	-	-
 fuiterions	fuiter	VER	-	-
 fuiterons	fuiter	VER	-	-
 fuiteront	fuiter	VER	-	-
-fuites	fuit	NOM	f	p
+fuites	fuite	NOM	f	p
 fuites	fuiter	VER	-	-
 fuitez	fuiter	VER	-	-
 fuitiez	fuiter	VER	-	-
@@ -86389,7 +86389,7 @@ fumèrent	fumer	VER	-	-
 fumé	fumer	VER	m	s
 fumée	fumée	NOM	f	s
 fumée	fumer	VER	f	s
-fumées	fumé	NOM	-	p
+fumées	fumée	NOM	-	p
 fumées	fumer	VER	f	p
 fumés	fumer	VER	m	p
 fun	fun	ADJ	m	s
@@ -86653,7 +86653,7 @@ fusèrent	fuser	VER	-	-
 fusé	fuser	VER	m	s
 fusée	fusée	NOM	f	s
 fusée	fuser	VER	f	s
-fusées	fusé	NOM	-	p
+fusées	fusée	NOM	-	p
 fusées	fuser	VER	f	p
 fusés	fuser	VER	m	p
 fut	être	AUX	-	-
@@ -86868,7 +86868,7 @@ fédérée	fédérer	VER	f	s
 fédérées	fédérer	VER	f	p
 fédérés	fédérer	VER	m	p
 fée	fée	NOM	f	s
-fées	fé	NOM	-	p
+fées	fée	NOM	-	p
 félicita	féliciter	VER	-	-
 félicitai	féliciter	VER	-	-
 félicitaient	féliciter	VER	-	-
@@ -87072,7 +87072,7 @@ gabonaises	gabonais	NOM	f	p
 gadget	gadget	NOM	m	s
 gadgets	gadget	NOM	-	p
 gaffe	gaffe	NOM	f	s
-gaffes	gaff	NOM	-	p
+gaffes	gaffe	NOM	-	p
 gaffeur	gaffeur	NOM	m	s
 gaffeurs	gaffeur	NOM	m	p
 gag	gag	NOM	m	s
@@ -87574,7 +87574,7 @@ garantie	garanti	ADJ	f	s
 garantie	garantie	NOM	f	s
 garantie	garantir	VER	f	s
 garanties	garanti	ADJ	f	p
-garanties	garanti	NOM	f	p
+garanties	garantie	NOM	f	p
 garanties	garantir	VER	f	p
 garantir	garantir	VER	-	-
 garantira	garantir	VER	-	-
@@ -87664,7 +87664,7 @@ garderions	garder	VER	-	-
 garderons	garder	VER	-	-
 garderont	garder	VER	-	-
 garders	garder	NOM	e	p
-gardes	gard	NOM	m	p
+gardes	garde	NOM	m	p
 gardes	garder	VER	-	-
 gardez	garder	VER	-	-
 gardien	gardien	NOM	m	s
@@ -88147,7 +88147,7 @@ gazassions	gazer	VER	-	-
 gaze	gaze	NOM	f	s
 gaze	gazer	VER	-	-
 gazelle	gazelle	NOM	f	s
-gazelles	gazel	NOM	-	p
+gazelles	gazelle	NOM	-	p
 gazent	gazer	VER	-	-
 gazer	gazer	VER	-	-
 gazera	gazer	VER	-	-
@@ -88331,7 +88331,7 @@ gelée	gelé	ADJ	f	s
 gelée	gelée	NOM	f	s
 gelée	geler	VER	f	s
 gelées	gelé	ADJ	f	p
-gelées	gelé	NOM	-	p
+gelées	gelée	NOM	-	p
 gelées	geler	VER	f	p
 gelés	gelé	ADJ	m	p
 gelés	geler	VER	m	p
@@ -88428,7 +88428,7 @@ gerberiez	gerber	VER	-	-
 gerberions	gerber	VER	-	-
 gerberons	gerber	VER	-	-
 gerberont	gerber	VER	-	-
-gerbes	gerb	NOM	-	p
+gerbes	gerbe	NOM	-	p
 gerbes	gerber	VER	-	-
 gerbez	gerber	VER	-	-
 gerbiez	gerber	VER	-	-
@@ -88477,7 +88477,7 @@ germeriez	germer	VER	-	-
 germerions	germer	VER	-	-
 germerons	germer	VER	-	-
 germeront	germer	VER	-	-
-germes	germ	NOM	-	p
+germes	germe	NOM	-	p
 germes	germer	VER	-	-
 germez	germer	VER	-	-
 germiez	germer	VER	-	-
@@ -88805,7 +88805,7 @@ girlys	girly	ADJ	m	p
 girofle	girofle	NOM	m	s
 girofles	girofle	NOM	m	p
 girolle	girolle	NOM	-	s
-girolles	giroll	NOM	-	p
+girolles	girolle	NOM	-	p
 giron	giron	NOM	m	s
 girons	giron	NOM	m	p
 girouette	girouette	NOM	f	s
@@ -89282,7 +89282,7 @@ glycosylations	glycosylation	NOM	f	p
 glycémie	glycémie	NOM	f	s
 glycémies	glycémie	NOM	f	p
 glyphe	glyphe	NOM	e	s
-glyphes	glyph	NOM	-	p
+glyphes	glyphe	NOM	-	p
 glène	glène	NOM	f	s
 glènes	glène	NOM	f	p
 glénosphère	glénosphère	NOM	f	s
@@ -89294,7 +89294,7 @@ gnoses	gnose	NOM	m	p
 gnosticisme	gnosticisme	NOM	m	s
 gnosticismes	gnosticisme	NOM	m	p
 gnostique	gnostique	NOM	-	s
-gnostiques	gnostic	NOM	-	p
+gnostiques	gnostique	NOM	-	p
 gnoséologie	gnoséologie	NOM	f	s
 gnoséologies	gnoséologie	NOM	f	p
 gnralement	gnralement	ADV	-	-
@@ -89592,7 +89592,7 @@ gorilles	gorille	NOM	m	p
 gosier	gosier	NOM	m	s
 gosiers	gosier	NOM	m	p
 gosse	gosse	NOM	m	s
-gosses	goss	NOM	-	p
+gosses	gosse	NOM	-	p
 gothique	gothique	NOM	e	s
 gothiques	gothique	NOM	e	p
 gouache	gouache	NOM	f	s
@@ -89613,7 +89613,7 @@ goulûment	goulûment	ADV	-	-
 goupille	goupille	NOM	f	s
 goupilles	goupille	NOM	f	p
 gourde	gourde	NOM	f	s
-gourdes	gourd	NOM	-	p
+gourdes	gourde	NOM	-	p
 gourdin	gourdin	NOM	m	s
 gourdins	gourdin	NOM	m	p
 gourmand	gourmand	ADJ	m	s
@@ -90174,10 +90174,10 @@ granulations	granulation	NOM	f	p
 graphe	graphe	NOM	m	s
 graphene	graphene	NOM	m	s
 graphenes	graphene	NOM	m	p
-graphes	graph	NOM	-	p
+graphes	graphe	NOM	-	p
 graphique	graphique	NOM	m	s
 graphiquement	graphiquement	ADV	-	-
-graphiques	graphic	NOM	-	p
+graphiques	graphique	NOM	-	p
 graphisme	graphisme	NOM	m	s
 graphismes	graphisme	NOM	m	p
 graphiste	graphiste	NOM	e	s
@@ -90585,7 +90585,7 @@ grefferiez	greffer	VER	-	-
 grefferions	greffer	VER	-	-
 grefferons	greffer	VER	-	-
 grefferont	greffer	VER	-	-
-greffes	greff	NOM	-	p
+greffes	greffe	NOM	-	p
 greffes	greffer	VER	-	-
 greffez	greffer	VER	-	-
 greffier	greffier	NOM	m	s
@@ -90660,7 +90660,7 @@ grenoblois	grenoblois	NOM	m	p
 grenobloise	grenoblois	ADJ	f	s
 grenobloise	grenoblois	NOM	f	s
 grenobloises	grenoblois	ADJ	f	p
-grenobloises	grenoblois	NOM	f	p
+grenobloises	grenobloise	NOM	f	p
 grenouille	grenouille	NOM	f	s
 grenouilles	grenouille	NOM	-	p
 greque	grec	ADJ	f	s
@@ -90761,7 +90761,7 @@ grifferiez	griffer	VER	-	-
 grifferions	griffer	VER	-	-
 grifferons	griffer	VER	-	-
 grifferont	griffer	VER	-	-
-griffes	griff	NOM	-	p
+griffes	griffe	NOM	-	p
 griffes	griffer	VER	-	-
 griffez	griffer	VER	-	-
 griffiez	griffer	VER	-	-
@@ -91343,7 +91343,7 @@ gross	gross	ADJ	m	s
 grosse	gross	ADJ	f	s
 grosse	grosse	NOM	f	s
 grosses	gross	ADJ	f	p
-grosses	gross	NOM	f	p
+grosses	grosse	NOM	f	p
 grossesse	grossesse	NOM	f	s
 grossesses	grossesse	NOM	f	p
 grosseur	grosseur	NOM	f	s
@@ -91496,7 +91496,7 @@ groupés	groupé	ADJ	e	p
 groupés	grouper	VER	m	p
 grs	gr	NOM	f	p
 grue	grue	NOM	f	s
-grues	gru	NOM	-	p
+grues	grue	NOM	-	p
 gruge	gruger	VER	-	-
 grugea	gruger	VER	-	-
 grugeai	gruger	VER	-	-
@@ -91777,7 +91777,7 @@ guidés	guider	VER	m	p
 guignol	guignol	NOM	m	s
 guignols	guignol	NOM	m	p
 guilde	guilde	NOM	f	s
-guildes	guild	NOM	-	p
+guildes	guilde	NOM	-	p
 guillemet	guillemet	NOM	m	s
 guillemets	guillemet	NOM	-	p
 guillotine	guillotine	NOM	f	s
@@ -91801,9 +91801,9 @@ guirlandes	guirlande	NOM	-	p
 guise	guise	NOM	f	s
 guises	guise	NOM	f	p
 guitare	guitare	NOM	f	s
-guitares	guitar	NOM	f	p
+guitares	guitare	NOM	f	p
 guitariste	guitariste	NOM	m	s
-guitaristes	guitarist	NOM	-	p
+guitaristes	guitariste	NOM	-	p
 guration	guration	NOM	f	s
 gurations	guration	NOM	f	p
 gustativement	gustativement	ADV	-	-
@@ -92448,7 +92448,7 @@ gênées	gêner	VER	f	p
 gênés	gêné	ADJ	m	p
 gênés	gêner	VER	m	p
 gîte	gîte	NOM	e	s
-gîtes	gît	NOM	m	p
+gîtes	gîte	NOM	m	p
 haba	haber	VER	-	-
 habai	haber	VER	-	-
 habaient	haber	VER	-	-
@@ -92809,7 +92809,7 @@ hadîths	hadîth	NOM	m	p
 hagiographie	hagiographie	NOM	f	s
 hagiographies	hagiographie	NOM	f	p
 haie	haie	NOM	f	s
-haies	hai	NOM	m	p
+haies	haie	NOM	m	p
 haine	haine	NOM	f	s
 haines	haine	NOM	-	p
 hais	haïr	VER	-	-
@@ -93309,7 +93309,7 @@ harmonieuses	harmonieux	ADJ	f	p
 harmonieux	harmonieux	ADJ	m	s
 harmonique	harmonique	NOM	-	s
 harmoniquement	harmoniquement	ADV	-	-
-harmoniques	harmonic	NOM	-	p
+harmoniques	harmonique	NOM	-	p
 harmonisa	harmoniser	VER	-	-
 harmonisai	harmoniser	VER	-	-
 harmonisaient	harmoniser	VER	-	-
@@ -93641,7 +93641,7 @@ henné	henné	NOM	m	s
 hennés	henné	NOM	m	p
 herbe	herbe	NOM	f	s
 herbergement	herbergement	ADV	-	-
-herbes	herb	NOM	-	p
+herbes	herbe	NOM	-	p
 herbicide	herbicide	NOM	m	s
 herbicides	herbicide	NOM	m	p
 herbier	herbier	NOM	-	s
@@ -93667,7 +93667,7 @@ hertz	hertz	NOM	m	s
 heure	heure	NOM	f	s
 heure-là	heure-là	NOM	f	s
 heure-làs	heure-là	NOM	f	p
-heures	heur	NOM	f	p
+heures	heure	NOM	f	p
 heuresement	heuresement	ADV	-	-
 heureu	heureu	NOM	m	s
 heureuse	heureux	ADJ	f	s
@@ -94015,7 +94015,7 @@ hollandais	hollandais	NOM	m	p
 hollandaise	hollandais	ADJ	f	s
 hollandaise	hollandais	NOM	f	s
 hollandaises	hollandais	ADJ	f	p
-hollandaises	hollandais	NOM	f	p
+hollandaises	hollandaise	NOM	f	p
 hollandisme	hollandisme	NOM	m	s
 hollandismes	hollandisme	NOM	m	p
 homa	homer	VER	-	-
@@ -94924,7 +94924,7 @@ hussarde	hussarde	NOM	f	s
 hussardes	hussarde	NOM	f	p
 hussards	hussard	NOM	m	p
 hutte	hutte	NOM	f	s
-huttes	hutt	NOM	-	p
+huttes	hutte	NOM	-	p
 huâmes	huer	VER	-	-
 huât	huer	VER	-	-
 huâtes	huer	VER	-	-
@@ -95077,7 +95077,7 @@ hydrogéologies	hydrogéologie	NOM	f	p
 hydrogéologue	hydrogéologue	NOM	m	s
 hydrogéologues	hydrogéologue	NOM	m	p
 hydrolienne	hydrolienne	NOM	f	s
-hydroliennes	hydrolien	NOM	-	p
+hydroliennes	hydrolienne	NOM	-	p
 hydrologie	hydrologie	NOM	f	s
 hydrologies	hydrologie	NOM	f	p
 hydromécanique	hydromécanique	NOM	f	s
@@ -95119,7 +95119,7 @@ hygrométries	hygrométrie	NOM	f	p
 hymen	hymen	NOM	m	s
 hymens	hymen	NOM	m	p
 hymne	hymne	NOM	e	s
-hymnes	hymn	NOM	-	p
+hymnes	hymne	NOM	-	p
 hyménoptère	hyménoptère	NOM	m	s
 hyménoptères	hyménoptère	NOM	m	p
 hype	hype	ADJ	e	s
@@ -95166,7 +95166,7 @@ hypersécrétions	hypersécrétion	NOM	f	p
 hypertension	hypertension	NOM	m	s
 hypertensions	hypertension	NOM	m	p
 hypertexte	hypertexte	NOM	-	s
-hypertextes	hypertext	NOM	-	p
+hypertextes	hypertexte	NOM	-	p
 hypertriglycéridémie	hypertriglycéridémie	NOM	-	s
 hypertriglycéridémies	hypertriglycéridémie	NOM	-	p
 hyperventilation	hyperventilation	NOM	f	s
@@ -95761,7 +95761,7 @@ idioties	idiotie	NOM	f	p
 idiots	idiot	ADJ	m	p
 idiots	idiot	NOM	-	p
 idole	idole	NOM	e	s
-idoles	idol	NOM	-	p
+idoles	idole	NOM	-	p
 idolâtra	idolâtrer	VER	-	-
 idolâtrai	idolâtrer	VER	-	-
 idolâtraient	idolâtrer	VER	-	-
@@ -96047,7 +96047,7 @@ il	il	PRO	-	s
 ile	ile	NOM	f	s
 ile-de-france	ile-de-france	NOM	f	s
 ile-de-frances	ile-de-france	NOM	f	p
-iles	il	NOM	-	p
+iles	ile	NOM	-	p
 ill-treatment	ill-treatment	ADV	-	-
 illettrisme	illettrisme	NOM	m	s
 illettrismes	illettrisme	NOM	m	p
@@ -96192,7 +96192,7 @@ illustreriez	illustrer	VER	-	-
 illustrerions	illustrer	VER	-	-
 illustrerons	illustrer	VER	-	-
 illustreront	illustrer	VER	-	-
-illustres	illustr	NOM	-	p
+illustres	illustre	NOM	-	p
 illustres	illustrer	VER	-	-
 illustrez	illustrer	VER	-	-
 illustriez	illustrer	VER	-	-
@@ -96755,7 +96755,7 @@ immunodépressions	immunodépression	NOM	f	p
 immunofluorescence	immunofluorescence	NOM	f	s
 immunofluorescences	immunofluorescence	NOM	f	p
 immunoglobuline	immunoglobuline	NOM	-	s
-immunoglobulines	immunoglobulin	NOM	-	p
+immunoglobulines	immunoglobuline	NOM	-	p
 immunogénicité	immunogénicité	NOM	f	s
 immunogénicités	immunogénicité	NOM	f	p
 immunologie	immunologie	NOM	f	s
@@ -97467,7 +97467,7 @@ imprimais	imprimer	VER	-	-
 imprimait	imprimer	VER	-	-
 imprimant	imprimer	VER	-	-
 imprimante	imprimante	NOM	f	s
-imprimantes	imprimant	NOM	f	p
+imprimantes	imprimante	NOM	f	p
 imprimas	imprimer	VER	-	-
 imprimasse	imprimer	VER	-	-
 imprimassent	imprimer	VER	-	-
@@ -98177,7 +98177,7 @@ incision	incision	NOM	f	s
 incisions	incision	NOM	-	p
 incisions	inciser	VER	-	-
 incisive	incisive	NOM	-	s
-incisives	incisif	NOM	-	p
+incisives	incisive	NOM	-	p
 incisons	inciser	VER	-	-
 incisâmes	inciser	VER	-	-
 incisât	inciser	VER	-	-
@@ -98872,7 +98872,7 @@ indicateurs	indicateur	NOM	-	p
 indication	indication	NOM	f	s
 indications	indication	NOM	f	p
 indice	indice	NOM	m	s
-indices	indic	NOM	-	p
+indices	indice	NOM	-	p
 indiciblement	indiciblement	ADV	-	-
 indien	indien	ADJ	m	s
 indien	indien	NOM	-	s
@@ -100116,7 +100116,7 @@ initialement	initialement	ADJ	m	s
 initialemente	initialement	ADJ	f	s
 initialementes	initialement	ADJ	f	p
 initialements	initialement	ADJ	m	p
-initiales	initial	NOM	-	p
+initiales	initiale	NOM	-	p
 initialisa	initialiser	VER	-	-
 initialisai	initialiser	VER	-	-
 initialisaient	initialiser	VER	-	-
@@ -100623,7 +100623,7 @@ inscrivîmes	inscrire	VER	-	-
 inscrivît	inscrire	VER	-	-
 inscrivîtes	inscrire	VER	-	-
 insecte	insecte	NOM	m	s
-insectes	insect	NOM	-	p
+insectes	insecte	NOM	-	p
 insecticide	insecticide	NOM	-	s
 insecticides	insecticide	NOM	-	p
 insensibilisa	insensibiliser	VER	-	-
@@ -100715,7 +100715,7 @@ insidée	insider	VER	f	s
 insidées	insider	VER	f	p
 insidés	insider	VER	m	p
 insigne	insigne	NOM	e	s
-insignes	insign	NOM	-	p
+insignes	insigne	NOM	-	p
 insignifiance	insignifiance	NOM	f	s
 insignifiances	insignifiance	NOM	f	p
 insignifiant	insignifiant	ADJ	m	s
@@ -101446,7 +101446,7 @@ insulteriez	insulter	VER	-	-
 insulterions	insulter	VER	-	-
 insulterons	insulter	VER	-	-
 insulteront	insulter	VER	-	-
-insultes	insult	NOM	-	p
+insultes	insulte	NOM	-	p
 insultes	insulter	VER	-	-
 insultez	insulter	VER	-	-
 insultiez	insulter	VER	-	-
@@ -101942,7 +101942,7 @@ interchangées	interchanger	VER	f	p
 interchangés	interchanger	VER	m	p
 interclassement	interclassement	ADV	-	-
 intercommunale	intercommunale	NOM	-	s
-intercommunales	intercommunal	NOM	-	p
+intercommunales	intercommunale	NOM	-	p
 intercommunalité	intercommunalité	NOM	f	s
 intercommunalités	intercommunalité	NOM	f	p
 intercommunication	intercommunication	NOM	f	s
@@ -103251,7 +103251,7 @@ intégralement	intégralement	ADJ	m	s
 intégralemente	intégralement	ADJ	f	s
 intégralementes	intégralement	ADJ	f	p
 intégralements	intégralement	ADJ	m	p
-intégrales	intégral	NOM	-	p
+intégrales	intégrale	NOM	-	p
 intégralité	intégralité	NOM	f	s
 intégralités	intégralité	NOM	f	p
 intégrant	intégrer	VER	-	-
@@ -104219,7 +104219,7 @@ islamisations	islamisation	NOM	f	p
 islamisme	islamisme	NOM	m	s
 islamismes	islamisme	NOM	m	p
 islamiste	islamiste	NOM	-	s
-islamistes	islamist	NOM	-	p
+islamistes	islamiste	NOM	-	p
 islamité	islamité	NOM	f	s
 islamités	islamité	NOM	f	p
 islamologie	islamologie	NOM	f	s
@@ -104614,7 +104614,7 @@ japonais	japonais	NOM	m	p
 japonaise	japonais	ADJ	f	s
 japonaise	japonais	NOM	f	s
 japonaises	japonais	ADJ	f	p
-japonaises	japonais	NOM	f	p
+japonaises	japonaise	NOM	f	p
 japonisme	japonisme	NOM	m	s
 japonismes	japonisme	NOM	m	p
 japons	japon	NOM	m	p
@@ -104898,7 +104898,7 @@ jeun	jeun	ADJ	m	s
 jeune	jeun	ADJ	f	s
 jeune	jeune	NOM	e	s
 jeunes	jeun	ADJ	f	p
-jeunes	jeun	NOM	f	p
+jeunes	jeune	NOM	f	p
 jeunesse	jeunesse	NOM	f	s
 jeunesses	jeunesse	NOM	f	p
 jeunette	jeunette	NOM	f	s
@@ -105218,7 +105218,7 @@ journalisations	journalisation	NOM	f	p
 journalisme	journalisme	NOM	m	s
 journalismes	journalisme	NOM	m	p
 journaliste	journaliste	NOM	e	s
-journalistes	journalist	NOM	-	p
+journalistes	journaliste	NOM	-	p
 journalistiquement	journalistiquement	ADV	-	-
 journalièrement	journalièrement	ADV	-	-
 journaux	journaux	NOM	-	p
@@ -105365,7 +105365,7 @@ jugeriez	juger	VER	-	-
 jugerions	juger	VER	-	-
 jugerons	juger	VER	-	-
 jugeront	juger	VER	-	-
-juges	jug	NOM	f	p
+juges	juge	NOM	f	p
 juges	juger	VER	-	-
 jugez	juger	VER	-	-
 jugeâmes	juger	VER	-	-
@@ -105465,7 +105465,7 @@ jumelleriez	jumeler	VER	-	-
 jumellerions	jumeler	VER	-	-
 jumellerons	jumeler	VER	-	-
 jumelleront	jumeler	VER	-	-
-jumelles	jumel	NOM	-	p
+jumelles	jumelle	NOM	-	p
 jumelles	jumeler	VER	-	-
 jumelons	jumeler	VER	-	-
 jumelâmes	jumeler	VER	-	-
@@ -105539,7 +105539,7 @@ jurisdictions	jurisdiction	NOM	f	p
 jurisprudence	jurisprudence	NOM	f	s
 jurisprudences	jurisprudence	NOM	f	p
 juriste	juriste	NOM	m	s
-juristes	jurist	NOM	-	p
+juristes	juriste	NOM	-	p
 jurons	jurer	VER	-	-
 jury	jury	NOM	m	s
 jurys	jury	NOM	-	p
@@ -105572,7 +105572,7 @@ justemente	justement	ADJ	f	s
 justementes	justement	ADJ	f	p
 justements	justement	ADJ	m	p
 justes	just	ADJ	f	p
-justes	just	NOM	-	p
+justes	juste	NOM	-	p
 justesse	justesse	NOM	f	s
 justesses	justesse	NOM	f	p
 justice	justice	NOM	f	s
@@ -106194,7 +106194,7 @@ labourée	labourer	VER	f	s
 labourées	labourer	VER	f	p
 labourés	labourer	VER	m	p
 labyrinthe	labyrinthe	NOM	m	s
-labyrinthes	labyrinth	NOM	-	p
+labyrinthes	labyrinthe	NOM	-	p
 labélisation	labélisation	NOM	f	s
 labélisations	labélisation	NOM	f	p
 lac	lac	NOM	m	s
@@ -106334,7 +106334,7 @@ lagon	lagon	NOM	m	s
 lagons	lagon	NOM	m	p
 lags	lag	NOM	m	p
 lagune	lagune	NOM	f	s
-lagunes	lagun	NOM	f	p
+lagunes	lagune	NOM	f	p
 lagèrent	lager	VER	-	-
 lagé	lager	VER	m	s
 lagée	lager	VER	f	s
@@ -106481,7 +106481,7 @@ lamenté	lamenter	VER	m	s
 lamentée	lamenter	VER	f	s
 lamentées	lamenter	VER	f	p
 lamentés	lamenter	VER	m	p
-lames	lam	NOM	f	p
+lames	lame	NOM	f	p
 lamina	laminer	VER	-	-
 laminai	laminer	VER	-	-
 laminaient	laminer	VER	-	-
@@ -106524,7 +106524,7 @@ laminés	laminer	VER	m	p
 lampadaire	lampadaire	NOM	-	s
 lampadaires	lampadaire	NOM	-	p
 lampe	lampe	NOM	f	s
-lampes	lamp	NOM	f	p
+lampes	lampe	NOM	f	p
 lampion	lampion	NOM	m	s
 lampions	lampion	NOM	m	p
 lamélioration	lamélioration	NOM	f	s
@@ -106707,7 +106707,7 @@ lannulations	lannulation	NOM	f	p
 lanterne	lanterne	NOM	f	s
 lanterneau	lanterneau	NOM	-	s
 lanterneaux	lanterneau	NOM	-	p
-lanternes	lantern	NOM	-	p
+lanternes	lanterne	NOM	-	p
 lanthanides	lanthanide	NOM	m	p
 lança	lancer	VER	-	-
 lançai	lancer	VER	-	-
@@ -106962,7 +106962,7 @@ largée	larger	VER	f	s
 largées	larger	VER	f	p
 largés	larger	VER	m	p
 larme	larme	NOM	f	s
-larmes	larm	NOM	-	p
+larmes	larme	NOM	-	p
 larmoie	larmoyer	VER	-	-
 larmoiement	larmoiement	ADV	-	-
 larmoient	larmoyer	VER	-	-
@@ -107451,7 +107451,7 @@ lentemente	lentement	ADJ	f	s
 lentementes	lentement	ADJ	f	p
 lentements	lentement	ADJ	m	p
 lentes	lent	ADJ	f	p
-lentes	lent	NOM	-	p
+lentes	lente	NOM	-	p
 lenteur	lenteur	NOM	f	s
 lenteurs	lenteur	NOM	-	p
 lentille	lentille	NOM	f	s
@@ -107466,7 +107466,7 @@ lequel	lequel	PRO	m	s
 les	le	DET	e	p
 les	les	PRO	-	p
 lesbienne	lesbienne	NOM	m	s
-lesbiennes	lesbien	NOM	m	p
+lesbiennes	lesbienne	NOM	m	p
 lesquelles	lesquelles	PRO	f	p
 lesquels	lesquels	PRO	m	p
 lessiva	lessiver	VER	-	-
@@ -108202,7 +108202,7 @@ limasses	limer	VER	-	-
 limassiez	limer	VER	-	-
 limassions	limer	VER	-	-
 limbe	limbe	NOM	-	s
-limbes	limb	NOM	-	p
+limbes	limbe	NOM	-	p
 lime	limer	VER	-	-
 liment	limer	VER	-	-
 limer	limer	VER	-	-
@@ -108253,7 +108253,7 @@ limiteriez	limiter	VER	-	-
 limiterions	limiter	VER	-	-
 limiterons	limiter	VER	-	-
 limiteront	limiter	VER	-	-
-limites	limit	NOM	f	p
+limites	limite	NOM	f	p
 limites	limiter	VER	-	-
 limitez	limiter	VER	-	-
 limitiez	limiter	VER	-	-
@@ -108424,7 +108424,7 @@ lingettes	lingette	NOM	-	p
 lingot	lingot	NOM	m	s
 lingots	lingot	NOM	-	p
 linguiste	linguiste	NOM	m	s
-linguistes	linguist	NOM	-	p
+linguistes	linguiste	NOM	-	p
 linguistique	linguistique	NOM	f	s
 linguistiquement	linguistiquement	ADV	-	-
 linguistiques	linguistique	NOM	f	p
@@ -108519,7 +108519,7 @@ liorations	lioration	NOM	f	p
 lipase	lipase	NOM	f	s
 lipases	lipase	NOM	f	p
 lipide	lipide	NOM	-	s
-lipides	lipid	NOM	-	p
+lipides	lipide	NOM	-	p
 lipoaspiration	lipoaspiration	NOM	f	s
 lipoaspirations	lipoaspiration	NOM	f	p
 lipodystrophie	lipodystrophie	NOM	f	s
@@ -108559,7 +108559,7 @@ liquideriez	liquider	VER	-	-
 liquiderions	liquider	VER	-	-
 liquiderons	liquider	VER	-	-
 liquideront	liquider	VER	-	-
-liquides	liquid	NOM	-	p
+liquides	liquide	NOM	-	p
 liquides	liquider	VER	-	-
 liquidez	liquider	VER	-	-
 liquidiez	liquider	VER	-	-
@@ -108721,7 +108721,7 @@ listeriez	lister	VER	-	-
 listerions	lister	VER	-	-
 listerons	lister	VER	-	-
 listeront	lister	VER	-	-
-listes	list	NOM	f	p
+listes	liste	NOM	f	p
 listes	lister	VER	-	-
 listez	lister	VER	-	-
 listiez	lister	VER	-	-
@@ -108900,7 +108900,7 @@ lobbyings	lobbying	NOM	m	p
 lobbyisme	lobbyisme	NOM	m	s
 lobbyismes	lobbyisme	NOM	m	p
 lobbyiste	lobbyiste	NOM	m	s
-lobbyistes	lobbyist	NOM	-	p
+lobbyistes	lobbyiste	NOM	-	p
 lobbys	lobby	NOM	-	p
 lobe	lober	VER	-	-
 lobent	lober	VER	-	-
@@ -109073,7 +109073,7 @@ logiquemente	logiquement	ADJ	f	s
 logiquementes	logiquement	ADJ	f	p
 logiquements	logiquement	ADJ	m	p
 logiques	logic	ADJ	f	p
-logiques	logic	NOM	f	p
+logiques	logique	NOM	f	p
 logis	logis	NOM	m	s
 logisticien	logisticien	NOM	m	s
 logisticiens	logisticien	NOM	m	p
@@ -109395,7 +109395,7 @@ losaient	loser	VER	-	-
 losais	loser	VER	-	-
 losait	loser	VER	-	-
 losange	losange	NOM	m	s
-losanges	losang	NOM	-	p
+losanges	losange	NOM	-	p
 losant	loser	VER	-	-
 losas	loser	VER	-	-
 losasse	loser	VER	-	-
@@ -109453,7 +109453,7 @@ louaient	louer	VER	-	-
 louais	louer	VER	-	-
 louait	louer	VER	-	-
 louange	louange	NOM	f	s
-louanges	louang	NOM	-	p
+louanges	louange	NOM	-	p
 louant	louer	VER	-	-
 louas	louer	VER	-	-
 louasse	louer	VER	-	-
@@ -109889,7 +109889,7 @@ lumbago	lumbago	NOM	m	s
 lumbagos	lumbago	NOM	m	p
 lumens	lumen	NOM	m	p
 luminaire	luminaire	NOM	m	s
-luminaires	luminair	NOM	m	p
+luminaires	luminaire	NOM	m	p
 luminance	luminance	NOM	f	s
 luminances	luminance	NOM	f	p
 luminescence	luminescence	NOM	f	s
@@ -109914,7 +109914,7 @@ lundis	lundi	NOM	-	p
 lune	lun	ADJ	f	s
 lune	lune	NOM	f	s
 lunes	lun	ADJ	f	p
-lunes	lun	NOM	-	p
+lunes	lune	NOM	-	p
 lunette	lunette	NOM	f	s
 lunetterie	lunetterie	NOM	f	s
 lunetteries	lunetterie	NOM	f	p
@@ -110477,7 +110477,7 @@ législateurs	législateur	NOM	-	p
 législation	législation	NOM	f	s
 législations	législation	NOM	f	p
 législative	législative	NOM	-	s
-législatives	législatif	NOM	-	p
+législatives	législative	NOM	-	p
 législature	législature	NOM	f	s
 législatures	législature	NOM	f	p
 légitima	légitimer	VER	-	-
@@ -110940,7 +110940,7 @@ magasinée	magasiner	VER	f	s
 magasinées	magasiner	VER	f	p
 magasinés	magasiner	VER	m	p
 magazine	magazine	NOM	m	s
-magazines	magazin	NOM	-	p
+magazines	magazine	NOM	-	p
 mage	mage	NOM	m	s
 mages	mag	NOM	-	p
 magic	magic	ADJ	m	s
@@ -111428,7 +111428,7 @@ maladroitement	maladroitement	ADV	-	-
 maladroites	maladroit	ADJ	f	p
 maladroits	maladroit	ADJ	m	p
 malaise	malaise	NOM	m	s
-malaises	malais	NOM	-	p
+malaises	malaise	NOM	-	p
 malaisien	malaisien	ADJ	m	s
 malaisien	malaisien	NOM	m	s
 malaisienne	malaisien	ADJ	f	s
@@ -111544,7 +111544,7 @@ malins	malin	ADJ	m	p
 malins	malin	NOM	-	p
 malis	mali	NOM	m	p
 malle	malle	NOM	f	s
-malles	mall	NOM	-	p
+malles	malle	NOM	-	p
 mallette	mallette	NOM	f	s
 mallettes	mallette	NOM	f	p
 malléabilité	malléabilité	NOM	f	s
@@ -111660,7 +111660,7 @@ malwares	malware	NOM	-	p
 malédiction	malédiction	NOM	f	s
 malédictions	malédiction	NOM	f	p
 maléfice	maléfice	NOM	-	s
-maléfices	maléfic	NOM	-	p
+maléfices	maléfice	NOM	-	p
 mama	mamer	VER	-	-
 mamai	mamer	VER	-	-
 mamaient	mamer	VER	-	-
@@ -111828,7 +111828,7 @@ mandolines	mandoline	NOM	m	p
 mandrin	mandrin	NOM	m	s
 mandrins	mandrin	NOM	m	p
 manette	manette	NOM	f	s
-manettes	manet	NOM	-	p
+manettes	manette	NOM	-	p
 manga	manga	NOM	m	s
 mangaka	mangaka	NOM	f	s
 mangakas	mangaka	NOM	f	p
@@ -111900,7 +111900,7 @@ maniais	manier	VER	-	-
 maniait	manier	VER	-	-
 maniant	manier	VER	-	-
 maniaque	maniaque	NOM	-	s
-maniaques	maniac	NOM	-	p
+maniaques	maniaque	NOM	-	p
 manias	manier	VER	-	-
 maniasse	manier	VER	-	-
 maniassent	manier	VER	-	-
@@ -112049,7 +112049,7 @@ maniât	manier	VER	-	-
 maniâtes	manier	VER	-	-
 manière	manière	NOM	f	s
 manièrent	manier	VER	-	-
-manières	manier	NOM	f	p
+manières	manière	NOM	f	p
 manié	manier	VER	m	s
 maniée	manier	VER	f	s
 maniées	manier	VER	f	p
@@ -112346,7 +112346,7 @@ mappées	mapper	VER	f	p
 mappés	mapper	VER	m	p
 maps	map	NOM	-	p
 maquette	maquette	NOM	f	s
-maquettes	maquet	NOM	-	p
+maquettes	maquette	NOM	-	p
 maquettiste	maquettiste	NOM	m	s
 maquettistes	maquettiste	NOM	m	p
 maquilla	maquiller	VER	-	-
@@ -112739,7 +112739,7 @@ marinée	mariner	VER	f	s
 marinées	mariner	VER	f	p
 marinés	mariner	VER	m	p
 marionnette	marionnette	NOM	f	s
-marionnettes	marionnet	NOM	-	p
+marionnettes	marionnette	NOM	-	p
 marionnettiste	marionnettiste	NOM	m	s
 marionnettistes	marionnettiste	NOM	m	p
 marions	marier	VER	-	-
@@ -112899,7 +112899,7 @@ marqueriez	marquer	VER	-	-
 marquerions	marquer	VER	-	-
 marquerons	marquer	VER	-	-
 marqueront	marquer	VER	-	-
-marques	marc	NOM	f	p
+marques	marque	NOM	f	p
 marques	marquer	VER	-	-
 marqueur	marqueur	NOM	m	s
 marqueurs	marqueur	NOM	-	p
@@ -113244,7 +113244,7 @@ masseriez	masser	VER	-	-
 masserions	masser	VER	-	-
 masserons	masser	VER	-	-
 masseront	masser	VER	-	-
-masses	mass	NOM	f	p
+masses	masse	NOM	f	p
 masses	masser	VER	-	-
 masseur	masseur	NOM	m	s
 masseur-kinésithérapeute	masseur-kinésithérapeute	NOM	f	s
@@ -113925,7 +113925,7 @@ maurée	maurer	VER	f	s
 maurées	maurer	VER	f	p
 maurés	maurer	VER	m	p
 mausolée	mausolée	NOM	m	s
-mausolées	mausolé	NOM	-	p
+mausolées	mausolée	NOM	-	p
 mauvais	mauvais	ADJ	m	s
 mauvais	mauvais	NOM	m	s
 mauvaise	mauvais	ADJ	f	s
@@ -113942,7 +113942,7 @@ maximalisme	maximalisme	NOM	m	s
 maximalismes	maximalisme	NOM	m	p
 maximas	maxima	NOM	-	p
 maxime	maxime	NOM	f	s
-maximes	maxim	NOM	-	p
+maximes	maxime	NOM	-	p
 maximisa	maximiser	VER	-	-
 maximisai	maximiser	VER	-	-
 maximisaient	maximiser	VER	-	-
@@ -114741,7 +114741,7 @@ messagés	messager	VER	m	p
 messe	messe	NOM	f	s
 messer	messer	NOM	m	s
 messers	messer	NOM	m	p
-messes	mess	NOM	-	p
+messes	messe	NOM	-	p
 messia	messier	VER	-	-
 messiai	messier	VER	-	-
 messiaient	messier	VER	-	-
@@ -114941,7 +114941,7 @@ meubleriez	meubler	VER	-	-
 meublerions	meubler	VER	-	-
 meublerons	meubler	VER	-	-
 meubleront	meubler	VER	-	-
-meubles	meubl	NOM	-	p
+meubles	meuble	NOM	-	p
 meubles	meubler	VER	-	-
 meublez	meubler	VER	-	-
 meubliez	meubler	VER	-	-
@@ -115087,7 +115087,7 @@ meurtrîtes	meurtrir	VER	-	-
 meus	mouvoir	VER	-	-
 meut	mouvoir	VER	-	-
 meute	meute	NOM	f	s
-meutes	meut	NOM	-	p
+meutes	meute	NOM	-	p
 meuve	mouvoir	VER	-	-
 meuvent	mouvoir	VER	-	-
 meuves	mouvoir	VER	-	-
@@ -115383,9 +115383,9 @@ mijotés	mijoter	VER	m	p
 milanaise	milanaise	NOM	f	s
 milanaises	milanaise	NOM	f	p
 mile	mile	NOM	m	s
-miles	mil	NOM	m	p
+miles	mile	NOM	m	p
 milice	milice	NOM	f	s
-milices	milic	NOM	-	p
+milices	milice	NOM	-	p
 milicien	milicien	NOM	-	s
 miliciens	milicien	NOM	-	p
 milieu	milieu	NOM	m	s
@@ -115475,7 +115475,7 @@ milleriez	miller	VER	-	-
 millerions	miller	VER	-	-
 millerons	miller	VER	-	-
 milleront	miller	VER	-	-
-milles	mill	NOM	-	p
+milles	mille	NOM	-	p
 milles	miller	VER	-	-
 millet	millet	NOM	m	s
 millets	millet	NOM	m	p
@@ -115585,7 +115585,7 @@ mimez	mimer	VER	-	-
 mimiez	mimer	VER	-	-
 mimions	mimer	VER	-	-
 mimique	mimique	NOM	-	s
-mimiques	mimic	NOM	-	p
+mimiques	mimique	NOM	-	p
 mimons	mimer	VER	-	-
 mimâmes	mimer	VER	-	-
 mimât	mimer	VER	-	-
@@ -115636,7 +115636,7 @@ mineriez	miner	VER	-	-
 minerions	miner	VER	-	-
 minerons	miner	VER	-	-
 mineront	miner	VER	-	-
-mines	min	NOM	f	p
+mines	mine	NOM	f	p
 mines	miner	VER	-	-
 minette	minette	NOM	f	s
 minettes	minette	NOM	f	p
@@ -115657,7 +115657,7 @@ mini-sites	mini-site	NOM	m	p
 mini-série	mini-série	NOM	f	s
 mini-séries	mini-série	NOM	f	p
 miniature	miniature	NOM	f	s
-miniatures	miniatur	NOM	-	p
+miniatures	miniature	NOM	-	p
 miniaturisa	miniaturiser	VER	-	-
 miniaturisai	miniaturiser	VER	-	-
 miniaturisaient	miniaturiser	VER	-	-
@@ -115770,7 +115770,7 @@ ministres	ministre	NOM	-	p
 ministry	ministry	NOM	m	s
 ministrys	ministry	NOM	m	p
 ministère	ministère	NOM	m	s
-ministères	minister	NOM	m	p
+ministères	ministère	NOM	m	p
 ministérielle	ministérielle	NOM	f	s
 ministérielles	ministérielle	NOM	f	p
 minitieusement	minitieusement	ADV	-	-
@@ -115831,7 +115831,7 @@ minuscule	minuscule	NOM	e	s
 minuscules	minuscule	ADJ	m	p
 minuscules	minuscule	NOM	-	p
 minute	minute	NOM	f	s
-minutes	minut	NOM	f	p
+minutes	minute	NOM	f	p
 minuteur	minuteur	NOM	m	s
 minuteurs	minuteur	NOM	m	p
 minutie	minutie	NOM	f	s
@@ -115954,7 +115954,7 @@ miseriez	miser	VER	-	-
 miserions	miser	VER	-	-
 miserons	miser	VER	-	-
 miseront	miser	VER	-	-
-mises	mis	NOM	f	p
+mises	mise	NOM	f	p
 mises	mettre	VER	-	-
 misez	miser	VER	-	-
 misiez	miser	VER	-	-
@@ -116024,7 +116024,7 @@ misât	miser	VER	-	-
 misâtes	miser	VER	-	-
 misère	misère	NOM	f	s
 misèrent	miser	VER	-	-
-misères	miser	NOM	-	p
+misères	misère	NOM	-	p
 misé	misé	ADJ	m	s
 misé	miser	VER	m	s
 misée	misé	ADJ	f	s
@@ -116192,7 +116192,7 @@ mixées	mixer	VER	f	p
 mixés	mixer	VER	m	p
 mls	ml	NOM	-	p
 mobile	mobile	NOM	m	s
-mobiles	mobil	NOM	f	p
+mobiles	mobile	NOM	f	p
 mobilier	mobilier	NOM	m	s
 mobiliers	mobilier	NOM	m	p
 mobilisa	mobiliser	VER	-	-
@@ -116344,7 +116344,7 @@ modestie	modestie	NOM	f	s
 modesties	modestie	NOM	f	p
 modests	modest	ADJ	m	p
 modeuse	modeuse	NOM	f	s
-modeuses	modeux	NOM	-	p
+modeuses	modeuse	NOM	-	p
 modicité	modicité	NOM	f	s
 modicités	modicité	NOM	f	p
 modif	modif	NOM	f	s
@@ -116433,7 +116433,7 @@ moduleriez	moduler	VER	-	-
 modulerions	moduler	VER	-	-
 modulerons	moduler	VER	-	-
 moduleront	moduler	VER	-	-
-modules	modul	NOM	-	p
+modules	module	NOM	-	p
 modules	moduler	VER	-	-
 modulez	moduler	VER	-	-
 moduliez	moduler	VER	-	-
@@ -116813,7 +116813,7 @@ monachismes	monachisme	NOM	m	p
 monarchie	monarchie	NOM	f	s
 monarchies	monarchie	NOM	f	p
 monarque	monarque	NOM	m	s
-monarques	monarc	NOM	-	p
+monarques	monarque	NOM	-	p
 monastère	monastère	NOM	m	s
 monastères	monastère	NOM	-	p
 monceau	monceau	NOM	-	s
@@ -117222,7 +117222,7 @@ montée	monté	ADJ	f	s
 montée	montée	NOM	f	s
 montée	monter	VER	f	s
 montées	monté	ADJ	f	p
-montées	monté	NOM	f	p
+montées	montée	NOM	f	p
 montées	monter	VER	f	p
 monténégrin	monténégrin	ADJ	m	s
 monténégrin	monténégrin	NOM	m	s
@@ -117317,7 +117317,7 @@ moquerons	moquer	VER	-	-
 moqueront	moquer	VER	-	-
 moques	moquer	VER	-	-
 moquette	moquette	NOM	f	s
-moquettes	moquet	NOM	-	p
+moquettes	moquette	NOM	-	p
 moquez	moquer	VER	-	-
 moquiez	moquer	VER	-	-
 moquions	moquer	VER	-	-
@@ -117565,7 +117565,7 @@ mornes	morne	NOM	m	p
 morosité	morosité	NOM	f	s
 morosités	morosité	NOM	f	p
 morphine	morphine	NOM	f	s
-morphines	morphin	NOM	-	p
+morphines	morphine	NOM	-	p
 morphisme	morphisme	NOM	m	s
 morphismes	morphisme	NOM	m	p
 morphogenèse	morphogenèse	NOM	m	s
@@ -117658,7 +117658,7 @@ mosasses	moser	VER	-	-
 mosassiez	moser	VER	-	-
 mosassions	moser	VER	-	-
 mosaïque	mosaïque	NOM	f	s
-mosaïques	mosaïc	NOM	-	p
+mosaïques	mosaïque	NOM	-	p
 mosaïste	mosaïste	NOM	m	s
 mosaïstes	mosaïste	NOM	m	p
 mose	moser	VER	-	-
@@ -117681,7 +117681,7 @@ mosiez	moser	VER	-	-
 mosions	moser	VER	-	-
 mosons	moser	VER	-	-
 mosquée	mosquée	NOM	f	s
-mosquées	mosqué	NOM	f	p
+mosquées	mosquée	NOM	f	p
 mosâmes	moser	VER	-	-
 mosât	moser	VER	-	-
 mosâtes	moser	VER	-	-
@@ -117814,7 +117814,7 @@ moucherions	moucher	VER	-	-
 moucheron	moucheron	NOM	m	s
 moucherons	moucher	VER	-	-
 moucheront	moucher	VER	-	-
-mouches	mouch	NOM	m	p
+mouches	mouche	NOM	m	p
 mouches	moucher	VER	-	-
 mouchez	moucher	VER	-	-
 mouchiez	moucher	VER	-	-
@@ -118049,7 +118049,7 @@ mousseriez	mousser	VER	-	-
 mousserions	mousser	VER	-	-
 mousserons	mousser	VER	-	-
 mousseront	mousser	VER	-	-
-mousses	mouss	NOM	-	p
+mousses	mousse	NOM	-	p
 mousses	mousser	VER	-	-
 mousseu	mousseu	NOM	m	s
 mousseux	mousseux	NOM	m	p
@@ -118072,7 +118072,7 @@ moustaches	moustache	NOM	-	p
 moustiquaire	moustiquaire	NOM	-	s
 moustiquaires	moustiquaire	NOM	-	p
 moustique	moustique	NOM	m	s
-moustiques	moustic	NOM	-	p
+moustiques	moustique	NOM	-	p
 moutarde	moutarde	NOM	f	s
 moutardes	moutarde	NOM	f	p
 mouton	mouton	NOM	m	s
@@ -118260,7 +118260,7 @@ multimètres	multimètre	NOM	m	p
 multimédia	multimédia	NOM	m	s
 multimédias	multimédia	NOM	m	p
 multinationale	multinationale	NOM	f	s
-multinationales	multinational	NOM	-	p
+multinationales	multinationale	NOM	-	p
 multipartisme	multipartisme	NOM	m	s
 multipartismes	multipartisme	NOM	m	p
 multiple	multiple	NOM	m	s
@@ -118343,7 +118343,7 @@ muniasses	munier	VER	-	-
 muniassiez	munier	VER	-	-
 muniassions	munier	VER	-	-
 municipale	municipale	NOM	-	s
-municipales	municipal	NOM	-	p
+municipales	municipale	NOM	-	p
 municipalisation	municipalisation	NOM	f	s
 municipalisations	municipalisation	NOM	f	p
 municipalité	municipalité	NOM	f	s
@@ -118413,7 +118413,7 @@ munît	munir	VER	-	-
 munîtes	munir	VER	-	-
 muons	muer	VER	-	-
 muqueuse	muqueuse	NOM	f	s
-muqueuses	muqueux	NOM	-	p
+muqueuses	muqueuse	NOM	-	p
 mur	mur	NOM	m	s
 mura	murer	VER	-	-
 murai	murer	VER	-	-
@@ -118480,7 +118480,7 @@ murmureriez	murmurer	VER	-	-
 murmurerions	murmurer	VER	-	-
 murmurerons	murmurer	VER	-	-
 murmureront	murmurer	VER	-	-
-murmures	murmur	NOM	-	p
+murmures	murmure	NOM	-	p
 murmures	murmurer	VER	-	-
 murmurez	murmurer	VER	-	-
 murmuriez	murmurer	VER	-	-
@@ -118646,7 +118646,7 @@ muselé	museler	VER	m	s
 muselée	museler	VER	f	s
 muselées	museler	VER	f	p
 muselés	museler	VER	m	p
-muses	mus	NOM	-	p
+muses	muse	NOM	-	p
 musette	musette	NOM	m	s
 musettes	musette	NOM	m	p
 musher	musher	NOM	m	s
@@ -118823,7 +118823,7 @@ mutualité	mutualité	NOM	f	s
 mutualités	mutualité	NOM	f	p
 mutuelle	mutuelle	NOM	f	s
 mutuellement	mutuellement	ADV	-	-
-mutuelles	mutuel	NOM	f	p
+mutuelles	mutuelle	NOM	f	p
 mutâmes	muter	VER	-	-
 mutât	muter	VER	-	-
 mutâtes	muter	VER	-	-
@@ -118867,7 +118867,7 @@ myopathies	myopathie	NOM	f	p
 myopie	myopie	NOM	f	s
 myopies	myopie	NOM	f	p
 myriade	myriade	NOM	f	s
-myriades	myriad	NOM	-	p
+myriades	myriade	NOM	-	p
 myriapode	myriapode	NOM	m	s
 myriapodes	myriapode	NOM	m	p
 myrtille	myrtille	NOM	-	s
@@ -118927,7 +118927,7 @@ mystérieuses	mystérieux	NOM	f	p
 mystérieux	mystérieux	ADJ	m	s
 mystérieux	mystérieux	NOM	m	s
 mythe	mythe	NOM	m	s
-mythes	myth	NOM	m	p
+mythes	mythe	NOM	m	p
 mythique	mythique	NOM	e	s
 mythiques	mythique	NOM	e	p
 mythographie	mythographie	NOM	f	s
@@ -120469,10 +120469,10 @@ nationalisez	nationaliser	VER	-	-
 nationalisiez	nationaliser	VER	-	-
 nationalisions	nationaliser	VER	-	-
 nationalisme	nationalisme	NOM	m	s
-nationalismes	nationalism	NOM	-	p
+nationalismes	nationalisme	NOM	-	p
 nationalisons	nationaliser	VER	-	-
 nationaliste	nationaliste	NOM	m	s
-nationalistes	nationalist	NOM	-	p
+nationalistes	nationaliste	NOM	-	p
 nationalisâmes	nationaliser	VER	-	-
 nationalisât	nationaliser	VER	-	-
 nationalisâtes	nationaliser	VER	-	-
@@ -120491,7 +120491,7 @@ natives	native	NOM	f	p
 nativité	nativité	NOM	f	s
 nativités	nativité	NOM	f	p
 natte	natte	NOM	f	s
-nattes	natt	NOM	-	p
+nattes	natte	NOM	-	p
 naturalisa	naturaliser	VER	-	-
 naturalisai	naturaliser	VER	-	-
 naturalisaient	naturaliser	VER	-	-
@@ -120528,7 +120528,7 @@ naturalisme	naturalisme	NOM	m	s
 naturalismes	naturalisme	NOM	m	p
 naturalisons	naturaliser	VER	-	-
 naturaliste	naturaliste	NOM	m	s
-naturalistes	naturalist	NOM	-	p
+naturalistes	naturaliste	NOM	-	p
 naturalisâmes	naturaliser	VER	-	-
 naturalisât	naturaliser	VER	-	-
 naturalisâtes	naturaliser	VER	-	-
@@ -120879,7 +120879,7 @@ neuromarketings	neuromarketing	NOM	m	p
 neuromodulation	neuromodulation	NOM	f	s
 neuromodulations	neuromodulation	NOM	f	p
 neurone	neurone	NOM	m	s
-neurones	neuron	NOM	-	p
+neurones	neurone	NOM	-	p
 neuropathie	neuropathie	NOM	f	s
 neuropathies	neuropathie	NOM	f	p
 neurophysiologie	neurophysiologie	NOM	f	s
@@ -121052,7 +121052,7 @@ nicheriez	nicher	VER	-	-
 nicherions	nicher	VER	-	-
 nicherons	nicher	VER	-	-
 nicheront	nicher	VER	-	-
-niches	nich	NOM	-	p
+niches	niche	NOM	-	p
 niches	nicher	VER	-	-
 nichez	nicher	VER	-	-
 nichiez	nicher	VER	-	-
@@ -121364,7 +121364,7 @@ noisettes	noisette	NOM	-	p
 noix	noix	NOM	f	e
 nom	nom	NOM	m	s
 nomade	nomade	NOM	-	s
-nomades	nomad	NOM	-	p
+nomades	nomade	NOM	-	p
 nomadisme	nomadisme	NOM	m	s
 nomadismes	nomadisme	NOM	m	p
 nombre	nombre	NOM	m	s
@@ -121373,7 +121373,7 @@ nombreu	nombreu	NOM	m	s
 nombreuse	nombreux	ADJ	f	s
 nombreuse	nombreuse	NOM	f	s
 nombreuses	nombreux	ADJ	f	p
-nombreuses	nombreux	NOM	f	p
+nombreuses	nombreuse	NOM	f	p
 nombreux	nombreux	ADJ	m	s
 nombreux	nombreux	NOM	m	p
 nombril	nombril	NOM	m	s
@@ -121629,7 +121629,7 @@ nonciatures	nonciature	NOM	f	p
 nonfiction	nonfiction	NOM	f	s
 nonfictions	nonfiction	NOM	f	p
 nonne	nonne	NOM	-	s
-nonnes	non	NOM	-	p
+nonnes	nonne	NOM	-	p
 nonviolence	nonviolence	NOM	f	s
 nonviolences	nonviolence	NOM	f	p
 noradrénaline	noradrénaline	NOM	f	s
@@ -121732,7 +121732,7 @@ nostalgie	nostalgie	NOM	f	s
 nostalgies	nostalgie	NOM	f	p
 nostalgique	nostalgique	NOM	-	s
 nostalgiquement	nostalgiquement	ADV	-	-
-nostalgiques	nostalgic	NOM	-	p
+nostalgiques	nostalgique	NOM	-	p
 nota	noter	VER	-	-
 notabilité	notabilité	NOM	f	s
 notabilités	notabilité	NOM	f	p
@@ -121772,7 +121772,7 @@ noteriez	noter	VER	-	-
 noterions	noter	VER	-	-
 noterons	noter	VER	-	-
 noteront	noter	VER	-	-
-notes	not	NOM	f	p
+notes	note	NOM	f	p
 notes	noter	VER	-	-
 notez	noter	VER	-	-
 notice	notice	NOM	f	s
@@ -122113,7 +122113,7 @@ nudistes	nudiste	NOM	f	p
 nudité	nudité	NOM	f	s
 nudités	nudité	NOM	f	p
 nue	nue	NOM	-	s
-nues	nu	NOM	-	p
+nues	nue	NOM	-	p
 nueva	nueva	NOM	f	s
 nuevas	nueva	NOM	f	p
 nui	nuire	VER	-	-
@@ -122309,7 +122309,7 @@ néanmoins	néanmoins	ADV	-	-
 néant	néant	NOM	m	s
 néants	néant	NOM	m	p
 nébuleuse	nébuleuse	NOM	f	s
-nébuleuses	nébuleux	NOM	-	p
+nébuleuses	nébuleuse	NOM	-	p
 nébulisation	nébulisation	NOM	f	s
 nébulisations	nébulisation	NOM	f	p
 nébulosité	nébulosité	NOM	f	s
@@ -122533,7 +122533,7 @@ néo-zélandais	néo-zélandais	NOM	m	p
 néo-zélandaise	néo-zélandais	ADJ	f	s
 néo-zélandaise	néo-zélandais	NOM	f	s
 néo-zélandaises	néo-zélandais	ADJ	f	p
-néo-zélandaises	néo-zélandais	NOM	f	p
+néo-zélandaises	néo-zélandaise	NOM	f	p
 néoclassicisme	néoclassicisme	NOM	m	s
 néoclassicismes	néoclassicisme	NOM	m	p
 néocolonialisme	néocolonialisme	NOM	m	s
@@ -123718,7 +123718,7 @@ offensiez	offenser	VER	-	-
 offensions	offenser	VER	-	-
 offensive	offensive	NOM	f	s
 offensivement	offensivement	ADV	-	-
-offensives	offensif	NOM	f	p
+offensives	offensive	NOM	f	p
 offensons	offenser	VER	-	-
 offensâmes	offenser	VER	-	-
 offensât	offenser	VER	-	-
@@ -123967,7 +123967,7 @@ ohmmètre	ohmmètre	NOM	m	s
 ohmmètres	ohmmètre	NOM	m	p
 ohms	ohm	NOM	m	p
 oie	oie	NOM	-	s
-oies	oi	NOM	-	p
+oies	oie	NOM	-	p
 oignaient	oindre	VER	-	-
 oignais	oindre	VER	-	-
 oignait	oindre	VER	-	-
@@ -124060,7 +124060,7 @@ oliveriez	oliver	VER	-	-
 oliverions	oliver	VER	-	-
 oliverons	oliver	VER	-	-
 oliveront	oliver	VER	-	-
-olives	olif	NOM	-	p
+olives	olive	NOM	-	p
 olives	oliver	VER	-	-
 olivez	oliver	VER	-	-
 olivia	olivier	VER	-	-
@@ -124711,7 +124711,7 @@ options	option	NOM	f	p
 options	opter	VER	-	-
 optique	optique	NOM	f	s
 optiquement	optiquement	ADV	-	-
-optiques	optic	NOM	f	p
+optiques	optique	NOM	f	p
 optométrie	optométrie	NOM	f	s
 optométries	optométrie	NOM	f	p
 optons	opter	VER	-	-
@@ -124840,7 +124840,7 @@ orangerions	oranger	VER	-	-
 orangerons	oranger	VER	-	-
 orangeront	oranger	VER	-	-
 orangers	oranger	NOM	-	p
-oranges	orang	NOM	-	p
+oranges	orange	NOM	-	p
 oranges	oranger	VER	-	-
 orangez	oranger	VER	-	-
 orangeâmes	oranger	VER	-	-
@@ -124890,7 +124890,7 @@ orbiteriez	orbiter	VER	-	-
 orbiterions	orbiter	VER	-	-
 orbiterons	orbiter	VER	-	-
 orbiteront	orbiter	VER	-	-
-orbites	orbit	NOM	-	p
+orbites	orbite	NOM	-	p
 orbites	orbiter	VER	-	-
 orbitez	orbiter	VER	-	-
 orbitiez	orbiter	VER	-	-
@@ -125103,7 +125103,7 @@ orfèvrerie	orfèvrerie	NOM	f	s
 orfèvreries	orfèvrerie	NOM	f	p
 orfèvres	orfèvre	NOM	f	p
 organe	organe	NOM	m	s
-organes	organ	NOM	-	p
+organes	organe	NOM	-	p
 organigramme	organigramme	NOM	m	s
 organigrammes	organigramme	NOM	m	p
 organiquement	organiquement	ADV	-	-
@@ -125289,7 +125289,7 @@ originellement	originellement	ADJ	m	s
 originellemente	originellement	ADJ	f	s
 originellementes	originellement	ADJ	f	p
 originellements	originellement	ADJ	m	p
-origines	origin	NOM	-	p
+origines	origine	NOM	-	p
 orignal	orignal	NOM	-	s
 orignaux	orignaux	NOM	-	p
 orme	orme	NOM	m	s
@@ -125365,7 +125365,7 @@ orthodonties	orthodontie	NOM	f	p
 orthodontiste	orthodontiste	NOM	m	s
 orthodontistes	orthodontiste	NOM	m	p
 orthodoxe	orthodoxe	NOM	-	s
-orthodoxes	orthodox	NOM	-	p
+orthodoxes	orthodoxe	NOM	-	p
 orthogonalité	orthogonalité	NOM	f	s
 orthogonalités	orthogonalité	NOM	f	p
 orthographe	orthographe	NOM	e	s
@@ -126071,7 +126071,7 @@ ozones	ozone	NOM	m	p
 où	où	PRO	-	-
 pa	pa	ADJ	m	s
 pachyderme	pachyderme	NOM	-	s
-pachydermes	pachyderm	NOM	-	p
+pachydermes	pachyderme	NOM	-	p
 pacifia	pacifier	VER	-	-
 pacifiai	pacifier	VER	-	-
 pacifiaient	pacifier	VER	-	-
@@ -126330,13 +126330,13 @@ pailleront	pailler	VER	-	-
 pailles	paille	NOM	-	p
 pailles	pailler	VER	-	-
 paillette	paillette	NOM	f	s
-paillettes	paillet	NOM	-	p
+paillettes	paillette	NOM	-	p
 paillez	pailler	VER	-	-
 pailliez	pailler	VER	-	-
 paillions	pailler	VER	-	-
 paillons	pailler	VER	-	-
 paillote	paillote	NOM	f	s
-paillotes	paillot	NOM	-	p
+paillotes	paillote	NOM	-	p
 paillâmes	pailler	VER	-	-
 paillât	pailler	VER	-	-
 paillâtes	pailler	VER	-	-
@@ -126440,7 +126440,7 @@ palans	palans	NOM	-	p
 pale	pale	NOM	-	s
 palefrenier	palefrenier	NOM	m	s
 palefreniers	palefrenier	NOM	m	p
-pales	pal	NOM	-	p
+pales	pale	NOM	-	p
 palestinien	palestinien	ADJ	m	s
 palestinien	palestinien	NOM	-	s
 palestinienne	palestinien	ADJ	f	s
@@ -126450,7 +126450,7 @@ palestiniennes	palestinien	NOM	f	p
 palestiniens	palestinien	ADJ	m	p
 palestiniens	palestinien	NOM	-	p
 palette	palette	NOM	f	s
-palettes	palet	NOM	f	p
+palettes	palette	NOM	f	p
 palettisation	palettisation	NOM	f	s
 palettisations	palettisation	NOM	f	p
 pali	pali	NOM	m	s
@@ -126575,7 +126575,7 @@ palmeriez	palmer	VER	-	-
 palmerions	palmer	VER	-	-
 palmerons	palmer	VER	-	-
 palmeront	palmer	VER	-	-
-palmes	palm	NOM	-	p
+palmes	palme	NOM	-	p
 palmes	palmer	VER	-	-
 palmez	palmer	VER	-	-
 palmier	palmier	NOM	m	s
@@ -126964,7 +126964,7 @@ paperions	paper	VER	-	-
 paperons	paper	VER	-	-
 paperont	paper	VER	-	-
 papers	paper	NOM	m	p
-papes	pap	NOM	-	p
+papes	pape	NOM	-	p
 papes	paper	VER	-	-
 papesse	papesse	NOM	f	s
 papesses	papesse	NOM	f	p
@@ -127212,7 +127212,7 @@ parades	parader	VER	-	-
 paradez	parader	VER	-	-
 paradiez	parader	VER	-	-
 paradigme	paradigme	NOM	m	s
-paradigmes	paradigm	NOM	-	p
+paradigmes	paradigme	NOM	-	p
 paradions	parader	VER	-	-
 paradis	paradis	NOM	m	s
 paradons	parader	VER	-	-
@@ -127225,7 +127225,7 @@ paradoxalements	paradoxalement	ADJ	m	p
 paradoxales	paradoxal	ADJ	f	p
 paradoxaux	paradoxal	ADJ	m	p
 paradoxe	paradoxe	NOM	m	s
-paradoxes	paradox	NOM	-	p
+paradoxes	paradoxe	NOM	-	p
 paradâmes	parader	VER	-	-
 paradât	parader	VER	-	-
 paradâtes	parader	VER	-	-
@@ -127237,7 +127237,7 @@ paradés	parader	VER	m	p
 parage	parage	NOM	-	s
 parages	parage	NOM	-	p
 paragraphe	paragraphe	NOM	m	s
-paragraphes	paragraph	NOM	-	p
+paragraphes	paragraphe	NOM	-	p
 parai	parer	VER	-	-
 paraient	parer	VER	-	-
 parais	paraître	VER	-	-
@@ -128014,7 +128014,7 @@ parodieriez	parodier	VER	-	-
 parodierions	parodier	VER	-	-
 parodierons	parodier	VER	-	-
 parodieront	parodier	VER	-	-
-parodies	parodi	NOM	-	p
+parodies	parodie	NOM	-	p
 parodies	parodier	VER	-	-
 parodiez	parodier	VER	-	-
 parodiiez	parodier	VER	-	-
@@ -128342,7 +128342,7 @@ particularisés	particulariser	VER	m	p
 particularité	particularité	NOM	f	s
 particularités	particularité	NOM	f	p
 particule	particule	NOM	f	s
-particules	particul	NOM	-	p
+particules	particule	NOM	-	p
 particulier	particulier	ADJ	m	s
 particulier	particulier	NOM	m	s
 particuliers	particulier	ADJ	m	p
@@ -128740,7 +128740,7 @@ patasses	pater	VER	-	-
 patassiez	pater	VER	-	-
 patassions	pater	VER	-	-
 patate	patate	NOM	f	s
-patates	patat	NOM	-	p
+patates	patate	NOM	-	p
 patauge	patauger	VER	-	-
 pataugea	patauger	VER	-	-
 pataugeai	patauger	VER	-	-
@@ -129018,7 +129018,7 @@ patous	patou	NOM	-	p
 patriarcat	patriarcat	NOM	m	s
 patriarcats	patriarcat	NOM	m	p
 patriarche	patriarche	NOM	m	s
-patriarches	patriarch	NOM	-	p
+patriarches	patriarche	NOM	-	p
 patriciat	patriciat	NOM	m	s
 patriciats	patriciat	NOM	m	p
 patricien	patricien	NOM	-	s
@@ -129032,7 +129032,7 @@ patrimoines	patrimoine	NOM	-	p
 patrimonialisation	patrimonialisation	NOM	f	s
 patrimonialisations	patrimonialisation	NOM	f	p
 patriote	patriote	NOM	m	s
-patriotes	patriot	NOM	-	p
+patriotes	patriote	NOM	-	p
 patriotisme	patriotisme	NOM	m	s
 patriotismes	patriotisme	NOM	m	p
 patrol	patrol	NOM	m	s
@@ -129678,7 +129678,7 @@ pelotée	peloter	VER	f	s
 pelotées	peloter	VER	f	p
 pelotés	peloter	VER	m	p
 pelouse	pelouse	NOM	f	s
-pelouses	pelous	NOM	-	p
+pelouses	pelouse	NOM	-	p
 peluche	peluche	NOM	f	s
 peluches	peluche	NOM	-	p
 pelure	pelure	NOM	f	s
@@ -129843,7 +129843,7 @@ pensée	pensé	ADJ	f	s
 pensée	pensée	NOM	f	s
 pensée	penser	VER	f	s
 pensées	pensé	ADJ	f	p
-pensées	pensé	NOM	f	p
+pensées	pensée	NOM	f	p
 pensées	penser	VER	f	p
 pensés	pensé	ADJ	m	p
 pensés	penser	VER	m	p
@@ -129981,7 +129981,7 @@ percheriez	percher	VER	-	-
 percherions	percher	VER	-	-
 percherons	percher	VER	-	-
 percheront	percher	VER	-	-
-perches	perch	NOM	-	p
+perches	perche	NOM	-	p
 perches	percher	VER	-	-
 perchez	percher	VER	-	-
 perchiez	percher	VER	-	-
@@ -130057,7 +130057,7 @@ percée	percé	ADJ	f	s
 percée	percée	NOM	f	s
 percée	percer	VER	f	s
 percées	percé	ADJ	f	p
-percées	percé	NOM	-	p
+percées	percée	NOM	-	p
 percées	percer	VER	f	p
 percés	percé	ADJ	m	p
 percés	percer	VER	m	p
@@ -130302,7 +130302,7 @@ pergélisols	pergélisol	NOM	m	p
 perlage	perlage	NOM	m	s
 perlages	perlage	NOM	m	p
 perle	perle	NOM	f	s
-perles	perl	NOM	-	p
+perles	perle	NOM	-	p
 perliculture	perliculture	NOM	f	s
 perlicultures	perliculture	NOM	f	p
 permaculture	permaculture	NOM	f	s
@@ -130556,7 +130556,7 @@ perroquets	perroquet	NOM	-	p
 perruche	perruche	NOM	f	s
 perruches	perruche	NOM	-	p
 perruque	perruque	NOM	f	s
-perruques	perruc	NOM	-	p
+perruques	perruque	NOM	-	p
 perruquier	perruquier	NOM	m	s
 perruquiers	perruquier	NOM	m	p
 perré	perré	NOM	m	s
@@ -130675,7 +130675,7 @@ personne	personne	PRO	-	-
 personnel	personnel	NOM	m	s
 personnellement	personnellement	ADV	-	-
 personnels	personnel	NOM	m	p
-personnes	person	NOM	m	p
+personnes	personne	NOM	m	p
 personnifia	personnifier	VER	-	-
 personnifiai	personnifier	VER	-	-
 personnifiaient	personnifier	VER	-	-
@@ -130719,7 +130719,7 @@ personnifiées	personnifier	VER	f	p
 personnifiés	personnifier	VER	m	p
 persos	perso	NOM	-	p
 perspective	perspective	NOM	f	s
-perspectives	perspectif	NOM	f	p
+perspectives	perspective	NOM	f	p
 perspicacité	perspicacité	NOM	f	s
 perspicacités	perspicacité	NOM	f	p
 persuada	persuader	VER	-	-
@@ -131425,7 +131425,7 @@ photographeriez	photographer	VER	-	-
 photographerions	photographer	VER	-	-
 photographerons	photographer	VER	-	-
 photographeront	photographer	VER	-	-
-photographes	photograph	NOM	-	p
+photographes	photographe	NOM	-	p
 photographes	photographer	VER	-	-
 photographez	photographer	VER	-	-
 photographia	photographier	VER	-	-
@@ -132427,7 +132427,7 @@ pirateriez	pirater	VER	-	-
 piraterions	pirater	VER	-	-
 piraterons	pirater	VER	-	-
 pirateront	pirater	VER	-	-
-pirates	pirat	NOM	-	p
+pirates	pirate	NOM	-	p
 pirates	pirater	VER	-	-
 piratez	pirater	VER	-	-
 piratiez	pirater	VER	-	-
@@ -132446,7 +132446,7 @@ piratées	pirater	VER	f	p
 piratés	piraté	ADJ	m	p
 piratés	pirater	VER	m	p
 pire	pire	NOM	e	s
-pires	pir	NOM	-	p
+pires	pire	NOM	-	p
 pirogue	pirogue	NOM	f	s
 pirogues	pirogue	NOM	f	p
 pirouette	pirouette	NOM	f	s
@@ -133053,7 +133053,7 @@ plaindrions	plaindre	VER	-	-
 plaindrons	plaindre	VER	-	-
 plaindront	plaindre	VER	-	-
 plaine	plaine	NOM	f	s
-plaines	plain	NOM	-	p
+plaines	plaine	NOM	-	p
 plains	plaindre	VER	-	-
 plaint	plaint	ADJ	m	s
 plaint	plaindre	VER	m	s
@@ -133061,7 +133061,7 @@ plainte	plaint	ADJ	f	s
 plainte	plainte	NOM	f	s
 plainte	plaindre	VER	f	s
 plaintes	plaint	ADJ	f	p
-plaintes	plaint	NOM	f	p
+plaintes	plainte	NOM	f	p
 plaintes	plaindre	VER	f	p
 plaints	plaint	ADJ	e	p
 plaints	plaindre	VER	m	p
@@ -133487,7 +133487,7 @@ plastifiées	plastifier	VER	f	p
 plastifiés	plastifier	VER	m	p
 plastique	plastique	NOM	e	s
 plastiquement	plastiquement	ADV	-	-
-plastiques	plastic	NOM	m	p
+plastiques	plastique	NOM	m	p
 plat	plat	ADJ	m	s
 plat	plat	NOM	m	s
 platane	platane	NOM	m	s
@@ -133495,7 +133495,7 @@ platanes	platane	NOM	m	p
 plate	plat	ADJ	f	s
 plate	plate	NOM	f	s
 plate-bande	platebande	NOM	f	s
-plate-bandes	platebande	NOM	f	p
+plate-bandes	plate-bande	NOM	f	p
 plate-forme	plate-forme	NOM	f	s
 plate-formes	plate-forme	NOM	f	p
 plateau	plateau	NOM	m	s
@@ -133511,7 +133511,7 @@ plates-bandes	plates-bandes	NOM	-	p
 plates-forme	plates-forme	NOM	-	s
 plates-formes	plates-formes	NOM	-	p
 platine	platine	NOM	e	s
-platines	platin	NOM	-	p
+platines	platine	NOM	-	p
 platitude	platitude	NOM	f	s
 platitudes	platitude	NOM	f	p
 platonisme	platonisme	NOM	m	s
@@ -133915,7 +133915,7 @@ plongée	plongé	ADJ	f	s
 plongée	plongée	NOM	f	s
 plongée	plonger	VER	f	s
 plongées	plongé	ADJ	f	p
-plongées	plongé	NOM	f	p
+plongées	plongée	NOM	f	p
 plongées	plonger	VER	f	p
 plongés	plongé	ADJ	e	p
 plongés	plonger	VER	m	p
@@ -134152,7 +134152,7 @@ pmi	pmi	NOM	f	s
 pmis	pmi	NOM	f	p
 pneu	pneu	NOM	m	s
 pneumatique	pneumatique	NOM	-	s
-pneumatiques	pneumatic	NOM	-	p
+pneumatiques	pneumatique	NOM	-	p
 pneumologie	pneumologie	NOM	f	s
 pneumologies	pneumologie	NOM	f	p
 pneumologue	pneumologue	NOM	f	s
@@ -134328,7 +134328,7 @@ poignissions	poindre	VER	-	-
 poignit	poindre	VER	-	-
 poignons	poindre	VER	-	-
 poignée	poignée	NOM	f	s
-poignées	poigné	NOM	f	p
+poignées	poignée	NOM	f	p
 poignîmes	poindre	VER	-	-
 poignît	poindre	VER	-	-
 poignîtes	poindre	VER	-	-
@@ -134682,7 +134682,7 @@ politiquemente	politiquement	ADJ	f	s
 politiquementes	politiquement	ADJ	f	p
 politiquements	politiquement	ADJ	m	p
 politiquements	politiquement	NOM	m	p
-politiques	politic	NOM	-	p
+politiques	politique	NOM	-	p
 politisa	politiser	VER	-	-
 politisai	politiser	VER	-	-
 politisaient	politiser	VER	-	-
@@ -134844,13 +134844,13 @@ polyesters	polyester	NOM	m	p
 polygamie	polygamie	NOM	f	s
 polygamies	polygamie	NOM	f	p
 polygone	polygone	NOM	m	s
-polygones	polygon	NOM	-	p
+polygones	polygone	NOM	-	p
 polygraphe	polygraphe	NOM	f	s
 polygraphes	polygraphe	NOM	f	p
 polymorphisme	polymorphisme	NOM	m	s
 polymorphismes	polymorphisme	NOM	m	p
 polymère	polymère	NOM	m	s
-polymères	polymer	NOM	-	p
+polymères	polymère	NOM	-	p
 polymédication	polymédication	NOM	f	s
 polymédications	polymédication	NOM	f	p
 polymérisation	polymérisation	NOM	f	s
@@ -135397,7 +135397,7 @@ porchées	porcher	VER	f	p
 porchés	porcher	VER	m	p
 porcs	porc	NOM	-	p
 pore	pore	NOM	-	s
-pores	por	NOM	-	p
+pores	pore	NOM	-	p
 poreuse	poreux	ADJ	f	s
 poreuses	poreux	ADJ	f	p
 poreux	poreux	ADJ	m	s
@@ -135518,7 +135518,7 @@ portugais	portugais	NOM	m	p
 portugaise	portugais	ADJ	f	s
 portugaise	portugais	NOM	f	s
 portugaises	portugais	ADJ	f	p
-portugaises	portugais	NOM	f	p
+portugaises	portugaise	NOM	f	p
 portâmes	porter	VER	-	-
 portât	porter	VER	-	-
 portâtes	porter	VER	-	-
@@ -135529,7 +135529,7 @@ portée	porté	ADJ	f	s
 portée	portée	NOM	f	s
 portée	porter	VER	f	s
 portées	porté	ADJ	f	p
-portées	porté	NOM	f	p
+portées	portée	NOM	f	p
 portées	porter	VER	f	p
 portés	porté	ADJ	e	p
 portés	porter	VER	m	p
@@ -135562,7 +135562,7 @@ poserions	poser	VER	-	-
 poserons	poser	VER	-	-
 poseront	poser	VER	-	-
 posers	poser	NOM	e	p
-poses	pos	NOM	m	p
+poses	pose	NOM	m	p
 poses	poser	VER	-	-
 poseur	poseur	NOM	m	s
 poseurs	poseur	NOM	m	p
@@ -136106,7 +136106,7 @@ poudrez	poudrer	VER	-	-
 poudriez	poudrer	VER	-	-
 poudrions	poudrer	VER	-	-
 poudrière	poudrière	NOM	f	s
-poudrières	poudrier	NOM	-	p
+poudrières	poudrière	NOM	-	p
 poudrons	poudrer	VER	-	-
 poudrâmes	poudrer	VER	-	-
 poudrât	poudrer	VER	-	-
@@ -136374,7 +136374,7 @@ pourrîtes	pourrir	VER	-	-
 poursuis	poursuivre	VER	-	-
 poursuit	poursuivre	VER	-	-
 poursuite	poursuite	NOM	f	s
-poursuites	poursuit	NOM	f	p
+poursuites	poursuite	NOM	f	p
 poursuivaient	poursuivre	VER	-	-
 poursuivais	poursuivre	VER	-	-
 poursuivait	poursuivre	VER	-	-
@@ -136502,7 +136502,7 @@ pousseriez	pousser	VER	-	-
 pousserions	pousser	VER	-	-
 pousserons	pousser	VER	-	-
 pousseront	pousser	VER	-	-
-pousses	pouss	NOM	-	p
+pousses	pousse	NOM	-	p
 pousses	pousser	VER	-	-
 poussette	poussette	NOM	f	s
 poussettes	poussette	NOM	-	p
@@ -136527,7 +136527,7 @@ poussée	poussé	ADJ	f	s
 poussée	poussée	NOM	f	s
 poussée	pousser	VER	f	s
 poussées	poussé	ADJ	f	p
-poussées	poussé	NOM	-	p
+poussées	poussée	NOM	-	p
 poussées	pousser	VER	f	p
 poussés	poussé	ADJ	e	p
 poussés	pousser	VER	m	p
@@ -136655,7 +136655,7 @@ pratiqueriez	pratiquer	VER	-	-
 pratiquerions	pratiquer	VER	-	-
 pratiquerons	pratiquer	VER	-	-
 pratiqueront	pratiquer	VER	-	-
-pratiques	pratic	NOM	f	p
+pratiques	pratique	NOM	f	p
 pratiques	pratiquer	VER	-	-
 pratiquez	pratiquer	VER	-	-
 pratiquiez	pratiquer	VER	-	-
@@ -137060,7 +137060,7 @@ primés	primer	VER	m	p
 prince	prince	NOM	m	s
 princes	prince	NOM	-	p
 princesse	princesse	NOM	f	s
-princesses	princess	NOM	f	p
+princesses	princesse	NOM	f	p
 principal	principal	NOM	m	s
 principale	principale	NOM	f	s
 principalement	principalement	ADJ	m	s
@@ -137134,7 +137134,7 @@ pris	pri	NOM	m	p
 pris	prendre	VER	-	-
 prise	prise	NOM	f	s
 prise	prendre	VER	-	-
-prises	pris	NOM	f	p
+prises	prise	NOM	f	p
 prises	prendre	VER	-	-
 prisme	prisme	NOM	m	s
 prismes	prisme	NOM	m	p
@@ -137294,7 +137294,7 @@ priât	prier	VER	-	-
 priâtes	prier	VER	-	-
 prière	prière	NOM	f	s
 prièrent	prier	VER	-	-
-prières	prier	NOM	f	p
+prières	prière	NOM	f	p
 prié	prié	ADJ	m	s
 prié	prier	VER	m	s
 priée	prié	ADJ	f	s
@@ -137326,7 +137326,7 @@ probants	probant	ADJ	m	p
 probation	probation	NOM	f	s
 probations	probation	NOM	f	p
 probiotique	probiotique	NOM	-	s
-probiotiques	probiotic	NOM	-	p
+probiotiques	probiotique	NOM	-	p
 probité	probité	NOM	f	s
 probités	probité	NOM	f	p
 probl	probl	NOM	m	-
@@ -139272,7 +139272,7 @@ prostituèrent	prostituer	VER	-	-
 prostitué	prostituer	VER	m	s
 prostituée	prostituée	NOM	f	s
 prostituée	prostituer	VER	f	s
-prostituées	prostitué	NOM	-	p
+prostituées	prostituée	NOM	-	p
 prostituées	prostituer	VER	f	p
 prostitués	prostituer	VER	m	p
 prostration	prostration	NOM	f	s
@@ -139280,7 +139280,7 @@ prostrations	prostration	NOM	f	p
 prosélytisme	prosélytisme	NOM	m	s
 prosélytismes	prosélytisme	NOM	m	p
 protagoniste	protagoniste	NOM	m	s
-protagonistes	protagonist	NOM	-	p
+protagonistes	protagoniste	NOM	-	p
 protecteur	protecteur	NOM	m	s
 protecteurs	protecteur	NOM	-	p
 protection	protection	NOM	f	s
@@ -139342,7 +139342,7 @@ prothèse	prothèse	NOM	f	s
 prothèses	prothèse	NOM	-	p
 proto	proto	NOM	m	s
 protocole	protocole	NOM	m	s
-protocoles	protocol	NOM	-	p
+protocoles	protocole	NOM	-	p
 protohistoire	protohistoire	NOM	m	s
 protohistoires	protohistoire	NOM	m	p
 proton	proton	NOM	m	s
@@ -139534,7 +139534,7 @@ provençales	provençal	NOM	f	p
 provençaux	provençal	ADJ	m	p
 provençaux	provençal	NOM	m	p
 proverbe	proverbe	NOM	m	s
-proverbes	proverb	NOM	-	p
+proverbes	proverbe	NOM	-	p
 proverbialement	proverbialement	ADV	-	-
 provida	provider	VER	-	-
 providai	provider	VER	-	-
@@ -139738,7 +139738,7 @@ prune	prune	NOM	-	s
 pruneau	pruneau	NOM	-	s
 pruneaux	pruneau	NOM	-	p
 prunelles	prunelle	NOM	f	p
-prunes	prun	NOM	-	p
+prunes	prune	NOM	-	p
 prunier	prunier	NOM	m	s
 pruniers	prunier	NOM	m	p
 près	près	ADJ	m	s
@@ -140401,7 +140401,7 @@ préfigurées	préfigurer	VER	f	p
 préfigurés	préfigurer	VER	m	p
 préfinancement	préfinancement	ADV	-	-
 préfixe	préfixe	NOM	m	s
-préfixes	préfix	NOM	-	p
+préfixes	préfixe	NOM	-	p
 préformation	préformation	NOM	f	s
 préformations	préformation	NOM	f	p
 préfère	préférer	VER	-	-
@@ -141014,7 +141014,7 @@ présidentialisations	présidentialisation	NOM	f	p
 présidentialisme	présidentialisme	NOM	m	s
 présidentialismes	présidentialisme	NOM	m	p
 présidentielle	présidentielle	NOM	f	s
-présidentielles	présidentiel	NOM	-	p
+présidentielles	présidentielle	NOM	-	p
 présidents	président	NOM	-	p
 présider	présider	VER	-	-
 présidera	présider	VER	-	-
@@ -141663,7 +141663,7 @@ psychomotricités	psychomotricité	NOM	f	p
 psychométrie	psychométrie	NOM	f	s
 psychométries	psychométrie	NOM	f	p
 psychopathe	psychopathe	NOM	m	s
-psychopathes	psychopath	NOM	-	p
+psychopathes	psychopathe	NOM	-	p
 psychopathie	psychopathie	NOM	f	s
 psychopathies	psychopathie	NOM	f	p
 psychopathologie	psychopathologie	NOM	f	s
@@ -142158,7 +142158,7 @@ purifiés	purifier	VER	m	p
 purisme	purisme	NOM	m	s
 purismes	purisme	NOM	m	p
 puriste	puriste	NOM	-	s
-puristes	purist	NOM	-	p
+puristes	puriste	NOM	-	p
 puritain	puritain	NOM	-	s
 puritains	puritain	NOM	-	p
 puritanisme	puritanisme	NOM	m	s
@@ -142181,7 +142181,7 @@ put	pouvoir	VER	-	-
 putain	putain	NOM	e	s
 putains	putain	NOM	-	p
 pute	pute	NOM	f	s
-putes	put	NOM	-	p
+putes	pute	NOM	-	p
 putréfaction	putréfaction	NOM	f	s
 putréfactions	putréfaction	NOM	f	p
 putsch	putsch	NOM	m	s
@@ -142212,7 +142212,7 @@ pyjamas	pyjama	NOM	m	p
 pylône	pylône	NOM	m	s
 pylônes	pylône	NOM	m	p
 pyramide	pyramide	NOM	f	s
-pyramides	pyramid	NOM	-	p
+pyramides	pyramide	NOM	-	p
 pyrite	pyrite	NOM	f	s
 pyrites	pyrite	NOM	f	p
 pyrolyse	pyrolyse	NOM	m	s
@@ -142433,7 +142433,7 @@ pèlerons	peler	VER	-	-
 pèleront	peler	VER	-	-
 pèles	peler	VER	-	-
 père	père	NOM	m	s
-pères	per	NOM	-	p
+pères	père	NOM	-	p
 pèse	peser	VER	-	-
 pèsent	peser	VER	-	-
 pèsera	peser	VER	-	-
@@ -142467,7 +142467,7 @@ pèzes	pèze	NOM	m	p
 péage	péage	NOM	m	s
 péages	péage	NOM	-	p
 pécan	pékan	NOM	m	s
-pécans	pékan	NOM	m	p
+pécans	pécan	NOM	m	p
 pécha	pécher	VER	-	-
 péchai	pécher	VER	-	-
 péchaient	pécher	VER	-	-
@@ -144300,7 +144300,7 @@ raceriez	racer	VER	-	-
 racerions	racer	VER	-	-
 racerons	racer	VER	-	-
 raceront	racer	VER	-	-
-races	rac	NOM	f	p
+races	race	NOM	f	p
 races	racer	VER	-	-
 racez	racer	VER	-	-
 rachat	rachat	NOM	m	s
@@ -144657,7 +144657,7 @@ radotée	radoter	VER	f	s
 radotées	radoter	VER	f	p
 radotés	radoter	VER	m	p
 rafale	rafale	NOM	f	s
-rafales	rafal	NOM	-	p
+rafales	rafale	NOM	-	p
 raffermi	raffermir	VER	m	s
 raffermie	raffermir	VER	f	s
 raffermies	raffermir	VER	f	p
@@ -144958,7 +144958,7 @@ raieriez	rayer	VER	-	-
 raierions	rayer	VER	-	-
 raierons	rayer	VER	-	-
 raieront	rayer	VER	-	-
-raies	rai	NOM	-	p
+raies	raie	NOM	-	p
 raies	rayer	VER	-	-
 rail	rail	NOM	m	s
 railla	railler	VER	-	-
@@ -145416,7 +145416,7 @@ rallumée	rallumer	VER	f	s
 rallumées	rallumer	VER	f	p
 rallumés	rallumer	VER	m	p
 rallye	rallye	NOM	m	s
-rallyes	rally	NOM	-	p
+rallyes	rallye	NOM	-	p
 rama	ramer	VER	-	-
 ramadan	ramadan	NOM	m	s
 ramadans	ramadan	NOM	m	p
@@ -145556,7 +145556,7 @@ rameriez	ramer	VER	-	-
 ramerions	ramer	VER	-	-
 ramerons	ramer	VER	-	-
 rameront	ramer	VER	-	-
-rames	ram	NOM	-	p
+rames	rame	NOM	-	p
 rames	ramer	VER	-	-
 rameur	rameur	NOM	m	s
 rameurs	rameur	NOM	-	p
@@ -145747,7 +145747,7 @@ ramperiez	ramper	VER	-	-
 ramperions	ramper	VER	-	-
 ramperons	ramper	VER	-	-
 ramperont	ramper	VER	-	-
-rampes	ramp	NOM	-	p
+rampes	rampe	NOM	-	p
 rampes	ramper	VER	-	-
 rampez	ramper	VER	-	-
 rampiez	ramper	VER	-	-
@@ -145834,7 +145834,7 @@ randonnèrent	randonner	VER	-	-
 randonné	randonner	VER	m	s
 randonnée	randonnée	NOM	f	s
 randonnée	randonner	VER	f	s
-randonnées	randonné	NOM	f	p
+randonnées	randonnée	NOM	f	p
 randonnées	randonner	VER	f	p
 randonnés	randonner	VER	m	p
 randos	rando	NOM	f	p
@@ -145885,7 +145885,7 @@ rangée	rangé	ADJ	f	s
 rangée	rangée	NOM	f	s
 rangée	ranger	VER	f	s
 rangées	rangé	ADJ	f	p
-rangées	rangé	NOM	-	p
+rangées	rangée	NOM	-	p
 rangées	ranger	VER	f	p
 rangés	rangé	ADJ	e	p
 rangés	ranger	VER	m	p
@@ -146332,7 +146332,7 @@ raremente	rarement	ADJ	f	s
 rarementes	rarement	ADJ	f	p
 rarements	rarement	ADJ	m	p
 rares	rar	ADJ	f	p
-rares	rar	NOM	f	p
+rares	rare	NOM	f	p
 rareté	rareté	NOM	f	s
 raretés	rareté	NOM	-	p
 rars	rar	ADJ	m	p
@@ -147503,7 +147503,7 @@ rebelleriez	rebeller	VER	-	-
 rebellerions	rebeller	VER	-	-
 rebellerons	rebeller	VER	-	-
 rebelleront	rebeller	VER	-	-
-rebelles	rebel	NOM	-	p
+rebelles	rebelle	NOM	-	p
 rebelles	rebeller	VER	-	-
 rebellez	rebeller	VER	-	-
 rebelliez	rebeller	VER	-	-
@@ -149505,7 +149505,7 @@ recroquevillés	recroqueviller	VER	m	p
 recrudescence	recrudescence	NOM	f	s
 recrudescences	recrudescence	NOM	f	p
 recrue	recrue	NOM	f	s
-recrues	recru	NOM	-	p
+recrues	recrue	NOM	-	p
 recruitment	recruitment	ADV	-	-
 recruta	recruter	VER	-	-
 recrutai	recruter	VER	-	-
@@ -152216,7 +152216,7 @@ reliquaires	reliquaire	NOM	m	p
 reliquat	reliquat	NOM	m	s
 reliquats	reliquat	NOM	m	p
 relique	relique	NOM	f	s
-reliques	relic	NOM	-	p
+reliques	relique	NOM	-	p
 relira	relire	VER	-	-
 relirai	relire	VER	-	-
 reliraient	relire	VER	-	-
@@ -152747,7 +152747,7 @@ remarqueriez	remarquer	VER	-	-
 remarquerions	remarquer	VER	-	-
 remarquerons	remarquer	VER	-	-
 remarqueront	remarquer	VER	-	-
-remarques	remarqu	NOM	f	p
+remarques	remarque	NOM	f	p
 remarques	remarquer	VER	-	-
 remarquez	remarquer	VER	-	-
 remarquiez	remarquer	VER	-	-
@@ -153039,7 +153039,7 @@ remiseriez	remiser	VER	-	-
 remiserions	remiser	VER	-	-
 remiserons	remiser	VER	-	-
 remiseront	remiser	VER	-	-
-remises	remis	NOM	f	p
+remises	remise	NOM	f	p
 remises	remettre	VER	-	-
 remisez	remiser	VER	-	-
 remisiez	remiser	VER	-	-
@@ -153228,7 +153228,7 @@ remontée	remonté	ADJ	f	s
 remontée	remontée	NOM	f	s
 remontée	remonter	VER	f	s
 remontées	remonté	ADJ	f	p
-remontées	remonté	NOM	-	p
+remontées	remontée	NOM	-	p
 remontées	remonter	VER	f	p
 remontés	remonté	ADJ	m	p
 remontés	remonter	VER	m	p
@@ -153762,7 +153762,7 @@ rencontreriez	rencontrer	VER	-	-
 rencontrerions	rencontrer	VER	-	-
 rencontrerons	rencontrer	VER	-	-
 rencontreront	rencontrer	VER	-	-
-rencontres	rencontr	NOM	f	p
+rencontres	rencontre	NOM	f	p
 rencontres	rencontrer	VER	-	-
 rencontrez	rencontrer	VER	-	-
 rencontriez	rencontrer	VER	-	-
@@ -154404,7 +154404,7 @@ rentabilités	rentabilité	NOM	f	p
 rentable	rentable	ADJ	e	s
 rentables	rentable	ADJ	m	p
 rente	rente	NOM	f	s
-rentes	rent	NOM	-	p
+rentes	rente	NOM	-	p
 rentier	rentier	NOM	-	s
 rentiers	rentier	NOM	-	p
 rentière	rentière	NOM	f	s
@@ -154450,7 +154450,7 @@ rentrée	rentré	ADJ	f	s
 rentrée	rentrée	NOM	f	s
 rentrée	rentrer	VER	f	s
 rentrées	rentré	ADJ	f	p
-rentrées	rentré	NOM	f	p
+rentrées	rentrée	NOM	f	p
 rentrées	rentrer	VER	f	p
 rentrés	rentré	ADJ	e	p
 rentrés	rentrer	VER	m	p
@@ -154644,7 +154644,7 @@ repairait	repair	VER	-	-
 repairas	repair	VER	-	-
 repaire	repaire	NOM	m	s
 repairent	repair	VER	-	-
-repaires	repair	NOM	-	p
+repaires	repaire	NOM	-	p
 repairez	repair	VER	-	-
 repairiez	repair	VER	-	-
 repairions	repair	VER	-	-
@@ -155405,7 +155405,7 @@ repriseriez	repriser	VER	-	-
 repriserions	repriser	VER	-	-
 repriserons	repriser	VER	-	-
 repriseront	repriser	VER	-	-
-reprises	repris	NOM	f	p
+reprises	reprise	NOM	f	p
 reprises	reprendre	VER	-	-
 reprisez	repriser	VER	-	-
 reprisiez	repriser	VER	-	-
@@ -155453,7 +155453,7 @@ reprocherions	reprocher	VER	-	-
 reprocherons	reprocher	VER	-	-
 reprocheront	reprocher	VER	-	-
 reprochers	reprocher	NOM	m	p
-reproches	reproch	NOM	-	p
+reproches	reproche	NOM	-	p
 reproches	reprocher	VER	-	-
 reprochez	reprocher	VER	-	-
 reprochiez	reprocher	VER	-	-
@@ -155721,7 +155721,7 @@ repèreriez	repérer	VER	-	-
 repèrerions	repérer	VER	-	-
 repèrerons	repérer	VER	-	-
 repèreront	repérer	VER	-	-
-repères	reper	NOM	-	p
+repères	repère	NOM	-	p
 repères	repérer	VER	-	-
 repéra	repérer	VER	-	-
 repérage	repérage	NOM	m	s
@@ -156781,7 +156781,7 @@ resteriez	rester	VER	-	-
 resterions	rester	VER	-	-
 resterons	rester	VER	-	-
 resteront	rester	VER	-	-
-restes	rest	NOM	-	p
+restes	reste	NOM	-	p
 restes	rester	VER	-	-
 restez	rester	VER	-	-
 restiez	rester	VER	-	-
@@ -157188,7 +157188,7 @@ retenue	retenu	ADJ	f	s
 retenue	retenue	NOM	f	s
 retenue	retenir	VER	f	s
 retenues	retenu	ADJ	f	p
-retenues	retenu	NOM	-	p
+retenues	retenue	NOM	-	p
 retenues	retenir	VER	f	p
 retenus	retenu	ADJ	e	p
 retenus	retenir	VER	m	p
@@ -157341,7 +157341,7 @@ retombée	retombé	ADJ	f	s
 retombée	retombée	NOM	-	s
 retombée	retomber	VER	f	s
 retombées	retombé	ADJ	f	p
-retombées	retombé	NOM	-	p
+retombées	retombée	NOM	-	p
 retombées	retomber	VER	f	p
 retombés	retombé	ADJ	m	p
 retombés	retomber	VER	m	p
@@ -158540,7 +158540,7 @@ revue	revu	ADJ	f	s
 revue	revue	NOM	f	s
 revue	revoir	VER	f	s
 revues	revu	ADJ	f	p
-revues	revu	NOM	f	p
+revues	revue	NOM	f	p
 revues	revoir	VER	f	p
 revus	revu	ADJ	e	p
 revus	revoir	VER	m	p
@@ -158840,7 +158840,7 @@ richeriez	richer	VER	-	-
 richerions	richer	VER	-	-
 richerons	richer	VER	-	-
 richeront	richer	VER	-	-
-riches	rich	NOM	-	p
+riches	riche	NOM	-	p
 riches	richer	VER	-	-
 richesse	richesse	NOM	f	s
 richesses	richesse	NOM	f	p
@@ -158933,7 +158933,7 @@ riderions	rider	VER	-	-
 riderons	rider	VER	-	-
 rideront	rider	VER	-	-
 riders	rider	NOM	-	p
-rides	rid	NOM	-	p
+rides	ride	NOM	-	p
 rides	rider	VER	-	-
 ridez	rider	VER	-	-
 ridicule	ridicule	ADJ	e	s
@@ -159148,7 +159148,7 @@ rimeriez	rimer	VER	-	-
 rimerions	rimer	VER	-	-
 rimerons	rimer	VER	-	-
 rimeront	rimer	VER	-	-
-rimes	rim	NOM	-	p
+rimes	rime	NOM	-	p
 rimes	rimer	VER	-	-
 rimez	rimer	VER	-	-
 rimiez	rimer	VER	-	-
@@ -159337,7 +159337,7 @@ risquerions	risquer	VER	-	-
 risquerons	risquer	VER	-	-
 risqueront	risquer	VER	-	-
 risquers	risquer	ADJ	m	p
-risques	risc	NOM	-	p
+risques	risque	NOM	-	p
 risques	risquer	VER	-	-
 risquez	risquer	VER	-	-
 risquiez	risquer	VER	-	-
@@ -159407,7 +159407,7 @@ risée	risée	NOM	f	s
 risées	risée	NOM	f	p
 rit	rire	VER	-	-
 rite	rite	NOM	m	s
-rites	rit	NOM	-	p
+rites	rite	NOM	-	p
 ritualisation	ritualisation	NOM	f	s
 ritualisations	ritualisation	NOM	f	p
 ritualisme	ritualisme	NOM	m	s
@@ -159475,7 +159475,7 @@ rivassent	river	VER	-	-
 rivasses	river	VER	-	-
 rivassiez	river	VER	-	-
 rivassions	river	VER	-	-
-rivaux	rivau	NOM	-	p
+rivaux	rival	NOM	-	p
 rive	rive	NOM	-	s
 rive	river	VER	-	-
 rivent	river	VER	-	-
@@ -159499,7 +159499,7 @@ rivez	river	VER	-	-
 riviez	river	VER	-	-
 rivions	river	VER	-	-
 rivière	rivière	NOM	f	s
-rivières	rivier	NOM	f	p
+rivières	rivière	NOM	f	p
 rivons	river	VER	-	-
 rivâmes	river	VER	-	-
 rivât	river	VER	-	-
@@ -159526,7 +159526,7 @@ roadsters	roadster	NOM	m	p
 roaming	roaming	NOM	m	s
 roamings	roaming	NOM	m	p
 robe	robe	NOM	f	s
-robes	rob	NOM	f	p
+robes	robe	NOM	f	p
 robinet	robinet	NOM	m	s
 robinets	robinet	NOM	-	p
 robot	robot	NOM	m	s
@@ -159577,7 +159577,7 @@ rocherions	rocher	VER	-	-
 rocherons	rocher	VER	-	-
 rocheront	rocher	VER	-	-
 rochers	rocher	NOM	-	p
-roches	roch	NOM	-	p
+roches	roche	NOM	-	p
 roches	rocher	VER	-	-
 rochez	rocher	VER	-	-
 rochiez	rocher	VER	-	-
@@ -159747,7 +159747,7 @@ romantics	romantic	ADJ	m	p
 romantique	romantic	ADJ	f	s
 romantique	romantique	NOM	-	s
 romantiques	romantic	ADJ	f	p
-romantiques	romantic	NOM	-	p
+romantiques	romantique	NOM	-	p
 romantisme	romantisme	NOM	m	s
 romantismes	romantisme	NOM	m	p
 romança	romancer	VER	-	-
@@ -160030,7 +160030,7 @@ rooibos	rooibos	NOM	m	s
 room	room	NOM	e	s
 rooms	room	NOM	e	p
 roquette	roquette	NOM	f	s
-roquettes	roquet	NOM	-	p
+roquettes	roquette	NOM	-	p
 rosace	rosace	NOM	f	s
 rosaces	rosace	NOM	f	p
 rosaire	rosaire	NOM	m	s
@@ -160040,7 +160040,7 @@ roseau	roseau	NOM	m	s
 roseaux	roseau	NOM	-	p
 roseraie	roseraie	NOM	f	s
 roseraies	roseraie	NOM	f	p
-roses	ros	NOM	-	p
+roses	rose	NOM	-	p
 rosi	rosir	VER	m	s
 rosia	rosier	VER	-	-
 rosiai	rosier	VER	-	-
@@ -160328,7 +160328,7 @@ roulerons	rouler	VER	-	-
 rouleront	rouler	VER	-	-
 roules	rouler	VER	-	-
 roulette	roulette	NOM	f	s
-roulettes	roulet	NOM	-	p
+roulettes	roulette	NOM	-	p
 roulez	rouler	VER	-	-
 rouliez	rouler	VER	-	-
 roulions	rouler	VER	-	-
@@ -160488,7 +160488,7 @@ routine	routine	NOM	f	s
 routines	routine	NOM	-	p
 routions	router	VER	-	-
 routière	routière	NOM	f	s
-routières	routier	NOM	-	p
+routières	routière	NOM	-	p
 routons	router	VER	-	-
 routâmes	router	VER	-	-
 routât	router	VER	-	-
@@ -160565,7 +160565,7 @@ ruban	ruban	NOM	m	s
 rubans	ruban	NOM	m	p
 rubis	rubis	NOM	m	s
 rubrique	rubrique	NOM	f	s
-rubriques	rubric	NOM	f	p
+rubriques	rubrique	NOM	f	p
 rubéole	rubéole	NOM	f	s
 rubéoles	rubéole	NOM	f	p
 rucha	rucher	VER	-	-
@@ -160595,7 +160595,7 @@ rucheriez	rucher	VER	-	-
 rucherions	rucher	VER	-	-
 rucherons	rucher	VER	-	-
 rucheront	rucher	VER	-	-
-ruches	ruch	NOM	-	p
+ruches	ruche	NOM	-	p
 ruches	rucher	VER	-	-
 ruchez	rucher	VER	-	-
 ruchiez	rucher	VER	-	-
@@ -160638,7 +160638,7 @@ rueriez	ruer	VER	-	-
 ruerions	ruer	VER	-	-
 ruerons	ruer	VER	-	-
 rueront	ruer	VER	-	-
-rues	ru	NOM	f	p
+rues	rue	NOM	f	p
 rues	ruer	VER	-	-
 ruez	ruer	VER	-	-
 rugby	rugby	NOM	m	s
@@ -160821,7 +160821,7 @@ ruminée	ruminer	VER	f	s
 ruminées	ruminer	VER	f	p
 ruminés	ruminer	VER	m	p
 rune	rune	NOM	f	s
-runes	run	NOM	-	p
+runes	rune	NOM	-	p
 running	running	NOM	m	s
 runnings	running	NOM	m	p
 runtime	runtime	NOM	m	s
@@ -160869,7 +160869,7 @@ rusons	ruser	VER	-	-
 russe	russe	ADJ	m	s
 russe	russe	NOM	-	s
 russes	russe	ADJ	m	p
-russes	russ	NOM	-	p
+russes	russe	NOM	-	p
 rusticité	rusticité	NOM	f	s
 rusticités	rusticité	NOM	f	p
 rusâmes	ruser	VER	-	-
@@ -160937,7 +160937,7 @@ rythmeriez	rythmer	VER	-	-
 rythmerions	rythmer	VER	-	-
 rythmerons	rythmer	VER	-	-
 rythmeront	rythmer	VER	-	-
-rythmes	rythm	NOM	-	p
+rythmes	rythme	NOM	-	p
 rythmes	rythmer	VER	-	-
 rythmez	rythmer	VER	-	-
 rythmicité	rythmicité	NOM	f	s
@@ -160946,7 +160946,7 @@ rythmiez	rythmer	VER	-	-
 rythmions	rythmer	VER	-	-
 rythmique	rythmique	NOM	f	s
 rythmiquement	rythmiquement	ADV	-	-
-rythmiques	rythmic	NOM	-	p
+rythmiques	rythmique	NOM	-	p
 rythmons	rythmer	VER	-	-
 rythmâmes	rythmer	VER	-	-
 rythmât	rythmer	VER	-	-
@@ -163399,7 +163399,7 @@ régie	régi	ADJ	f	s
 régie	régie	NOM	f	s
 régie	régir	VER	f	s
 régies	régi	ADJ	f	p
-régies	régi	NOM	-	p
+régies	régie	NOM	-	p
 régies	régir	VER	f	p
 régime	régime	NOM	m	s
 régiment	régiment	NOM	m	s
@@ -166247,7 +166247,7 @@ rétrospection	rétrospection	NOM	f	s
 rétrospections	rétrospection	NOM	f	p
 rétrospective	rétrospective	NOM	f	s
 rétrospectivement	rétrospectivement	ADV	-	-
-rétrospectives	rétrospectif	NOM	-	p
+rétrospectives	rétrospective	NOM	-	p
 rétroviseur	rétroviseur	NOM	m	s
 rétroviseurs	rétroviseur	NOM	-	p
 rétroéclairage	rétroéclairage	NOM	m	s
@@ -166405,7 +166405,7 @@ réussissions	réussir	VER	-	-
 réussissons	réussir	VER	-	-
 réussit	réussir	VER	-	-
 réussite	réussite	NOM	f	s
-réussites	réussit	NOM	f	p
+réussites	réussite	NOM	f	p
 réussîmes	réussir	VER	-	-
 réussît	réussir	VER	-	-
 réussîtes	réussir	VER	-	-
@@ -167393,7 +167393,7 @@ sabreriez	sabrer	VER	-	-
 sabrerions	sabrer	VER	-	-
 sabrerons	sabrer	VER	-	-
 sabreront	sabrer	VER	-	-
-sabres	sabr	NOM	-	p
+sabres	sabre	NOM	-	p
 sabres	sabrer	VER	-	-
 sabreurs	sabreur	NOM	m	p
 sabrez	sabrer	VER	-	-
@@ -167850,14 +167850,14 @@ saillante	saillant	ADJ	f	s
 saillantes	saillant	ADJ	f	p
 saillants	saillant	ADJ	m	p
 saillie	saillie	NOM	f	s
-saillies	sailli	NOM	-	p
+saillies	saillie	NOM	-	p
 sain	sain	ADJ	m	s
 saindoux	saindoux	NOM	m	s
 saine	sain	ADJ	f	s
 saine	saine	NOM	f	s
 sainement	sainement	ADV	-	-
 saines	sain	ADJ	f	p
-saines	sain	NOM	-	p
+saines	saine	NOM	-	p
 sains	sain	ADJ	m	p
 saint	saint	ADJ	m	s
 saint	saint	NOM	e	s
@@ -167881,7 +167881,7 @@ saisie	saisi	ADJ	f	s
 saisie	saisie	NOM	f	s
 saisie	saisir	VER	f	s
 saisies	saisi	ADJ	f	p
-saisies	saisi	NOM	f	p
+saisies	saisie	NOM	f	p
 saisies	saisir	VER	f	p
 saisine	saisine	NOM	f	s
 saisines	saisine	NOM	-	p
@@ -167931,7 +167931,7 @@ saké	saké	NOM	m	s
 sakés	saké	NOM	m	p
 sala	saler	VER	-	-
 salade	salade	NOM	f	s
-salades	salad	NOM	f	p
+salades	salade	NOM	f	p
 saladier	saladier	NOM	m	s
 saladiers	saladier	NOM	m	p
 salafisme	salafisme	NOM	m	s
@@ -167981,7 +167981,7 @@ saleriez	saler	VER	-	-
 salerions	saler	VER	-	-
 salerons	saler	VER	-	-
 saleront	saler	VER	-	-
-sales	sal	NOM	-	p
+sales	sale	NOM	-	p
 sales	saler	VER	-	-
 saleté	saleté	NOM	f	s
 saletés	saleté	NOM	-	p
@@ -168067,7 +168067,7 @@ salivée	saliver	VER	f	s
 salivées	saliver	VER	f	p
 salivés	saliver	VER	m	p
 salle	salle	NOM	f	s
-salles	sall	NOM	f	p
+salles	salle	NOM	f	p
 salmonidé	salmonidé	NOM	-	s
 salmonidés	salmonidés	NOM	-	p
 salon	salon	NOM	m	s
@@ -168340,7 +168340,7 @@ sandaient	sandre	VER	-	-
 sandais	sandre	VER	-	-
 sandait	sandre	VER	-	-
 sandale	sandale	NOM	-	s
-sandales	sandal	NOM	-	p
+sandales	sandale	NOM	-	p
 sandant	sandre	VER	-	-
 sande	sandre	VER	-	-
 sandent	sandre	VER	-	-
@@ -168736,7 +168736,7 @@ sauf-conduit	sauf-conduit	NOM	m	s
 sauge	sauge	NOM	f	s
 sauges	sauge	NOM	f	p
 saule	saule	NOM	-	s
-saules	saul	NOM	-	p
+saules	saule	NOM	-	p
 saumon	saumon	NOM	m	s
 saumons	saumon	NOM	-	p
 saumure	saumure	NOM	f	s
@@ -169190,7 +169190,7 @@ scandaient	scander	VER	-	-
 scandais	scander	VER	-	-
 scandait	scander	VER	-	-
 scandale	scandale	NOM	m	s
-scandales	scandal	NOM	-	p
+scandales	scandale	NOM	-	p
 scandaleuse	scandaleux	ADJ	f	s
 scandaleusement	scandaleusement	ADV	-	-
 scandaleuses	scandaleux	ADJ	f	p
@@ -169509,7 +169509,7 @@ scientificité	scientificité	NOM	f	s
 scientificités	scientificité	NOM	f	p
 scientifique	scientifique	NOM	e	s
 scientifiquement	scientifiquement	ADV	-	-
-scientifiques	scientific	NOM	-	p
+scientifiques	scientifique	NOM	-	p
 scientisme	scientisme	NOM	m	s
 scientismes	scientisme	NOM	m	p
 scientologie	scientologie	NOM	f	s
@@ -169725,7 +169725,7 @@ scoreriez	scorer	VER	-	-
 scorerions	scorer	VER	-	-
 scorerons	scorer	VER	-	-
 scoreront	scorer	VER	-	-
-scores	scor	NOM	-	p
+scores	score	NOM	-	p
 scores	scorer	VER	-	-
 scorez	scorer	VER	-	-
 scoriez	scorer	VER	-	-
@@ -169879,7 +169879,7 @@ screens	screen	NOM	-	p
 screenshot	screenshot	NOM	m	s
 screenshots	screenshot	NOM	-	p
 scribe	scribe	NOM	m	s
-scribes	scrib	NOM	-	p
+scribes	scribe	NOM	-	p
 script	script	NOM	m	s
 scripteur	scripteur	NOM	m	s
 scripteurs	scripteur	NOM	m	p
@@ -170742,7 +170742,7 @@ sentimentalité	sentimentalité	NOM	f	s
 sentimentalités	sentimentalité	NOM	f	p
 sentiments	sentiment	NOM	m	p
 sentinelle	sentinelle	NOM	f	s
-sentinelles	sentinel	NOM	-	p
+sentinelles	sentinelle	NOM	-	p
 sentions	sentier	VER	-	-
 sentir	sentir	VER	-	-
 sentira	sentir	VER	-	-
@@ -171357,7 +171357,7 @@ shipment	shipment	ADV	-	-
 shit	shit	NOM	m	s
 shits	shit	NOM	m	p
 shoe	shoe	NOM	f	s
-shoes	sho	NOM	f	p
+shoes	shoe	NOM	f	p
 shojo	shojo	NOM	m	s
 shojos	shojo	NOM	m	p
 shoot	shoot	NOM	m	s
@@ -171747,7 +171747,7 @@ signeriez	signer	VER	-	-
 signerions	signer	VER	-	-
 signerons	signer	VER	-	-
 signeront	signer	VER	-	-
-signes	sign	NOM	f	p
+signes	signe	NOM	f	p
 signes	signer	VER	-	-
 signet	signet	NOM	m	s
 signets	signet	NOM	-	p
@@ -172091,7 +172091,7 @@ singeriez	singer	VER	-	-
 singerions	singer	VER	-	-
 singerons	singer	VER	-	-
 singeront	singer	VER	-	-
-singes	sing	NOM	-	p
+singes	singe	NOM	-	p
 singes	singer	VER	-	-
 singez	singer	VER	-	-
 singeâmes	singer	VER	-	-
@@ -172354,7 +172354,7 @@ sitcoms	sitcom	NOM	-	p
 site	site	NOM	m	s
 sitemap	sitemap	NOM	f	-
 sitemaps	sitemap	NOM	f	p
-sites	sit	NOM	m	p
+sites	site	NOM	m	p
 sitographie	sitographie	NOM	f	s
 sitographies	sitographie	NOM	f	p
 situa	situer	VER	-	-
@@ -172641,7 +172641,7 @@ slideriez	slider	VER	-	-
 sliderions	slider	VER	-	-
 sliderons	slider	VER	-	-
 slideront	slider	VER	-	-
-slides	slid	NOM	-	p
+slides	slide	NOM	-	p
 slides	slider	VER	-	-
 slidez	slider	VER	-	-
 slidiez	slider	VER	-	-
@@ -172885,7 +172885,7 @@ socialisme	socialisme	NOM	m	s
 socialismes	socialisme	NOM	m	p
 socialisons	socialiser	VER	-	-
 socialiste	socialiste	NOM	-	s
-socialistes	socialist	NOM	-	p
+socialistes	socialiste	NOM	-	p
 socialistes-révolutionnaire	socialistes-révolutionnaire	NOM	-	s
 socialistes-révolutionnaires	socialistes-révolutionnaires	NOM	-	p
 socialisâmes	socialiser	VER	-	-
@@ -173139,7 +173139,7 @@ solderiez	solder	VER	-	-
 solderions	solder	VER	-	-
 solderons	solder	VER	-	-
 solderont	solder	VER	-	-
-soldes	sold	NOM	-	p
+soldes	solde	NOM	-	p
 soldes	solder	VER	-	-
 soldez	solder	VER	-	-
 soldiez	solder	VER	-	-
@@ -173234,7 +173234,7 @@ solidemente	solidement	ADJ	f	s
 solidementes	solidement	ADJ	f	p
 solidements	solidement	ADJ	m	p
 solides	solid	ADJ	f	p
-solides	solid	NOM	-	p
+solides	solide	NOM	-	p
 solidifia	solidifier	VER	-	-
 solidifiai	solidifier	VER	-	-
 solidifiaient	solidifier	VER	-	-
@@ -173737,7 +173737,7 @@ songeriez	songer	VER	-	-
 songerions	songer	VER	-	-
 songerons	songer	VER	-	-
 songeront	songer	VER	-	-
-songes	song	NOM	-	p
+songes	songe	NOM	-	p
 songes	songer	VER	-	-
 songez	songer	VER	-	-
 songeâmes	songer	VER	-	-
@@ -173865,7 +173865,7 @@ sortie	sorti	ADJ	f	s
 sortie	sortie	NOM	f	s
 sortie	sortir	VER	f	s
 sorties	sorti	ADJ	f	p
-sorties	sorti	NOM	f	p
+sorties	sortie	NOM	f	p
 sorties	sortir	VER	f	p
 sortiez	sortir	VER	-	-
 sortilège	sortilège	NOM	m	s
@@ -174803,7 +174803,7 @@ souriras	sourire	VER	-	-
 sourire	sourire	NOM	m	s
 sourire	sourire	VER	-	-
 sourirent	sourire	VER	-	-
-sourires	sourir	NOM	-	p
+sourires	sourire	NOM	-	p
 sourirez	sourire	VER	-	-
 souririez	sourire	VER	-	-
 souririons	sourire	VER	-	-
@@ -175275,7 +175275,7 @@ sparadrap	sparadrap	NOM	m	s
 sparadraps	sparadrap	NOM	m	p
 spas	spa	NOM	-	p
 spasme	spasme	NOM	m	s
-spasmes	spasm	NOM	-	p
+spasmes	spasme	NOM	-	p
 spasticité	spasticité	NOM	f	s
 spasticités	spasticité	NOM	f	p
 spatialement	spatialement	ADV	-	-
@@ -175328,7 +175328,7 @@ spin-off	spin-off	NOM	m	s
 spin-offs	spin-off	NOM	m	p
 spins	spin	NOM	m	p
 spirale	spirale	NOM	f	s
-spirales	spiral	NOM	f	p
+spirales	spirale	NOM	f	p
 spiritisme	spiritisme	NOM	m	s
 spiritismes	spiritisme	NOM	m	p
 spiritualisation	spiritualisation	NOM	f	s
@@ -175351,7 +175351,7 @@ splendide	splendid	ADJ	f	s
 splendide	splendide	NOM	e	s
 splendidement	splendidement	ADV	-	-
 splendides	splendid	ADJ	f	p
-splendides	splendid	NOM	-	p
+splendides	splendide	NOM	-	p
 splendids	splendid	ADJ	m	p
 split	split	NOM	m	s
 splits	split	NOM	m	p
@@ -175842,7 +175842,7 @@ stabulations	stabulation	NOM	f	p
 stack	stack	NOM	m	s
 stacks	stack	NOM	m	p
 stade	stade	NOM	m	s
-stades	stad	NOM	-	p
+stades	stade	NOM	-	p
 staff	staff	NOM	m	s
 staffs	staff	NOM	m	p
 stage	stage	NOM	m	s
@@ -176024,7 +176024,7 @@ statisticien	statisticien	NOM	m	s
 statisticiens	statisticien	NOM	-	p
 statistique	statistique	NOM	f	s
 statistiquement	statistiquement	ADV	-	-
-statistiques	statistic	NOM	-	p
+statistiques	statistique	NOM	-	p
 stator	stator	NOM	m	s
 stators	stator	NOM	m	p
 stats	stat	NOM	-	p
@@ -176537,7 +176537,7 @@ strat	strat	NOM	f	-
 stratagème	stratagème	NOM	m	s
 stratagèmes	stratagème	NOM	-	p
 strate	strate	NOM	f	s
-strates	strat	NOM	-	p
+strates	strate	NOM	-	p
 stratification	stratification	NOM	f	s
 stratifications	stratification	NOM	f	p
 stratigraphie	stratigraphie	NOM	f	s
@@ -176829,7 +176829,7 @@ stylisme	stylisme	NOM	m	s
 stylismes	stylisme	NOM	m	p
 stylisons	styliser	VER	-	-
 styliste	styliste	NOM	e	s
-stylistes	stylist	NOM	-	p
+stylistes	styliste	NOM	-	p
 stylistique	stylistique	NOM	f	s
 stylistiquement	stylistiquement	ADV	-	-
 stylistiques	stylistique	NOM	f	p
@@ -178012,7 +178012,7 @@ suisses	suisse	ADJ	m	p
 suisses	suisse	NOM	m	p
 suit	suivre	VER	-	-
 suite	suite	NOM	f	s
-suites	suit	NOM	f	p
+suites	suite	NOM	f	p
 suivaient	suivre	VER	-	-
 suivais	suivre	VER	-	-
 suivait	suivre	VER	-	-
@@ -178165,7 +178165,7 @@ superbement	superbement	ADJ	m	s
 superbemente	superbement	ADJ	f	s
 superbementes	superbement	ADJ	f	p
 superbements	superbement	ADJ	m	p
-superbes	superb	NOM	-	p
+superbes	superbe	NOM	-	p
 supercalculateur	supercalculateur	NOM	m	s
 supercalculateurs	supercalculateur	NOM	-	p
 supercherie	supercherie	NOM	f	s
@@ -179544,7 +179544,7 @@ surprirent	surprendre	VER	-	-
 surpris	surprendre	VER	-	-
 surprise	surprise	NOM	f	s
 surprise	surprendre	VER	-	-
-surprises	surpris	NOM	f	p
+surprises	surprise	NOM	f	p
 surprises	surprendre	VER	-	-
 surprisse	surprendre	VER	-	-
 surprissent	surprendre	VER	-	-
@@ -180398,7 +180398,7 @@ sylvicultures	sylviculture	NOM	f	p
 symbiose	symbiose	NOM	f	s
 symbioses	symbiose	NOM	f	p
 symbole	symbole	NOM	m	s
-symboles	symbol	NOM	-	p
+symboles	symbole	NOM	-	p
 symbolic	symbolic	ADJ	m	s
 symbolics	symbolic	ADJ	m	p
 symbolique	symbolic	ADJ	f	s
@@ -180464,7 +180464,7 @@ sympathiquemente	sympathiquement	ADJ	f	s
 sympathiquementes	sympathiquement	ADJ	f	p
 sympathiquements	sympathiquement	ADJ	m	p
 sympathiques	sympathic	ADJ	f	p
-sympathiques	sympathic	NOM	-	p
+sympathiques	sympathique	NOM	-	p
 sympathisa	sympathiser	VER	-	-
 sympathisai	sympathiser	VER	-	-
 sympathisaient	sympathiser	VER	-	-
@@ -180638,7 +180638,7 @@ syndiquées	syndiquer	VER	f	p
 syndiqués	syndiqué	NOM	-	p
 syndiqués	syndiquer	VER	m	p
 syndrome	syndrome	NOM	m	s
-syndromes	syndrom	NOM	-	p
+syndromes	syndrome	NOM	-	p
 syndrôme	syndrôme	NOM	m	s
 syndrômes	syndrôme	NOM	m	p
 synergie	synergie	NOM	f	s
@@ -180653,7 +180653,7 @@ synonym	synonym	ADJ	m	s
 synonyme	synonym	ADJ	f	s
 synonyme	synonyme	NOM	-	s
 synonymes	synonym	ADJ	f	p
-synonymes	synonym	NOM	-	p
+synonymes	synonyme	NOM	-	p
 synonyms	synonym	ADJ	m	p
 synopsis	synopsis	NOM	m	s
 syntaxe	syntaxe	NOM	f	s
@@ -181250,7 +181250,7 @@ sénégalais	sénégalais	NOM	m	p
 sénégalaise	sénégalais	ADJ	f	s
 sénégalaise	sénégalais	NOM	f	s
 sénégalaises	sénégalais	ADJ	f	p
-sénégalaises	sénégalais	NOM	f	p
+sénégalaises	sénégalaise	NOM	f	p
 sépara	séparer	VER	-	-
 séparai	séparer	VER	-	-
 séparaient	séparer	VER	-	-
@@ -181598,7 +181598,7 @@ tableront	tabler	VER	-	-
 tables	table	NOM	f	p
 tables	tabler	VER	-	-
 tablette	tablette	NOM	f	s
-tablettes	tablet	NOM	f	p
+tablettes	tablette	NOM	f	p
 tableur	tableur	NOM	m	s
 tableurs	tableur	NOM	m	p
 tablez	tabler	VER	-	-
@@ -181629,7 +181629,7 @@ tabulation	tabulation	NOM	f	s
 tabulations	tabulation	NOM	f	p
 tac	tac	NOM	m	s
 tache	tache	NOM	f	s
-taches	tach	NOM	-	p
+taches	tache	NOM	-	p
 tacitement	tacitement	ADV	-	-
 tacla	tacler	VER	-	-
 taclai	tacler	VER	-	-
@@ -181681,7 +181681,7 @@ tactile	tactile	NOM	m	s
 tactiles	tactile	NOM	m	p
 tactique	tactique	NOM	f	s
 tactiquement	tactiquement	ADV	-	-
-tactiques	tactic	NOM	-	p
+tactiques	tactique	NOM	-	p
 tacts	tact	NOM	m	p
 tadjik	tadjik	ADJ	m	s
 tadjik	tadjik	NOM	m	s
@@ -182325,7 +182325,7 @@ tant	tant	ADV	-	-
 tantale	tantale	NOM	m	s
 tantales	tantale	NOM	m	p
 tante	tante	NOM	f	s
-tantes	tant	NOM	f	p
+tantes	tante	NOM	f	p
 tantinet	tantinet	NOM	m	s
 tantinets	tantinet	NOM	m	p
 tantrisme	tantrisme	NOM	m	s
@@ -182644,7 +182644,7 @@ tardée	tarder	VER	f	s
 tardées	tarder	VER	f	p
 tardés	tarder	VER	m	p
 tare	tare	NOM	f	s
-tares	tar	NOM	-	p
+tares	tare	NOM	-	p
 targua	targuer	VER	-	-
 targuai	targuer	VER	-	-
 targuaient	targuer	VER	-	-
@@ -182817,7 +182817,7 @@ tasseriez	tasser	VER	-	-
 tasserions	tasser	VER	-	-
 tasserons	tasser	VER	-	-
 tasseront	tasser	VER	-	-
-tasses	tass	NOM	f	p
+tasses	tasse	NOM	f	p
 tasses	tasser	VER	-	-
 tassez	tasser	VER	-	-
 tassiez	tasser	VER	-	-
@@ -182887,7 +182887,7 @@ taux	taux	NOM	m	s
 tavelure	tavelure	NOM	f	s
 tavelures	tavelure	NOM	f	p
 taverne	taverne	NOM	f	s
-tavernes	tavern	NOM	-	p
+tavernes	taverne	NOM	-	p
 taxa	taxer	VER	-	-
 taxai	taxer	VER	-	-
 taxaient	taxer	VER	-	-
@@ -182917,7 +182917,7 @@ taxeriez	taxer	VER	-	-
 taxerions	taxer	VER	-	-
 taxerons	taxer	VER	-	-
 taxeront	taxer	VER	-	-
-taxes	tax	NOM	f	p
+taxes	taxe	NOM	f	p
 taxes	taxer	VER	-	-
 taxez	taxer	VER	-	-
 taxi	taxi	NOM	m	s
@@ -183147,7 +183147,7 @@ techniquement	techniquement	ADJ	m	s
 techniquemente	techniquement	ADJ	f	s
 techniquementes	techniquement	ADJ	f	p
 techniquements	techniquement	ADJ	m	p
-techniques	technic	NOM	f	p
+techniques	technique	NOM	f	p
 techno	techno	NOM	f	s
 techno-science	techno-science	NOM	f	s
 techno-sciences	techno-science	NOM	f	p
@@ -183577,7 +183577,7 @@ tenteriez	tenter	VER	-	-
 tenterions	tenter	VER	-	-
 tenterons	tenter	VER	-	-
 tenteront	tenter	VER	-	-
-tentes	tent	NOM	-	p
+tentes	tente	NOM	-	p
 tentes	tenter	VER	-	-
 tentez	tenter	VER	-	-
 tentiez	tenter	VER	-	-
@@ -183605,7 +183605,7 @@ tenue	tenu	ADJ	f	s
 tenue	tenue	NOM	f	s
 tenue	tenir	VER	f	s
 tenues	tenu	ADJ	f	p
-tenues	tenu	NOM	f	p
+tenues	tenue	NOM	f	p
 tenues	tenir	VER	f	p
 tenure	tenure	NOM	f	s
 tenures	tenure	NOM	f	p
@@ -183662,7 +183662,7 @@ tergiversée	tergiverser	VER	f	s
 tergiversées	tergiverser	VER	f	p
 tergiversés	tergiverser	VER	m	p
 terme	terme	NOM	m	s
-termes	term	NOM	m	p
+termes	terme	NOM	m	p
 termina	terminer	VER	-	-
 terminai	terminer	VER	-	-
 terminaient	terminer	VER	-	-
@@ -183718,7 +183718,7 @@ terminées	terminer	VER	f	p
 terminés	terminé	ADJ	e	p
 terminés	terminer	VER	m	p
 termite	termite	NOM	-	s
-termites	termit	NOM	-	p
+termites	termite	NOM	-	p
 tern	tern	ADJ	m	s
 terne	tern	ADJ	f	s
 ternes	tern	ADJ	f	p
@@ -183918,7 +183918,7 @@ terrorisme	terrorisme	NOM	m	s
 terrorismes	terrorisme	NOM	m	p
 terrorisons	terroriser	VER	-	-
 terroriste	terroriste	NOM	m	s
-terroristes	terrorist	NOM	-	p
+terroristes	terroriste	NOM	-	p
 terrorisâmes	terroriser	VER	-	-
 terrorisât	terroriser	VER	-	-
 terrorisâtes	terroriser	VER	-	-
@@ -184025,13 +184025,13 @@ texteriez	texter	VER	-	-
 texterions	texter	VER	-	-
 texterons	texter	VER	-	-
 texteront	texter	VER	-	-
-textes	text	NOM	m	p
+textes	texte	NOM	m	p
 textes	texter	VER	-	-
 textez	texter	VER	-	-
 textiez	texter	VER	-	-
 textile	textile	NOM	m	s
 textile-habillement	textile-habillement	ADV	-	-
-textiles	textil	NOM	-	p
+textiles	textile	NOM	-	p
 textions	texter	VER	-	-
 texto	texto	NOM	m	s
 textons	texter	VER	-	-
@@ -184418,7 +184418,7 @@ tigeriez	tiger	VER	-	-
 tigerions	tiger	VER	-	-
 tigerons	tiger	VER	-	-
 tigeront	tiger	VER	-	-
-tiges	tig	NOM	f	p
+tiges	tige	NOM	f	p
 tiges	tiger	VER	-	-
 tigez	tiger	VER	-	-
 tigeâmes	tiger	VER	-	-
@@ -184460,7 +184460,7 @@ timassions	timer	VER	-	-
 timbale	timbale	NOM	f	s
 timbales	timbale	NOM	f	p
 timbre	timbre	NOM	m	s
-timbres	timbr	NOM	-	p
+timbres	timbre	NOM	-	p
 time	timer	VER	-	-
 timeline	timeline	NOM	f	s
 timelines	timeline	NOM	f	p
@@ -184485,7 +184485,7 @@ timide	timid	ADJ	f	s
 timide	timide	NOM	e	s
 timidement	timidement	ADV	-	-
 timides	timid	ADJ	f	p
-timides	timid	NOM	m	p
+timides	timide	NOM	m	p
 timidité	timidité	NOM	f	s
 timidités	timidité	NOM	f	p
 timids	timid	ADJ	m	p
@@ -184950,7 +184950,7 @@ toiletteriez	toiletter	VER	-	-
 toiletterions	toiletter	VER	-	-
 toiletterons	toiletter	VER	-	-
 toiletteront	toiletter	VER	-	-
-toilettes	toilet	NOM	m	p
+toilettes	toilette	NOM	m	p
 toilettes	toiletter	VER	-	-
 toiletteur	toiletteur	NOM	m	s
 toiletteurs	toiletteur	NOM	m	p
@@ -185105,7 +185105,7 @@ tomberiez	tomber	VER	-	-
 tomberions	tomber	VER	-	-
 tomberons	tomber	VER	-	-
 tomberont	tomber	VER	-	-
-tombes	tomb	NOM	-	p
+tombes	tombe	NOM	-	p
 tombes	tomber	VER	-	-
 tombeur	tombeur	NOM	m	s
 tombeurs	tombeur	NOM	m	p
@@ -185130,7 +185130,7 @@ tombées	tomber	VER	f	p
 tombés	tombé	ADJ	e	p
 tombés	tomber	VER	m	p
 tome	tome	NOM	m	s
-tomes	tom	NOM	-	p
+tomes	tome	NOM	-	p
 tomodensitométrie	tomodensitométrie	NOM	f	s
 tomodensitométries	tomodensitométrie	NOM	f	p
 tomographie	tomographie	NOM	f	s
@@ -185372,7 +185372,7 @@ torcheriez	torcher	VER	-	-
 torcherions	torcher	VER	-	-
 torcherons	torcher	VER	-	-
 torcheront	torcher	VER	-	-
-torches	torch	NOM	-	p
+torches	torche	NOM	-	p
 torches	torcher	VER	-	-
 torchez	torcher	VER	-	-
 torchiez	torcher	VER	-	-
@@ -185753,7 +185753,7 @@ toucherions	toucher	VER	-	-
 toucherons	toucher	VER	-	-
 toucheront	toucher	VER	-	-
 touchers	toucher	NOM	e	p
-touches	touch	NOM	f	p
+touches	touche	NOM	f	p
 touches	toucher	VER	-	-
 touchez	toucher	VER	-	-
 touchiez	toucher	VER	-	-
@@ -185889,7 +185889,7 @@ tourillons	tourillon	NOM	m	p
 tourisme	tourisme	NOM	m	s
 tourismes	tourisme	NOM	m	p
 touriste	touriste	NOM	e	s
-touristes	tourist	NOM	-	p
+touristes	touriste	NOM	-	p
 touristic	touristic	ADJ	m	s
 touristics	touristic	ADJ	m	p
 touristique	touristic	ADJ	f	s
@@ -186035,7 +186035,7 @@ tournée	tourné	ADJ	f	s
 tournée	tournée	NOM	f	s
 tournée	tourner	VER	f	s
 tournées	tourné	ADJ	f	p
-tournées	tourné	NOM	f	p
+tournées	tournée	NOM	f	p
 tournées	tourner	VER	f	p
 tournés	tourné	ADJ	e	p
 tournés	tourner	VER	m	p
@@ -186117,7 +186117,7 @@ toxicovigilance	toxicovigilance	NOM	f	s
 toxicovigilances	toxicovigilance	NOM	f	p
 toxics	toxic	ADJ	m	p
 toxine	toxine	NOM	f	s
-toxines	toxin	NOM	-	p
+toxines	toxine	NOM	-	p
 toxique	toxic	ADJ	f	s
 toxiques	toxic	ADJ	f	p
 tra	tra	NOM	e	s
@@ -186415,7 +186415,7 @@ tragique	tragic	ADJ	f	s
 tragique	tragique	NOM	e	s
 tragiquement	tragiquement	ADV	-	-
 tragiques	tragic	ADJ	f	p
-tragiques	tragic	NOM	-	p
+tragiques	tragique	NOM	-	p
 tragédie	tragédie	NOM	f	s
 tragédien	tragédien	NOM	f	s
 tragédienne	tragédien	NOM	f	s
@@ -186634,7 +186634,7 @@ tranchèrent	trancher	VER	-	-
 tranché	trancher	VER	m	s
 tranchée	tranchée	NOM	f	s
 tranchée	trancher	VER	f	s
-tranchées	tranché	NOM	-	p
+tranchées	tranchée	NOM	-	p
 tranchées	trancher	VER	f	p
 tranchés	trancher	VER	m	p
 tranquilement	tranquilement	ADV	-	-
@@ -187572,7 +187572,7 @@ transversales	transversale	NOM	f	p
 transversalité	transversalité	NOM	f	s
 transversalités	transversalité	NOM	f	p
 trappe	trappe	NOM	f	s
-trappes	trapp	NOM	-	p
+trappes	trappe	NOM	-	p
 trappeur	trappeur	NOM	m	s
 trappeurs	trappeur	NOM	m	p
 trapèze	trapèze	NOM	m	s
@@ -187762,7 +187762,7 @@ traversée	traversé	ADJ	f	s
 traversée	traversée	NOM	f	s
 traversée	traverser	VER	f	s
 traversées	traversé	ADJ	f	p
-traversées	traversé	NOM	-	p
+traversées	traversée	NOM	-	p
 traversées	traverser	VER	f	p
 traversés	traversé	ADJ	m	p
 traversés	traverser	VER	m	p
@@ -188882,9 +188882,9 @@ trop	trop	ADV	-	-
 trop-plein	trop-plein	NOM	m	s
 trop-pleins	trop-plein	NOM	m	p
 trophée	trophée	NOM	m	s
-trophées	trophé	NOM	-	p
+trophées	trophée	NOM	-	p
 tropique	tropique	NOM	-	s
-tropiques	tropic	NOM	-	p
+tropiques	tropique	NOM	-	p
 tropisme	tropisme	NOM	m	s
 tropismes	tropisme	NOM	m	p
 troponine	troponine	NOM	f	s
@@ -189685,7 +189685,7 @@ tuions	tuer	VER	-	-
 tuition	tuition	NOM	f	s
 tuitions	tuition	NOM	f	p
 tulipe	tulipe	NOM	-	s
-tulipes	tulip	NOM	-	p
+tulipes	tulipe	NOM	-	p
 tumblr	tumblr	NOM	m	s
 tumblrs	tumblr	NOM	m	p
 tumeur	tumeur	NOM	f	s
@@ -189786,7 +189786,7 @@ turbineriez	turbiner	VER	-	-
 turbinerions	turbiner	VER	-	-
 turbinerons	turbiner	VER	-	-
 turbineront	turbiner	VER	-	-
-turbines	turbin	NOM	-	p
+turbines	turbine	NOM	-	p
 turbines	turbiner	VER	-	-
 turbinez	turbiner	VER	-	-
 turbiniez	turbiner	VER	-	-
@@ -190804,7 +190804,7 @@ ultimatum	ultimatum	NOM	m	s
 ultimatums	ultimatum	NOM	m	p
 ultime	ultime	NOM	e	s
 ultimement	ultimement	ADV	-	-
-ultimes	ultim	NOM	-	p
+ultimes	ultime	NOM	-	p
 ultra	ultra	ADJ	m	s
 ultra-libéralisme	ultra-libéralisme	NOM	m	s
 ultra-libéralismes	ultra-libéralisme	NOM	m	p
@@ -190882,7 +190882,7 @@ undertakés	undertaker	VER	m	p
 une	un	DET	f	s
 une	une	NOM	-	s
 unemployment	unemployment	ADV	-	-
-unes	un	NOM	-	p
+unes	une	NOM	-	p
 uni	uni	ADJ	m	s
 uni	unir	VER	m	s
 unic	unic	ADJ	m	s
@@ -190935,7 +190935,7 @@ unifiée	unifier	VER	f	s
 unifiées	unifier	VER	f	p
 unifiés	unifier	VER	m	p
 uniforme	uniforme	NOM	m	s
-uniformes	uniform	NOM	-	p
+uniformes	uniforme	NOM	-	p
 uniformisa	uniformiser	VER	-	-
 uniformisai	uniformiser	VER	-	-
 uniformisaient	uniformiser	VER	-	-
@@ -192199,7 +192199,7 @@ vanneriez	vanner	VER	-	-
 vannerions	vanner	VER	-	-
 vannerons	vanner	VER	-	-
 vanneront	vanner	VER	-	-
-vannes	vann	NOM	-	p
+vannes	vanne	NOM	-	p
 vannes	vanner	VER	-	-
 vannez	vanner	VER	-	-
 vanniez	vanner	VER	-	-
@@ -192392,7 +192392,7 @@ variance	variance	NOM	f	s
 variances	variance	NOM	f	p
 variant	varier	VER	-	-
 variante	variante	NOM	f	s
-variantes	variant	NOM	f	p
+variantes	variante	NOM	f	p
 varias	varier	VER	-	-
 variasse	varier	VER	-	-
 variassent	varier	VER	-	-
@@ -192448,7 +192448,7 @@ vascularisations	vascularisation	NOM	f	p
 vase	vase	NOM	e	s
 vaseline	vaseline	NOM	f	s
 vaselines	vaseline	NOM	f	p
-vases	vas	NOM	-	p
+vases	vase	NOM	-	p
 vasistas	vasistas	NOM	m	s
 vasoconstriction	vasoconstriction	NOM	f	s
 vasoconstrictions	vasoconstriction	NOM	f	p
@@ -192463,7 +192463,7 @@ vaste	vast	ADJ	f	s
 vaste	vaste	NOM	e	s
 vastement	vastement	ADV	-	-
 vastes	vast	ADJ	f	p
-vastes	vast	NOM	-	p
+vastes	vaste	NOM	-	p
 vasts	vast	ADJ	m	p
 vaudou	vaudou	NOM	m	s
 vaudous	vaudou	NOM	m	p
@@ -192573,7 +192573,7 @@ veillèrent	veiller	VER	-	-
 veillé	veiller	VER	m	s
 veillée	veillée	NOM	f	s
 veillée	veiller	VER	f	s
-veillées	veillé	NOM	-	p
+veillées	veillée	NOM	-	p
 veillées	veiller	VER	f	p
 veillés	veiller	VER	m	p
 veine	veine	NOM	f	s
@@ -193393,14 +193393,14 @@ vice-présidente	vice-présidente	NOM	f	s
 vice-présidentes	vice-présidente	NOM	f	p
 vice-présidents	vice-président	NOM	-	p
 vice-recteur	vice-recteur	NOM	m	s
-vices	vic	NOM	-	p
+vices	vice	NOM	-	p
 vicieusement	vicieusement	ADV	-	-
 vicissitude	vicissitude	NOM	f	s
 vicissitudes	vicissitude	NOM	-	p
 vicomte	vicomte	NOM	m	s
 vicomtes	vicomte	NOM	-	p
 victime	victime	NOM	f	s
-victimes	victim	NOM	f	p
+victimes	victime	NOM	f	p
 victimisa	victimiser	VER	-	-
 victimisai	victimiser	VER	-	-
 victimisaient	victimiser	VER	-	-
@@ -193618,7 +193618,7 @@ vieillît	vieillir	VER	-	-
 vieillîtes	vieillir	VER	-	-
 vieils	vieil	NOM	m	p
 vielle	vielle	NOM	f	s
-vielles	viel	NOM	-	p
+vielles	vielle	NOM	-	p
 viendra	venir	VER	-	-
 viendrai	venir	VER	-	-
 viendraient	venir	VER	-	-
@@ -193639,7 +193639,7 @@ viens	venir	VER	-	-
 vient	venir	VER	-	-
 vierge	vierge	NOM	f	s
 vierges	vierge	NOM	-	p
-vies	vi	NOM	f	p
+vies	vie	NOM	f	p
 vietnamien	vietnamien	ADJ	m	s
 vietnamien	vietnamien	NOM	m	s
 vietnamienne	vietnamien	ADJ	f	s
@@ -193712,7 +193712,7 @@ vigneron	vigneron	NOM	m	s
 vignerons	vigneron	NOM	-	p
 vignes	vigne	NOM	m	p
 vignette	vignette	NOM	f	s
-vignettes	vignet	NOM	-	p
+vignettes	vignette	NOM	-	p
 vignoble	vignoble	NOM	m	s
 vignobles	vignoble	NOM	-	p
 vigoureusement	vigoureusement	ADJ	m	s
@@ -193870,7 +193870,7 @@ vintage	vintage	NOM	m	s
 vintages	vintage	ADJ	m	p
 vintages	vintage	NOM	m	p
 vinyle	vinyle	NOM	m	s
-vinyles	vinyl	NOM	m	p
+vinyles	vinyle	NOM	m	p
 viol	viol	NOM	m	s
 viola	violer	VER	-	-
 violai	violer	VER	-	-
@@ -193991,7 +193991,7 @@ vipère	vipère	NOM	f	s
 vipères	vipère	NOM	f	p
 vira	virer	VER	-	-
 virage	virage	NOM	m	s
-virages	virag	NOM	-	p
+virages	virage	NOM	-	p
 virai	virer	VER	-	-
 viraient	virer	VER	-	-
 virais	virer	VER	-	-
@@ -194145,7 +194145,7 @@ virée	viré	ADJ	f	s
 virée	virée	NOM	f	s
 virée	virer	VER	f	s
 virées	viré	ADJ	f	p
-virées	viré	NOM	-	p
+virées	virée	NOM	-	p
 virées	virer	VER	f	p
 virés	viré	ADJ	m	p
 virés	virer	VER	m	p
@@ -194283,7 +194283,7 @@ visiteriez	visiter	VER	-	-
 visiterions	visiter	VER	-	-
 visiterons	visiter	VER	-	-
 visiteront	visiter	VER	-	-
-visites	visit	NOM	m	p
+visites	visite	NOM	m	p
 visites	visiter	VER	-	-
 visiteur	visiteur	NOM	m	s
 visiteurs	visiteur	NOM	-	p
@@ -194377,7 +194377,7 @@ visée	visé	ADJ	f	s
 visée	visée	NOM	f	s
 visée	viser	VER	f	s
 visées	visé	ADJ	f	p
-visées	visé	NOM	-	p
+visées	visée	NOM	-	p
 visées	viser	VER	f	p
 visés	visé	ADJ	e	p
 visés	viser	VER	m	p
@@ -194391,7 +194391,7 @@ vitalismes	vitalisme	NOM	m	p
 vitalité	vitalité	NOM	f	s
 vitalités	vitalité	NOM	f	p
 vitamine	vitamine	NOM	f	s
-vitamines	vitamin	NOM	-	p
+vitamines	vitamine	NOM	-	p
 vitaux	vital	ADJ	m	p
 vite	vite	ADV	-	-
 vitement	vitement	ADV	-	-
@@ -194664,7 +194664,7 @@ voici	voici	PRE	-	-
 voie	voie	NOM	f	s
 voie	voir	VER	-	-
 voient	voir	VER	-	-
-voies	voi	NOM	f	p
+voies	voie	NOM	f	p
 voies	voir	VER	-	-
 voila	voiler	VER	-	-
 voilai	voiler	VER	-	-
@@ -194830,7 +194830,7 @@ volatil	volatil	ADJ	m	s
 volatile	volatil	ADJ	f	s
 volatile	volatile	NOM	-	s
 volatiles	volatil	ADJ	f	p
-volatiles	volatil	NOM	-	p
+volatiles	volatile	NOM	-	p
 volatilisa	volatiliser	VER	-	-
 volatilisai	volatiliser	VER	-	-
 volatilisaient	volatiliser	VER	-	-
@@ -195430,7 +195430,7 @@ vue	vu	ADJ	f	s
 vue	vue	NOM	f	s
 vue	voir	VER	f	s
 vues	vu	ADJ	f	p
-vues	vu	NOM	f	p
+vues	vue	NOM	f	p
 vues	voir	VER	f	p
 vulcanisation	vulcanisation	NOM	f	s
 vulcanisations	vulcanisation	NOM	f	p
@@ -197541,7 +197541,7 @@ zéros	zéro	NOM	-	p
 éclairci	éclaircir	VER	m	s
 éclaircie	éclaircie	NOM	-	s
 éclaircie	éclaircir	VER	f	s
-éclaircies	éclairci	NOM	-	p
+éclaircies	éclaircie	NOM	-	p
 éclaircies	éclaircir	VER	f	p
 éclaircir	éclaircir	VER	-	-
 éclaircira	éclaircir	VER	-	-
@@ -199727,7 +199727,7 @@ zéros	zéro	NOM	-	p
 élisons	élire	VER	-	-
 élit	élire	VER	-	-
 élite	élite	NOM	f	s
-élites	élit	NOM	-	p
+élites	élite	NOM	-	p
 élitisme	élitisme	NOM	m	s
 élitismes	élitisme	NOM	m	p
 élocution	élocution	NOM	f	s
@@ -200223,7 +200223,7 @@ zéros	zéro	NOM	-	p
 émeus	émouvoir	VER	-	-
 émeut	émouvoir	VER	-	-
 émeute	émeute	NOM	f	s
-émeutes	émeut	NOM	-	p
+émeutes	émeute	NOM	-	p
 émeutier	émeutier	NOM	-	s
 émeutiers	émeutier	NOM	-	p
 émeuve	émouvoir	VER	-	-
@@ -200777,7 +200777,7 @@ zéros	zéro	NOM	-	p
 énumérés	énuméré	ADJ	e	p
 énumérés	énumérer	VER	m	p
 éolienne	éolienne	NOM	f	s
-éoliennes	éolien	NOM	-	p
+éoliennes	éolienne	NOM	-	p
 épais	épais	ADJ	m	s
 épais	épais	NOM	m	s
 épaise	épais	ADJ	f	s
@@ -201510,7 +201510,7 @@ zéros	zéro	NOM	-	p
 époque	époque	NOM	e	s
 époque-là	époque-là	NOM	f	s
 époque-làs	époque-là	NOM	f	p
-époques	époc	NOM	-	p
+époques	époque	NOM	-	p
 épou	épou	NOM	m	s
 époumona	époumoner	VER	-	-
 époumonai	époumoner	VER	-	-
@@ -202590,7 +202590,7 @@ zéros	zéro	NOM	-	p
 étendue	étendue	NOM	-	s
 étendue	étendre	VER	f	s
 étendues	étendu	ADJ	f	p
-étendues	étendu	NOM	-	p
+étendues	étendue	NOM	-	p
 étendues	étendre	VER	f	p
 étendus	étendu	ADJ	m	p
 étendus	étendre	VER	m	p
