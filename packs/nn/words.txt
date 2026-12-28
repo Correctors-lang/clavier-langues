@@ -137,7 +137,7 @@ gode	131246
 kvar	129971
 de	128166
 seier	124051
-the	118727
+the	0
 står	117819
 tillegg	116768
 ligg	116176
@@ -250,7 +250,7 @@ hos	62165
 måte	61745
 boka	61733
 legg	61725
-and	61680
+and	0
 of	61239
 kroner	61046
 ute	60525
@@ -1070,7 +1070,7 @@ eventuelt	14333
 tekst	14319
 inneber	14310
 generelt	14304
-with	14282
+with	0
 levande	14278
 landa	14254
 type	14253
@@ -1145,7 +1145,7 @@ omgang	13405
 parti	13391
 g	13389
 gamal	13355
-that	13336
+that	0
 spelt	13332
 sverige	13319
 tips	13298
@@ -1341,7 +1341,7 @@ litteratur	11474
 verken	11447
 sosial	11443
 løyve	11441
-this	11435
+this	0
 åt	11434
 møtt	11428
 olje	11425
@@ -1450,7 +1450,7 @@ kvite	10720
 kilometer	10718
 omfattar	10689
 kravet	10683
-are	10680
+are	0
 jentene	10680
 fred	10677
 tvers	10674
@@ -1526,7 +1526,7 @@ avtalen	10220
 resultata	10217
 rettleiing	10216
 risiko	10210
-from	10194
+from	0
 anne	10192
 hit	10189
 vidt	10189
@@ -1665,7 +1665,7 @@ trygge	9412
 hendingar	9411
 næringsliv	9397
 spelarar	9392
-have	9382
+have	0
 byggjer	9378
 innovasjon	9375
 verdiar	9352
@@ -3312,7 +3312,7 @@ lyse	4375
 kosa	4375
 gule	4374
 imponert	4374
-about	4372
+about	0
 bane	4372
 sårbare	4370
 språkleg	4370
@@ -3527,7 +3527,7 @@ regulert	4106
 balanse	4105
 prisane	4105
 tilhøyrande	4104
-they	4104
+they	0
 virke	4104
 faktum	4099
 sjukehusa	4099
@@ -3599,7 +3599,7 @@ vinnaren	4025
 studio	4020
 besøke	4016
 føle	4015
-there	4015
+there	0
 opplyst	4012
 registrering	4009
 omfang	4007
@@ -4393,7 +4393,7 @@ fokusere	3151
 sfo	3150
 gjennomføra	3148
 bygningane	3146
-their	3146
+their	0
 øy	3145
 hendingane	3145
 grunnskulen	3144
@@ -4711,7 +4711,7 @@ eksemplar	2913
 omhandlar	2913
 oppfyller	2912
 krisa	2912
-which	2912
+which	0
 fiska	2912
 vet	2912
 fagstoff	2912
@@ -7035,7 +7035,7 @@ befolkning	1778
 norrøne	1778
 dusj	1778
 realitet	1778
-through	1777
+through	0
 lærdom	1776
 hi	1775
 stygt	1775
@@ -7120,7 +7120,7 @@ motivere	1749
 dyrking	1748
 førespurnad	1748
 vurderingane	1748
-between	1748
+between	0
 opplag	1747
 stigande	1747
 desto	1747
@@ -8329,7 +8329,7 @@ særdeles	1426
 jakka	1426
 avdøde	1426
 samnanger	1426
-would	1425
+would	0
 blandinga	1424
 europas	1424
 grilling	1424
@@ -8494,7 +8494,7 @@ strøymer	1386
 misjon	1386
 musklar	1386
 kapittelet	1386
-different	1386
+different	0
 kontaktinformasjon	1385
 leiker	1385
 stipendiat	1385
@@ -8772,7 +8772,7 @@ lanserer	1337
 avslører	1337
 materialar	1337
 oppbevaring	1336
-because	1336
+because	0
 tyda	1336
 markane	1336
 grammatikk	1335
@@ -11486,7 +11486,7 @@ svolt	950
 vegnettet	950
 vennar	950
 glitrande	950
-important	950
+important	0
 venting	950
 smitteverntiltak	950
 jordskjelv	949
@@ -22709,7 +22709,7 @@ langsam	379
 express	379
 ulukkesstaden	379
 rand	379
-government	379
+government	0
 edge	379
 kjennskapen	379
 politibetjent	379
@@ -23271,7 +23271,7 @@ rektoratet	367
 forfattere	367
 connect	367
 påkjenningar	367
-understand	367
+understand	0
 edvin	367
 oppussinga	367
 sakskostnader	367

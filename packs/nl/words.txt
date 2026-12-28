@@ -101,7 +101,7 @@ zien	174393
 altijd	173620
 mee	172197
 via	170763
-the	168234
+the	0
 ben	168224
 omdat	168153
 had	165235
@@ -236,7 +236,7 @@ dagen	75130
 water	75111
 helemaal	74679
 vraag	74461
-and	73877
+and	0
 vindt	73836
 vanuit	73798
 men	73628
@@ -834,7 +834,7 @@ half	21881
 liefst	21871
 training	21824
 vertrouwen	21810
-with	21799
+with	0
 stand	21799
 zes	21798
 netwerk	21740
@@ -1031,7 +1031,7 @@ voorbij	17712
 omstandigheden	17707
 zult	17707
 waaronder	17689
-that	17683
+that	0
 welk	17655
 patiënten	17654
 organiseren	17647
@@ -1121,7 +1121,7 @@ fijne	16333
 begeleiding	16327
 ideaal	16317
 gezicht	16311
-this	16310
+this	0
 ontstaat	16297
 kregen	16272
 nacht	16264
@@ -1637,7 +1637,7 @@ macht	10900
 zicht	10891
 aangegeven	10876
 alweer	10874
-from	10870
+from	0
 smartphone	10869
 taak	10857
 groningen	10854
@@ -1779,7 +1779,7 @@ windows	10043
 tijdje	10037
 verlaten	10014
 hoef	10003
-have	9997
+have	0
 vak	9983
 voorstellen	9978
 opgericht	9966
@@ -3102,7 +3102,7 @@ nader	5267
 fysiek	5266
 slaat	5264
 doek	5262
-about	5260
+about	0
 wachtwoord	5259
 schone	5256
 katten	5251
@@ -3233,7 +3233,7 @@ woon	5029
 percentage	5029
 profiteren	5027
 nijmegen	5026
-they	5022
+they	0
 haalde	5020
 aangenomen	5016
 joodse	5016
@@ -3478,7 +3478,7 @@ food	4612
 opbouw	4612
 scoren	4612
 blogs	4608
-there	4604
+there	0
 schilderen	4602
 verzoeken	4599
 nadelen	4599
@@ -3657,7 +3657,7 @@ aangekomen	4333
 vijftien	4332
 bezoekt	4330
 bovenaan	4329
-which	4329
+which	0
 geavanceerde	4328
 extreme	4322
 gevoerd	4320
@@ -3920,7 +3920,7 @@ stimuleert	3987
 waardering	3985
 typisch	3982
 uitgegeven	3979
-their	3978
+their	0
 schiphol	3977
 vergoed	3976
 opgegeven	3973
@@ -5409,7 +5409,7 @@ sound	2611
 nauwe	2611
 kring	2610
 uitdrukking	2609
-would	2608
+would	0
 afnemer	2608
 therapeut	2608
 avg	2606
@@ -6019,7 +6019,7 @@ integrale	2280
 verzekerde	2280
 functioneert	2279
 behuizing	2278
-because	2277
+because	0
 ondertekend	2276
 bezetting	2276
 tape	2275
@@ -6777,7 +6777,7 @@ desktop	1965
 impuls	1963
 gr	1963
 hulpverlening	1963
-through	1963
+through	0
 rijd	1962
 eigentijdse	1962
 boys	1962
@@ -7924,7 +7924,7 @@ opleggen	1593
 genomineerd	1592
 familielid	1592
 cv-ketel	1592
-different	1591
+different	0
 zonwering	1591
 drastisch	1590
 rapportages	1590
@@ -8187,7 +8187,7 @@ hoekje	1523
 spoelen	1523
 wethouders	1523
 dakbedekking	1523
-between	1522
+between	0
 bloeien	1522
 spontane	1521
 volwassene	1521
@@ -12911,7 +12911,7 @@ persoonlijker	820
 puistjes	820
 ach	819
 bergruimte	819
-important	819
+important	0
 metafoor	819
 waddenzee	819
 prijsuitreiking	819
@@ -17975,7 +17975,7 @@ toezeggingen	512
 webmaster	512
 vrijwaart	512
 geraakte	512
-government	512
+government	0
 wendbaar	512
 elan	512
 jus	512
@@ -20271,7 +20271,7 @@ kamervragen	431
 aanbidding	431
 afschuwelijke	431
 vrijuit	431
-understand	431
+understand	0
 geborgen	431
 tappen	431
 aanmaning	431

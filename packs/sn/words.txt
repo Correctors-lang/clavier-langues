@@ -70,7 +70,7 @@ yedu	42052
 ivo	42048
 ini	41701
 zvimwe	41410
-the	41380
+the	0
 kunyangwe	41286
 nyika	41191
 kuburikidza	40011
@@ -192,7 +192,7 @@ ipapo	20863
 iphone	20848
 inopa	20817
 ako	20783
-and	20675
+and	0
 zita	20651
 hupenyu	20532
 chiri	20484
@@ -1008,7 +1008,7 @@ tattoo	4977
 desktop	4964
 angu	4961
 ipad	4959
-with	4955
+with	0
 musarudzo	4954
 kufara	4938
 pasirese	4935
@@ -1290,7 +1290,7 @@ kutya	3912
 vhiki	3911
 vayo	3905
 mapeji	3905
-that	3896
+that	0
 nehunyanzvi	3890
 pese	3879
 mwaka	3876
@@ -1361,7 +1361,7 @@ unowana	3637
 kwekutanga	3636
 kutsiva	3630
 dzisina	3626
-this	3623
+this	0
 hwe	3619
 senzira	3618
 mapfumbamwe	3618
@@ -2046,7 +2046,7 @@ drive	2397
 kuchinjika	2397
 kekutanga	2393
 vanofunga	2390
-from	2389
+from	0
 sokuti	2389
 kugutsikana	2389
 midzi	2388
@@ -2525,7 +2525,7 @@ awa	1942
 kurwa	1940
 akanyanya	1939
 chechi	1937
-have	1937
+have	0
 park	1937
 pakanga	1937
 vakaramba	1936
@@ -3574,7 +3574,7 @@ kwehutano	1334
 vakatora	1333
 kubhadharisa	1333
 kufanira	1332
-about	1332
+about	0
 vatore	1332
 vachienda	1331
 ana	1331
@@ -3856,7 +3856,7 @@ pachikoro	1217
 dzekuchengetedza	1215
 pevhu	1215
 dzemhuri	1214
-they	1214
+they	0
 tinoisa	1214
 nechishanu	1213
 dzivisa	1213
@@ -4428,7 +4428,7 @@ kuzvitonga	1046
 neipi	1046
 emunhu	1046
 when	1046
-which	1045
+which	0
 rekare	1045
 kuzvidzora	1045
 memory	1045
@@ -5208,7 +5208,7 @@ rwakakura	875
 fekitari	875
 rakapfava	875
 cyber	875
-other	874
+other	0
 vakabatwa	874
 muporofita	874
 es	874
@@ -5341,7 +5341,7 @@ chiyeuchidzo	849
 kurongwa	849
 rewebhu	849
 yedata	849
-there	848
+there	0
 paakanga	848
 zvinomwe	848
 pamhenderekedzo	848
@@ -5574,7 +5574,7 @@ yechibatiso	807
 nemanzwiro	807
 zvemuviri	807
 nenhau	807
-their	807
+their	0
 madingindira	807
 zviyeuchidzo	807
 matema	806
@@ -6243,7 +6243,7 @@ chepasi	705
 inonzwa	705
 chipingamupinyi	705
 plate	705
-because	704
+because	0
 zvawo	704
 akapiwa	704
 vapinda	704
@@ -9170,7 +9170,7 @@ inodzivirirwa	441
 wegurukota	441
 akadzokera	441
 hazvibviri	441
-would	441
+would	0
 anokonzera	441
 neramangwana	441
 mukaha	441
@@ -9196,7 +9196,7 @@ unonzwisisika	440
 dna	440
 rotor	440
 eli	440
-through	439
+through	0
 akagadzwa	439
 ndarama	439
 yakabata	439
@@ -11075,7 +11075,7 @@ wemukadzi	351
 nekumashure	351
 ndakasvika	351
 nekubhadhara	351
-different	351
+different	0
 vaka	351
 inosimudza	351
 yemuchato	351
@@ -12445,7 +12445,7 @@ vachagara	302
 vechikristu	302
 vemauto	302
 rutendo	302
-government	302
+government	0
 paper	302
 repamusoro-soro	302
 chimbo	302
@@ -15573,7 +15573,7 @@ complete	228
 kumboita	228
 kunamwari	228
 wakarara	228
-between	228
+between	0
 cathedral	228
 zvitema	228
 manyama	228
@@ -19587,7 +19587,7 @@ spin	171
 esteri	171
 vachikanda	171
 dzematunhu	171
-important	171
+important	0
 pakurwiswa	171
 matsutso	171
 zvigadziriswa	171
@@ -27132,7 +27132,7 @@ vakaitawo	111
 nekubika	111
 vanamate	111
 padoor	111
-understand	111
+understand	0
 zvazivikanwa	111
 dzakaona	111
 aionekwa	111

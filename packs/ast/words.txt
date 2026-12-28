@@ -42,7 +42,7 @@ cola	107229
 pol	101451
 va	100909
 ta	96591
-with	95878
+with	0
 pola	95363
 tien	94968
 años	94672
@@ -69,7 +69,7 @@ gran	67883
 hai	67593
 que'l	64648
 asturies	63451
-the	62633
+the	0
 ensin	61324
 tres	60985
 non	59311
@@ -198,7 +198,7 @@ importante	25057
 tierra	24979
 equipu	24859
 fai	24754
-and	24749
+and	0
 solo	24634
 como'l	24587
 música	24496
@@ -1497,7 +1497,7 @@ entrega	4705
 musicales	4703
 acción	4696
 entender	4695
-from	4695
+from	0
 concentración	4687
 práutica	4687
 costa	4671
@@ -1723,7 +1723,7 @@ reales	4119
 videos	4116
 estremu	4112
 manual	4111
-great	4104
+great	0
 tolo	4102
 llaves	4100
 ma	4097
@@ -2207,7 +2207,7 @@ individual	3242
 espera	3241
 obispu	3238
 instalación	3233
-that	3232
+that	0
 tocar	3231
 lópez	3231
 usando	3229
@@ -2451,7 +2451,7 @@ accidente	2893
 cien	2892
 reconocer	2890
 barcos	2889
-this	2887
+this	0
 drechu	2885
 california	2883
 dulda	2883
@@ -4946,9 +4946,9 @@ use	1375
 dientru	1374
 azules	1374
 nunos	1374
-about	1374
+about	0
 reparacion	1374
-have	1373
+have	0
 estremos	1372
 palu	1372
 escolares	1372
@@ -6602,7 +6602,7 @@ calles	978
 artesanos	978
 claros	977
 airlines	977
-their	977
+their	0
 precariedá	977
 asemeyaes	976
 hogar	976
@@ -6638,7 +6638,7 @@ protexíu	972
 salarios	972
 experiencia	972
 teo	972
-which	972
+which	0
 press	972
 minoríes	971
 vencedor	971
@@ -6798,7 +6798,7 @@ roxura	946
 federales	945
 cabra	945
 alcaldesa	945
-important	945
+important	0
 radiadores	945
 viéronse	944
 debía	944
@@ -8050,7 +8050,7 @@ senciellos	777
 usaben	776
 ayudante	776
 suministros	776
-they	776
+they	0
 tributu	776
 pozos	776
 quien-y	776
@@ -8965,7 +8965,7 @@ aeronave	689
 relativos	689
 nutrientes	689
 foi-y	689
-there	689
+there	0
 tornillo	689
 evolucionó	688
 sometíu	688
@@ -9884,7 +9884,7 @@ apóstoles	616
 deseyaba	616
 tregua	616
 reflexen	616
-between	616
+between	0
 fundamentos	616
 sul	616
 cugat	616
@@ -11762,7 +11762,7 @@ informal	494
 permanentemente	494
 participaciones	494
 supondría	494
-through	494
+through	0
 historiografía	494
 criticar	494
 xulgar	494
@@ -13734,7 +13734,7 @@ gallardoniáu	404
 viende	404
 termináu	404
 conservar	404
-would	404
+would	0
 llanzó'l	404
 guadalaxara	404
 nu'u̲	404
@@ -16608,7 +16608,7 @@ kansas	314
 llatines	314
 vírxenes	314
 educáu	314
-different	314
+different	0
 management	314
 perry	314
 circundante	314
@@ -19960,7 +19960,7 @@ grace	247
 defensora	247
 ancestru	247
 democráticamente	247
-government	247
+government	0
 suxetes	247
 aclamáu	247
 efeuto	247
@@ -21689,7 +21689,7 @@ pinto	222
 estacionales	222
 eo-navia	222
 bond	222
-because	222
+because	0
 mapas	222
 mula	222
 quicktime	222
@@ -68389,7 +68389,7 @@ habilis	42
 cesio	42
 investigaba	42
 escapaben	42
-understand	42
+understand	0
 contaminando	42
 palomino	42
 gastronómicas	42

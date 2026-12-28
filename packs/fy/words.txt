@@ -171,7 +171,7 @@ fine	41119
 grut	41090
 hege	40397
 goede	40322
-the	40234
+the	0
 jaan	40116
 brûke	39790
 heul	39600
@@ -510,7 +510,7 @@ team	15329
 tagelyk	15319
 wite	15313
 dêrmei	15304
-and	15296
+and	0
 nei't	15253
 efter	15229
 krijt	15199
@@ -2296,7 +2296,7 @@ ferwachting	3503
 produsearjen	3502
 trochdat	3499
 arbeiders	3499
-with	3496
+with	0
 ferantwurdlikens	3494
 molke	3490
 eigener	3486
@@ -2989,7 +2989,7 @@ trouwe	2539
 telefoan	2539
 belangryk	2537
 studio	2536
-that	2536
+that	0
 wurdearje	2536
 data	2534
 ferstoar	2533
@@ -3187,7 +3187,7 @@ faktor	2315
 organyske	2315
 jongere	2314
 biologyske	2314
-this	2313
+this	0
 roppen	2312
 rydt	2312
 dokumint	2310
@@ -3226,7 +3226,7 @@ fyftjin	2285
 teater	2282
 up	2282
 easke	2281
-from	2281
+from	0
 snelle	2281
 kertier	2280
 lette	2279
@@ -4852,7 +4852,7 @@ essinsjeel	1394
 provincie	1394
 dúdlikens	1393
 frânsk	1391
-have	1391
+have	0
 poepjes	1391
 ouders	1391
 wolfeart	1390
@@ -7962,7 +7962,7 @@ ferlingd	738
 yntsjinjen	738
 dut	738
 blockchain	738
-about	737
+about	0
 fertsjintwurdiging	737
 cornelis	737
 bining	737
@@ -8049,7 +8049,7 @@ hoeve	728
 portugal	727
 ronald	727
 gemalen	727
-they	727
+they	0
 ps	726
 smith	726
 wrâlden	726
@@ -8419,7 +8419,7 @@ sjong	685
 gebeurd	685
 trochinoar	684
 útrikking	684
-there	684
+there	0
 afganistan	684
 rituelen	684
 basale	684
@@ -8549,7 +8549,7 @@ swimbaden	671
 win	671
 sparta	670
 spontaan	670
-which	670
+which	0
 zomer	670
 eelke	670
 sneldyk	670
@@ -8596,7 +8596,7 @@ houliken	666
 spanningen	666
 ûnfeiligens	666
 plakjes	666
-their	666
+their	0
 lemster	666
 konsistinsje	666
 witst	666
@@ -12898,7 +12898,7 @@ miui	379
 neistlizzende	378
 bylâns	378
 stiften	378
-through	378
+through	0
 aa	378
 ûndertekenjen	378
 konfederaasje	378
@@ -13644,7 +13644,7 @@ gokken	349
 omride	349
 authority	349
 user	349
-would	349
+would	0
 oerlibbenen	349
 betting	349
 betas	349
@@ -16766,7 +16766,7 @@ vandaan	262
 survey	262
 monster	262
 feartsjinst	262
-because	262
+because	0
 sitroen	262
 shandong	262
 hilligens	262
@@ -17307,7 +17307,7 @@ leaflike	250
 siler	250
 bystien	250
 volop	250
-different	250
+different	0
 diversiteit	250
 taalûntwikkeling	250
 hûnekop	250
@@ -17714,7 +17714,7 @@ doper	242
 iepenloftspullen	242
 oprêde	242
 doelwyt	242
-government	242
+government	0
 oerhoer	242
 lokomotyf	242
 duck	242
@@ -18320,7 +18320,7 @@ suvelprodukten	231
 disc	231
 brinkman	231
 lease	231
-between	231
+between	0
 ferwiten	231
 drang	231
 braken	231
@@ -25513,7 +25513,7 @@ taalwet	142
 verplicht	142
 a-seleksje	142
 polariteit	142
-important	142
+important	0
 concept	142
 lux	142
 fervje	142
@@ -41585,7 +41585,7 @@ belastingdienst	68
 ûnbetwiste	68
 skakel	68
 blackout	68
-understand	68
+understand	0
 fenisysk	68
 klau	68
 gebreide	68

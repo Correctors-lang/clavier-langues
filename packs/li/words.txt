@@ -121,7 +121,7 @@ mèt	38412
 bij	38388
 komt	38266
 moatte	38006
-the	37152
+the	0
 sels	36901
 fryske	35681
 moat	35627
@@ -331,7 +331,7 @@ jong	13227
 docht	13200
 begjin	13189
 diel	13182
-and	13165
+and	0
 lit	13152
 jonge	13094
 toen	13022
@@ -1220,7 +1220,7 @@ maken	4174
 keamer	4173
 heule	4172
 groete	4164
-with	4163
+with	0
 elts	4160
 jimme	4152
 bist	4151
@@ -2053,7 +2053,7 @@ vae	2513
 ôfhinklik	2513
 kunst	2512
 nes	2512
-this	2512
+this	0
 gelderland	2511
 omheech	2510
 winkels	2507
@@ -2078,7 +2078,7 @@ huzen	2481
 licht	2477
 dragen	2477
 jasper	2477
-are	2474
+are	0
 sjoerd	2473
 resultaten	2472
 fjirde	2472
@@ -2333,7 +2333,7 @@ dialekt	2211
 sikehûs	2211
 rein	2210
 fallen	2209
-from	2207
+from	0
 jûns	2207
 zinge	2204
 zeggen	2204
@@ -2469,7 +2469,7 @@ völ	2090
 dans	2087
 pierre	2086
 fers	2085
-that	2084
+that	0
 mäd	2083
 healwei	2081
 fjoer	2079
@@ -2776,7 +2776,7 @@ super	1875
 plus	1875
 turkse	1875
 ynternasjonaal	1875
-have	1874
+have	0
 gearkomste	1873
 sûnens	1873
 brugge	1871
@@ -4889,7 +4889,7 @@ skerp	1026
 fjilden	1026
 ferneatige	1026
 nut	1025
-about	1025
+about	0
 alice	1025
 klokken	1025
 rêde	1025
@@ -5699,7 +5699,7 @@ middelbere	877
 deventer	876
 eeuwe	876
 brouwers	876
-there	876
+there	0
 neamen	876
 kater	875
 apeldoorn	875
@@ -7943,7 +7943,7 @@ belgje	613
 maakn	612
 tablet	612
 leuven	612
-they	612
+they	0
 mieke	612
 freerk	612
 einliks	612
@@ -9138,7 +9138,7 @@ zuden	523
 grötste	523
 warken	523
 wijngaard	523
-which	523
+which	0
 hawaï	523
 draai	523
 poole	523
@@ -9474,7 +9474,7 @@ dominante	505
 kemp	505
 column	505
 annere	505
-their	505
+their	0
 frame	505
 zweers	505
 thérèse	505
@@ -12964,7 +12964,7 @@ voont	364
 ómgaeving	364
 hoale	364
 hauf	364
-would	364
+would	0
 bodegraven	364
 heemstede	364
 kanton	364
@@ -18448,7 +18448,7 @@ rijnsburg	233
 pekela	233
 waos	233
 ptelpl	233
-through	233
+through	0
 horror	233
 ard	233
 sturen	233
@@ -19107,7 +19107,7 @@ mörgen	223
 opknappe	223
 interviews	223
 tille	223
-because	223
+because	0
 allent	223
 mills	223
 palès	223
@@ -20093,7 +20093,7 @@ strofe	210
 bauw	210
 afkomstig	210
 tijdschrift	210
-between	210
+between	0
 geslachten	210
 sinan	210
 twist	210
@@ -24402,7 +24402,7 @@ zeldzaam	163
 woerduur	163
 sjlot	163
 soeverein	163
-different	163
+different	0
 bodem	163
 veurnaomwäörd	163
 huugde	163
@@ -28715,7 +28715,7 @@ prostitutes	132
 geleefde	131
 gow	131
 viola	131
-government	131
+government	0
 deenke	131
 beteikenisse	131
 gebäörtenisse	131
@@ -30236,7 +30236,7 @@ oktaaf	123
 vaajer	123
 erotische	123
 gewerk	123
-important	123
+important	0
 belaangriek	123
 besjrieving	123
 vaanein	123
@@ -49092,7 +49092,7 @@ jesu	65
 fed	65
 boeven	65
 schuifdeure	65
-understand	65
+understand	0
 sloat	65
 watching	65
 gewenste	65

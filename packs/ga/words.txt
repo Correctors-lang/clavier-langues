@@ -37,7 +37,7 @@ as	547797
 dhéanamh	512360
 faoi	511823
 eile	510414
-the	507626
+the	0
 ann	487155
 nach	477566
 ina	467129
@@ -76,7 +76,7 @@ dá	257253
 acu	253797
 fáil	253316
 fháil	249406
-and	248046
+and	0
 dul	247651
 isteach	240894
 nua	240432
@@ -251,7 +251,7 @@ thart	64843
 cuireadh	64611
 cúpla	64196
 fuair	64105
-with	63625
+with	0
 tús	63523
 aois	63217
 líon	63052
@@ -279,7 +279,7 @@ tugann	58040
 domhan	57818
 bunaithe	57818
 ama	57442
-that	57218
+that	0
 ghlacadh	57185
 úsáideoirí	57018
 cabhrú	56748
@@ -325,7 +325,7 @@ nós	49256
 leanas	49176
 mbliana	49010
 leanaí	48999
-this	48764
+this	0
 it	48580
 sholáthar	48564
 timpeall	48533
@@ -402,7 +402,7 @@ dlí	41855
 tíre	41806
 roghanna	41785
 feiceáil	41748
-from	41732
+from	0
 m	41525
 gcoinne	41405
 seomra	41312
@@ -494,7 +494,7 @@ aird	34607
 shin	34453
 chluiche	34370
 seachtaine	34243
-have	34192
+have	0
 ligeann	34167
 glacadh	34095
 dhátú	34090
@@ -767,7 +767,7 @@ bhonn	22905
 scannáin	22880
 ceoil	22880
 thaispeáint	22874
-their	22833
+their	0
 cheist	22766
 leabhair	22746
 thuaidh	22725
@@ -824,7 +824,7 @@ aontais	21661
 chóras	21543
 gruaige	21523
 lean	21506
-they	21472
+they	0
 imeachta	21470
 nua-aimseartha	21357
 dhó	21354
@@ -961,7 +961,7 @@ aontas	18747
 amhras	18742
 dathanna	18740
 éifeachtach	18740
-which	18722
+which	0
 mhic	18704
 easpa	18684
 cuideachtaí	18682
@@ -1033,7 +1033,7 @@ anailís	17488
 dearg	17464
 seiceáil	17458
 nollag	17394
-there	17380
+there	0
 mhuintir	17375
 bhunú	17372
 bheag	17340
@@ -1265,7 +1265,7 @@ fón	14404
 bpróiseas	14397
 bhrú	14385
 luí	14383
-about	14347
+about	0
 faire	14267
 bhainistiú	14261
 mhéad	14251
@@ -1629,7 +1629,7 @@ nádúr	10864
 had	10839
 fá	10830
 riocht	10805
-would	10801
+would	0
 compordach	10795
 hábhair	10783
 thit	10781
@@ -1917,7 +1917,7 @@ polasaí	9015
 gnólachtaí	9006
 leabharlann	9003
 corp	9000
-through	8993
+through	0
 déine	8982
 himeachtaí	8974
 rian	8968
@@ -2294,7 +2294,7 @@ die	7464
 t-airgead	7461
 feistithe	7459
 dualgas	7458
-use	7454
+use	0
 an-tóir	7453
 tharraing	7449
 hathruithe	7442
@@ -2730,7 +2730,7 @@ theaghlaigh	6179
 naofa	6178
 back	6174
 rioscaí	6174
-most	6172
+most	0
 theip	6172
 hard	6171
 cheilt	6168
@@ -3204,7 +3204,7 @@ ta	5150
 uathoibrithe	5149
 chuí	5139
 gaelach	5137
-between	5137
+between	0
 chliaint	5132
 áis	5131
 domhnach	5128
@@ -3293,7 +3293,7 @@ spreagtha	4999
 cheapadh	4998
 seachtracha	4996
 shíniú	4996
-english	4994
+english	0
 phíosa	4994
 uasta	4991
 aiseolas	4990
@@ -3436,7 +3436,7 @@ aithris	4759
 dhein	4759
 caitheadh	4755
 heagraíochtaí	4754
-area	4750
+area	0
 capall	4750
 sceitheadh	4741
 anabalacha	4740
@@ -3447,7 +3447,7 @@ sea	4735
 during	4730
 throid	4729
 ardaithe	4729
-development	4727
+development	0
 ham	4725
 chluichí	4725
 mhaireann	4722
@@ -3653,7 +3653,7 @@ around	4438
 tinneas	4433
 deontais	4432
 hearraí	4430
-family	4427
+family	0
 feicthe	4426
 giorra	4426
 leithead	4426
@@ -4049,7 +4049,7 @@ lán-ghaeilge	3919
 fiáin	3918
 provide	3918
 johnson	3918
-social	3915
+social	0
 ionchasacha	3915
 dubai	3914
 bainistiú	3913
@@ -4111,7 +4111,7 @@ gníomhaire	3854
 suiteála	3853
 jewelry	3852
 staighre	3850
-parents	3850
+parents	0
 t-údar	3850
 west	3849
 bhuí	3848
@@ -4129,7 +4129,7 @@ gconamara	3834
 theicneolaíocht	3833
 modúl	3833
 ndeireadh	3830
-international	3828
+international	0
 fhorlíonadh	3828
 together	3824
 eispéiris	3824
@@ -4172,7 +4172,7 @@ gcroí	3772
 ua	3772
 luíonn	3770
 róil	3769
-because	3769
+because	0
 deartháir	3767
 tograí	3767
 next	3765
@@ -4286,7 +4286,7 @@ events	3659
 caidéil	3659
 want	3657
 eabhrac	3657
-government	3656
+government	0
 díolúine	3656
 praiticiúla	3656
 túr	3655
@@ -4573,7 +4573,7 @@ ailtireacht	3374
 thither	3374
 bhfeachtas	3373
 colún	3372
-let	3372
+let	0
 lampa	3371
 leatsa	3369
 machnaimh	3368
@@ -4638,7 +4638,7 @@ trédhearcach	3323
 vous	3322
 téacsanna	3320
 chaidrimh	3320
-health	3318
+health	0
 aeráid	3318
 luadh	3318
 cruthanna	3317
@@ -4737,7 +4737,7 @@ giúmar	3239
 shocraíonn	3238
 léarscáileanna	3236
 feabhsaíonn	3234
-history	3233
+history	0
 leathair	3233
 fhís	3232
 mhúchadh	3229
@@ -4834,7 +4834,7 @@ gnólacht	3158
 comhpháirtíochta	3156
 name	3155
 fhoirmle	3153
-important	3151
+important	0
 shamhna	3151
 éin	3149
 glóthach	3148
@@ -4915,7 +4915,7 @@ n-aghaidh	3083
 ubh	3083
 cúiteamh	3082
 íoslaghdú	3082
-different	3081
+different	0
 eochairfhocal	3080
 algartam	3079
 always	3077
@@ -4966,7 +4966,7 @@ lord	3044
 han-mhaith	3042
 nglacann	3040
 gcathracha	3039
-staff	3039
+staff	0
 féilte	3033
 fógartha	3033
 fire	3030
@@ -5269,7 +5269,7 @@ neamhdhíobhálach	2814
 apos	2814
 department	2813
 bpróifíl	2813
-website	2812
+website	0
 scéala	2812
 bailchríoch	2812
 socraigh	2812
@@ -5431,7 +5431,7 @@ seicheamh	2704
 cnónna	2704
 atosú	2702
 measadh	2701
-enjoy	2700
+enjoy	0
 second	2700
 bród	2700
 real	2699
@@ -5836,7 +5836,7 @@ dhearfach	2450
 dheiridh	2449
 caiteachas	2449
 ghlór	2449
-ensure	2449
+ensure	0
 éachtaí	2448
 geala	2448
 makeup	2448
@@ -9439,7 +9439,7 @@ an-spéisiúil	1282
 lake	1282
 anthony	1282
 deisiú	1282
-understand	1281
+understand	0
 n-iompar	1281
 barrfheabhsú	1281
 cothaíonn	1280

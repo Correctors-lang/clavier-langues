@@ -191,7 +191,7 @@ nabo	54775
 amaze	54405
 bagiye	54368
 mujyi	54321
-the	53809
+the	0
 mukuru	53654
 sports	53512
 fc	53165
@@ -662,7 +662,7 @@ bigatuma	18840
 butumwa	18800
 amabwiriza	18789
 nyakanga	18787
-and	18783
+and	0
 amezi	18695
 kwica	18693
 bwose	18675
@@ -2544,7 +2544,7 @@ ukoresheje	4521
 bavugaga	4518
 by'imari	4517
 w'abana	4508
-that	4508
+that	0
 byibura	4508
 ikigega	4507
 midugudu	4504
@@ -3155,7 +3155,7 @@ gushima	3534
 byemewe	3529
 kwigarurira	3527
 igikoresho	3526
-with	3526
+with	0
 guhugura	3525
 green	3525
 ndayishimiye	3522
@@ -3210,7 +3210,7 @@ igaragara	3469
 pasika	3469
 y'amategeko	3468
 gahoro	3467
-this	3467
+this	0
 areba	3465
 amikoro	3462
 bitero	3462
@@ -4426,7 +4426,7 @@ batwara	2398
 bw'ibihugu	2397
 indaya	2396
 esheshatu	2396
-have	2395
+have	0
 byugarije	2395
 brazil	2395
 bategura	2392
@@ -4486,7 +4486,7 @@ buriho	2372
 nkingi	2371
 alubumu	2371
 bihano	2370
-from	2370
+from	0
 basoje	2369
 gutembera	2369
 ndasaba	2368
@@ -6363,7 +6363,7 @@ bubaka	1552
 ikamyo	1550
 y'umugore	1549
 bihabanye	1549
-they	1549
+they	0
 sol	1549
 agakoko	1548
 bishyira	1548
@@ -6848,7 +6848,7 @@ agatotsi	1408
 myigire	1407
 gukomeye	1407
 kumenyera	1407
-their	1406
+their	0
 b'uturere	1405
 babyifuza	1405
 kwanduza	1405
@@ -8175,7 +8175,7 @@ ukorana	1113
 bimufasha	1113
 kumunsi	1113
 batabizi	1113
-about	1113
+about	0
 isabwa	1113
 urenze	1112
 nshyashya	1112
@@ -10287,7 +10287,7 @@ cyacyo	834
 bakigira	834
 bihuye	834
 kwegerana	834
-which	834
+which	0
 yirukanwa	834
 ry'amazi	834
 atemera	834
@@ -10707,7 +10707,7 @@ y'umwuka	796
 kungufu	796
 y'ihuriro	795
 yashyiriweho	795
-there	795
+there	0
 igicuruzwa	795
 bikagaragara	795
 kugenza	795
@@ -11283,7 +11283,7 @@ ibiheri	740
 bakamubwira	740
 bukware	740
 insinzi	740
-government	740
+government	0
 app	740
 nongere	739
 b'icyo	739
@@ -13833,7 +13833,7 @@ monaco	566
 cyingenzi	566
 bumbogo	565
 yasojwe	565
-because	565
+because	0
 tugaragaza	565
 y'imanza	565
 yikubita	565
@@ -14657,7 +14657,7 @@ gatuma	523
 bakekwa	523
 songa	523
 jabana	523
-would	523
+would	0
 akurikiye	523
 wirirwa	523
 bivanze	523
@@ -16296,7 +16296,7 @@ twatanga	458
 uhindure	458
 misemburo	458
 w'umuzungu	458
-through	458
+through	0
 abayikoresha	458
 bihamya	458
 kutwigisha	458
@@ -21541,7 +21541,7 @@ yayanditse	316
 gaelle	316
 makamyo	316
 b'afurika	316
-between	316
+between	0
 jw	316
 hihariye	316
 bangladesh	316
@@ -26022,7 +26022,7 @@ rw'amateka	246
 alicia	246
 zatangajwe	246
 bigifite	246
-different	246
+different	0
 byasinyanye	246
 yizere	246
 adapfa	246
@@ -28490,7 +28490,7 @@ watsapp	218
 ibitotezo	218
 mucyiciro	218
 charity	218
-important	218
+important	0
 urubingo	218
 nibisanzwe	218
 z'imirenge	218
@@ -39636,7 +39636,7 @@ yibandaga	138
 uhaze	138
 ay'abadepite	138
 rusake	138
-understand	138
+understand	0
 kutubona	138
 plaisir	138
 bwarangiye	138

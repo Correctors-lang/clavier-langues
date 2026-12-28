@@ -71,7 +71,7 @@ secara	319335
 seorang	316478
 buat	307553
 sudah	304272
-the	301054
+the	0
 anak	294787
 apabila	291980
 sama	288215
@@ -136,7 +136,7 @@ tahu	183236
 membuat	179935
 sehingga	179046
 ibu	178343
-and	178256
+and	0
 bersama	177446
 melalui	177397
 tanpa	176075
@@ -653,7 +653,7 @@ tubuh	46626
 by	46612
 adik	46599
 kos	46599
-that	46525
+that	0
 peribadi	46456
 berjalan	46447
 semuanya	46382
@@ -772,7 +772,7 @@ sedangkan	39684
 pukul	39666
 mengandungi	39623
 budaya	39618
-this	39606
+this	0
 dgn	39568
 bersih	39567
 tepat	39491
@@ -848,7 +848,7 @@ harian	36866
 berkesan	36859
 kepentingan	36714
 org	36703
-with	36665
+with	0
 dijadikan	36663
 abdullah	36662
 hitam	36661
@@ -1038,7 +1038,7 @@ bahkan	29699
 bukannya	29695
 fungsi	29647
 bertanggungjawab	29645
-from	29638
+from	0
 suasana	29613
 pandai	29599
 are	29562
@@ -1409,7 +1409,7 @@ pertandingan	21202
 memasuki	21197
 sektor	21192
 bisnes	21175
-have	21168
+have	0
 bersifat	21163
 moden	21150
 seminggu	21125
@@ -2183,7 +2183,7 @@ perkara-perkara	13357
 mara	13353
 saraf	13349
 biru	13345
-they	13330
+they	0
 berhati-hati	13329
 diperolehi	13312
 teks	13305
@@ -2419,7 +2419,7 @@ spr	11608
 herba	11599
 lebih-lebih	11572
 cecair	11562
-about	11561
+about	0
 majalah	11558
 sudi	11556
 rehat	11554
@@ -2601,7 +2601,7 @@ super	10456
 pro	10445
 bateri	10443
 tuanku	10438
-their	10436
+their	0
 diantara	10435
 difahamkan	10429
 babi	10425
@@ -2663,7 +2663,7 @@ stabil	10147
 membesar	10146
 berhad	10137
 ja	10126
-which	10125
+which	0
 dianjurkan	10122
 mendatangkan	10114
 menyeluruh	10113
@@ -2714,7 +2714,7 @@ soleh	9920
 ulang	9915
 ketat	9913
 kesimpulan	9912
-there	9911
+there	0
 kem	9911
 hasan	9905
 padanya	9896
@@ -2857,7 +2857,7 @@ melanda	9319
 penerima	9317
 ingatan	9314
 hawa	9314
-after	9313
+after	0
 sayur	9302
 singkat	9301
 langkah-langkah	9301
@@ -3200,7 +3200,7 @@ pedas	8076
 simple	8076
 bagaikan	8064
 bertuah	8054
-food	8044
+food	0
 kurus	8044
 ayat-ayat	8038
 lulus	8038
@@ -3480,7 +3480,7 @@ menyakitkan	7196
 sebilangan	7195
 mp	7195
 komplikasi	7192
-were	7185
+were	0
 notis	7179
 kebiasaan	7177
 hajat	7176
@@ -3897,7 +3897,7 @@ penerimaan	6157
 dendam	6156
 kehebatan	6156
 demonstrasi	6155
-would	6154
+would	0
 rumput	6153
 secukupnya	6151
 pahit	6150
@@ -3975,7 +3975,7 @@ menampakkan	6008
 penempatan	6008
 damai	6007
 pelawat	6007
-government	5999
+government	0
 sabu	5997
 markah	5996
 batas	5996
@@ -4131,7 +4131,7 @@ master	5723
 asma	5722
 dibahagikan	5721
 anggaran	5720
-state	5719
+state	0
 mutlak	5713
 bertudung	5713
 service	5713
@@ -4372,7 +4372,7 @@ muslimah	5324
 miliki	5320
 pendidik	5319
 student	5315
-because	5315
+because	0
 konon	5314
 bercampur	5314
 movie	5314
@@ -5740,7 +5740,7 @@ sedunia	3713
 luahan	3712
 jubah	3711
 memikul	3709
-through	3709
+through	0
 sukatan	3709
 diselamatkan	3709
 light	3708
@@ -7119,7 +7119,7 @@ guys	2711
 lady	2710
 dagang	2709
 teka	2709
-between	2709
+between	0
 maritim	2708
 cerai	2708
 genap	2707
@@ -8956,7 +8956,7 @@ nasrani	1918
 gantikan	1917
 payment	1917
 belon	1917
-different	1916
+different	0
 konservatif	1916
 watak-watak	1915
 kehancuran	1914
@@ -9920,7 +9920,7 @@ em	1638
 myvi	1638
 disabitkan	1637
 kepulangan	1637
-important	1637
+important	0
 kemukakan	1637
 mengaplikasikan	1637
 pengakap	1636
@@ -12772,7 +12772,7 @@ tetibe	1109
 cakna	1109
 jiran-jiran	1108
 dihuni	1108
-understand	1108
+understand	0
 peniaga-peniaga	1108
 menjajah	1108
 kemurkaan	1108

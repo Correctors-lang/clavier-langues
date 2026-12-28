@@ -117,7 +117,7 @@ terjadi	162789
 aku	161142
 digunakan	160018
 terhadap	158603
-the	157595
+the	0
 paling	157558
 memang	156578
 langsung	155780
@@ -253,7 +253,7 @@ merasa	80445
 tepat	80169
 media	80073
 kata	80012
-and	79328
+and	0
 pasar	79251
 keluarga	78923
 wanita	78520
@@ -1063,7 +1063,7 @@ melainkan	21227
 daging	21221
 diantaranya	21091
 berisi	21073
-that	21071
+that	0
 sih	21070
 pernikahan	21044
 bukanlah	21020
@@ -1085,7 +1085,7 @@ latihan	20698
 serangan	20687
 butuh	20662
 perang	20658
-with	20651
+with	0
 permasalahan	20642
 tas	20641
 banyaknya	20581
@@ -1342,7 +1342,7 @@ melibatkan	16284
 bitcoin	16284
 kuliah	16256
 material	16251
-this	16237
+this	0
 tantangan	16225
 seringkali	16215
 wakil	16214
@@ -1732,7 +1732,7 @@ brand	12407
 makhluk	12401
 ujian	12396
 kompetisi	12395
-from	12340
+from	0
 seksual	12329
 dikeluarkan	12299
 bicara	12297
@@ -2032,7 +2032,7 @@ gelombang	10292
 bau	10290
 berkurang	10288
 pangan	10287
-have	10281
+have	0
 gizi	10277
 pintar	10275
 sayuran	10269
@@ -3221,7 +3221,7 @@ perkebunan	5763
 bernilai	5761
 post	5759
 cita-cita	5758
-which	5758
+which	0
 has	5755
 hijab	5746
 management	5744
@@ -3265,7 +3265,7 @@ pengajaran	5670
 jin	5667
 registrasi	5667
 menanam	5667
-about	5657
+about	0
 melarang	5655
 menempuh	5655
 frekuensi	5655
@@ -3355,7 +3355,7 @@ konveksi	5486
 maksimum	5486
 mendadak	5478
 laba	5476
-they	5476
+they	0
 umpan	5476
 menjabat	5475
 karpet	5474
@@ -3514,7 +3514,7 @@ diyakini	5210
 food	5209
 pasalnya	5208
 memperluas	5205
-their	5204
+their	0
 pemeliharaan	5203
 diragukan	5197
 kualitasnya	5194
@@ -3778,7 +3778,7 @@ berjudi	4767
 dipertimbangkan	4766
 adam	4765
 stock	4764
-there	4763
+there	0
 al-quran	4761
 adonan	4761
 dikutip	4755
@@ -5931,7 +5931,7 @@ duta	2600
 skincare	2600
 cryptocurrency	2600
 step	2599
-because	2599
+because	0
 jago	2599
 getaran	2598
 diserap	2598
@@ -6465,7 +6465,7 @@ wasallam	2323
 perpindahan	2322
 pusaka	2321
 melulu	2320
-would	2318
+would	0
 karno	2318
 kenakan	2317
 kurus	2317
@@ -6666,7 +6666,7 @@ karunia	2220
 kusen	2220
 cashback	2220
 kolektif	2219
-through	2218
+through	0
 diputar	2218
 penghormatan	2218
 pewarna	2218
@@ -7749,7 +7749,7 @@ berlipat	1773
 enteng	1772
 mustika	1772
 shahih	1771
-different	1771
+different	0
 kelestarian	1771
 sportsbook	1771
 canon	1770
@@ -7945,7 +7945,7 @@ terkuat	1710
 digabungkan	1709
 poros	1708
 ditargetkan	1708
-between	1707
+between	0
 pucat	1707
 without	1707
 wall	1707
@@ -9700,7 +9700,7 @@ tersaji	1245
 ic	1245
 hall	1245
 terlintas	1244
-important	1244
+important	0
 crane	1244
 maulana	1243
 tertular	1243
@@ -9812,7 +9812,7 @@ trick	1222
 madzhab	1222
 pemakainya	1222
 bertiga	1222
-government	1222
+government	0
 real-time	1222
 pundak	1221
 sanak	1221
@@ -13675,7 +13675,7 @@ menilik	732
 lagipula	732
 membayarnya	732
 binti	732
-understand	732
+understand	0
 rights	732
 favoritnya	732
 perban	732

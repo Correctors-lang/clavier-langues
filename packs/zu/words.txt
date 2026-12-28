@@ -18,7 +18,7 @@ yakho	116793
 le	109433
 kufanele	106423
 zonke	102924
-the	102853
+the	0
 isikhathi	97984
 khona	97221
 phakathi	93434
@@ -35,7 +35,7 @@ of	79215
 izinto	74688
 ngenxa	74100
 indlela	65847
-and	65816
+and	0
 kanjani	65375
 eziningi	64917
 lo	64216
@@ -277,7 +277,7 @@ kubo	17038
 omuhle	16876
 u	16837
 eminyakeni	16836
-with	16819
+with	0
 ephezulu	16784
 kankulunkulu	16719
 idatha	16639
@@ -482,7 +482,7 @@ khona-ke	10977
 babo	10922
 zibe	10898
 mdlalo	10894
-this	10893
+this	0
 ukuqinisekisa	10888
 wokuqala	10877
 ndawonye	10874
@@ -573,7 +573,7 @@ ukusuka	9400
 kanzima	9392
 isebenza	9389
 zombili	9379
-that	9366
+that	0
 nzima	9362
 isisindo	9359
 faka	9345
@@ -759,7 +759,7 @@ komuntu	7521
 imvelo	7503
 izwi	7492
 abasha	7487
-from	7485
+from	0
 ukunciphisa	7483
 zazo	7460
 kwamanzi	7457
@@ -890,7 +890,7 @@ ngokucophelela	6671
 kuyadingeka	6660
 esithile	6653
 inketho	6652
-have	6647
+have	0
 endleleni	6626
 izinyanga	6613
 eyenziwe	6610
@@ -1645,7 +1645,7 @@ izingcezu	3860
 ukushayela	3858
 kangako	3852
 ikheli	3852
-they	3848
+they	0
 izitolo	3842
 ngomsebenzi	3841
 kahulumeni	3836
@@ -2282,7 +2282,7 @@ eziphansi	2899
 abaculi	2897
 isikhashana	2896
 ukuvulwa	2894
-their	2893
+their	0
 love	2891
 iyunithi	2890
 empumalanga	2889
@@ -2436,7 +2436,7 @@ odongeni	2704
 inqobo	2703
 enziwe	2702
 isiqiniseko	2701
-about	2698
+about	0
 ezingcono	2698
 ehambisana	2697
 bazo	2696
@@ -2461,7 +2461,7 @@ esikrinini	2676
 ukugcwalisa	2673
 l	2672
 nalowo	2671
-which	2671
+which	0
 kosuku	2671
 ukukhuthaza	2670
 when	2670
@@ -2791,7 +2791,7 @@ generator	2389
 amakhodi	2389
 nokuthuthukiswa	2388
 its	2388
-there	2388
+there	0
 induku	2387
 who	2386
 kwezimo	2386
@@ -3546,7 +3546,7 @@ ukutheleleka	1906
 echaza	1905
 ngemisebenzi	1905
 ngobuchwepheshe	1903
-most	1903
+most	0
 obizwa	1902
 kwezinyanga	1902
 omhlophe	1902
@@ -4457,7 +4457,7 @@ nezakhiwo	1533
 izobe	1532
 ngodaba	1532
 bokuqala	1532
-different	1532
+different	0
 ubonisa	1531
 gb	1531
 kuqhubeka	1530
@@ -4469,11 +4469,11 @@ nochwepheshe	1529
 akubona	1528
 kukholakala	1528
 ikhula	1528
-water	1528
+water	0
 naphakathi	1527
 ukuhlelwa	1527
 kwamazinga	1527
-english	1527
+english	0
 wokusebenza	1526
 eliphakathi	1526
 maduzane	1526
@@ -4572,7 +4572,7 @@ izimbangi	1496
 amapulatifomu	1496
 sizama	1495
 ngamaphesenti	1495
-law	1495
+law	0
 lezinto	1494
 ezibucayi	1494
 news	1493
@@ -4694,7 +4694,7 @@ unciphise	1462
 egcekeni	1462
 ocingweni	1462
 abaqeqeshi	1462
-through	1462
+through	0
 uqhubeka	1461
 kwabezindaba	1461
 kulezo	1460
@@ -4776,7 +4776,7 @@ zezilwane	1438
 yokuqinisekisa	1438
 ezinkampani	1438
 yewebhu	1438
-back	1437
+back	0
 olula	1437
 waso	1437
 aluminium	1437
@@ -4840,7 +4840,7 @@ iziqondiso	1418
 lathi	1417
 akunandaba	1417
 ayatholakala	1417
-experience	1417
+experience	0
 data	1417
 ucindezela	1417
 nalolu	1416
@@ -5031,7 +5031,7 @@ ngesitayela	1364
 isihlabathi	1364
 sakhiwo	1364
 nokukhanya	1364
-area	1363
+area	0
 zokuthenga	1363
 ezokuthutha	1363
 kwatholakala	1362
@@ -5278,7 +5278,7 @@ isaladi	1300
 wesikole	1300
 ngezilimi	1299
 ye-apple	1299
-beautiful	1299
+beautiful	0
 mhlaka	1299
 udla	1299
 omoya	1298
@@ -5365,7 +5365,7 @@ epulasitiki	1281
 epholile	1280
 bangaba	1279
 sikole	1279
-then	1279
+then	0
 yezinga	1279
 wenu	1278
 sezinto	1278
@@ -6088,7 +6088,7 @@ interface	1127
 ngesitimela	1127
 waphuma	1127
 nolwandle	1127
-would	1127
+would	0
 dube	1126
 kumawebhusayithi	1126
 abalingisi	1125
@@ -6168,7 +6168,7 @@ sokuthenga	1111
 ebuchosheni	1111
 id	1111
 base-afrika	1111
-local	1111
+local	0
 kwedolobha	1110
 st	1110
 ne-akhawunti	1110
@@ -6223,7 +6223,7 @@ amashidi	1102
 ungalanda	1102
 ukuhlanzwa	1102
 arabia	1102
-friends	1102
+friends	0
 okumelwe	1101
 kwezifo	1101
 engeyona	1101
@@ -6281,7 +6281,7 @@ kwezezimali	1091
 uhhafu	1091
 nokubukeka	1091
 isiqalo	1090
-because	1090
+because	0
 zokuba	1090
 epanini	1090
 kufuze	1090
@@ -6345,7 +6345,7 @@ zokuhlanza	1080
 ku-facebook	1079
 uveza	1079
 kwezitshalo	1079
-it's	1079
+it's	0
 sizokhuluma	1079
 ehola	1079
 ali	1079
@@ -6383,7 +6383,7 @@ nomkhiqizi	1072
 e-uk	1072
 elondon	1071
 amaqhawe	1071
-were	1071
+were	0
 imikhumbi	1071
 sizame	1071
 yokudala	1071
@@ -6451,7 +6451,7 @@ yiwona	1060
 amahlaya	1059
 ugcwele	1059
 angifuni	1059
-industry	1059
+industry	0
 ingxabano	1059
 number	1059
 elibizwa	1059
@@ -6878,7 +6878,7 @@ ayisishiyagalolunye	997
 change	997
 umqhudelwano	997
 kokukhiqiza	997
-training	996
+training	0
 kusize	996
 iwaranti	996
 lokukhokha	996
@@ -7107,7 +7107,7 @@ abukho	960
 nezifiso	960
 yokukhangisa	960
 adonsela	960
-room	960
+room	0
 adlala	959
 ngizwe	959
 wafa	959
@@ -7491,7 +7491,7 @@ ngokwawo	910
 wazalelwa	910
 umchamo	910
 ngalezo	910
-children	910
+children	0
 ipulazi	910
 besithathu	910
 nobuntu	909
@@ -7632,7 +7632,7 @@ yokhetho	892
 nentengo	892
 okulindelwe	892
 ishubhu	892
-down	892
+down	0
 ngasohlangothini	891
 sekugcineni	891
 ivuliwe	891
@@ -9592,7 +9592,7 @@ ezimibalabala	696
 history	696
 zinikeze	696
 enwetshiwe	696
-between	696
+between	0
 okukhiphayo	696
 kwezakhi	696
 ophinde	696
@@ -9651,7 +9651,7 @@ e-asia	692
 dc	692
 crazy	692
 sekwephuzile	692
-article	692
+article	0
 limi	692
 abahlaziyi	692
 unamathele	692
@@ -12181,7 +12181,7 @@ endulo	535
 yezindlu	535
 ukuxubha	535
 walokho	535
-important	535
+important	0
 laya	535
 obuchwepheshe	535
 kwekhamera	535
@@ -13443,7 +13443,7 @@ izitini	478
 sepulasitiki	478
 yokuxazulula	478
 convention	478
-government	478
+government	0
 esukela	478
 visit	478
 ultra	478
@@ -18177,7 +18177,7 @@ i-silicone	337
 ongavamile	337
 ngiyaxolisa	337
 sihlalo	337
-comfortable	337
+comfortable	0
 proteas	337
 ngaphasi	337
 cubes	337
@@ -21558,7 +21558,7 @@ yizimpawu	275
 ngikhule	275
 bezokuvakasha	275
 ezungezwe	275
-understand	275
+understand	0
 ngokufudumele	275
 umhlobo	275
 umoyo	275

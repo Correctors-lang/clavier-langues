@@ -185,7 +185,7 @@ rusia	48964
 umum	48620
 kurang	48402
 bagean	48387
-the	48326
+the	0
 mbukak	47695
 rong	47680
 sumber	47654
@@ -462,7 +462,7 @@ china	22937
 dalêm	22924
 internasional	22919
 gunung	22900
-and	22830
+and	0
 suwe	22816
 listrik	22796
 ditemokake	22768
@@ -1727,7 +1727,7 @@ lancar	6507
 properti	6497
 aktivitas	6490
 metode	6490
-with	6487
+with	0
 pancèn	6486
 ngajak	6481
 diterbitake	6481
@@ -2098,7 +2098,7 @@ australia	5230
 hal	5228
 uap	5228
 rutin	5226
-that	5225
+that	0
 pengacara	5224
 premium	5223
 nglereni	5222
@@ -2138,7 +2138,7 @@ suda	5143
 digawé	5135
 arang	5134
 kepinginan	5132
-this	5130
+this	0
 januari	5127
 wicaksana	5126
 konversi	5126
@@ -2966,7 +2966,7 @@ diskusi	3538
 cilaka	3537
 hebat	3536
 pers	3536
-from	3535
+from	0
 play	3531
 darbe	3530
 ngeklik	3528
@@ -3491,7 +3491,7 @@ majeng	2915
 anak-anak	2914
 asline	2914
 istana	2911
-have	2910
+have	0
 putranipun	2909
 undang-undang	2909
 sadar	2907
@@ -5116,7 +5116,7 @@ janjian	1790
 pemeriksaan	1790
 lewat	1789
 kekancan	1789
-about	1789
+about	0
 sanjata	1788
 geter	1788
 gandheng	1787
@@ -6551,7 +6551,7 @@ kalung	1306
 cangkriman	1306
 nopo	1305
 rt	1305
-which	1305
+which	0
 malware	1305
 ngrambah	1305
 life	1304
@@ -6786,7 +6786,7 @@ elektroda	1241
 didadekake	1240
 kresna	1240
 nyenyet	1240
-their	1239
+their	0
 duraka	1239
 rotary	1239
 balai	1238
@@ -6796,7 +6796,7 @@ mangkubumi	1237
 kawin	1237
 pamitan	1237
 first	1237
-there	1237
+there	0
 e-mail	1237
 petungan	1237
 ngarsi	1237
@@ -6856,7 +6856,7 @@ kesenjangan	1223
 kerentanan	1223
 sirèku	1222
 pembaca	1222
-they	1222
+they	0
 moto	1222
 wajar	1222
 sale	1222
@@ -11484,7 +11484,7 @@ pen	596
 hu	596
 manembah	596
 medhot	596
-would	596
+would	0
 name	596
 arca	596
 sumambung	596
@@ -11654,7 +11654,7 @@ pangerane	585
 sakarsa	585
 kpk	585
 tata-tata	585
-through	585
+through	0
 pagar	585
 bêsik	585
 chinese	585
@@ -12230,7 +12230,7 @@ klambine	546
 arthur	546
 mendengar	546
 ndilalah	546
-because	546
+because	0
 penggabungan	546
 dibayangake	546
 nitrat	546
@@ -13711,7 +13711,7 @@ bajingan	460
 nemtokaken	460
 menambah	460
 nglalekake	460
-different	460
+different	0
 war	460
 ampas	460
 ngadhêp	460
@@ -16542,7 +16542,7 @@ siya	349
 nglokro	349
 gambang	349
 pangawikan	349
-between	349
+between	0
 wantun	349
 abote	349
 milyaran	349
@@ -20598,7 +20598,7 @@ pakon	252
 miller	252
 perkenalan	252
 kajat	252
-important	252
+important	0
 hills	252
 sampur	252
 signal	252
@@ -25750,7 +25750,7 @@ kalangênan	182
 padunungane	182
 kewajibane	182
 sumadhiya	182
-government	182
+government	0
 rosululloh	182
 kagayuh	182
 belik	182
@@ -28460,7 +28460,7 @@ october	157
 animbangi	157
 sinêndhal	157
 pakne	157
-understand	157
+understand	0
 dredah	157
 menghilangkan	157
 gangsar	157

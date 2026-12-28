@@ -29,7 +29,7 @@ aan	929410
 was	850515
 jy	845368
 hy	843275
-the	793886
+the	0
 jou	723391
 hierdie	717644
 deur	699948
@@ -51,7 +51,7 @@ wees	398062
 meer	393081
 so	390373
 een	384283
-and	380416
+and	0
 ander	378431
 net	377096
 maak	374306
@@ -129,7 +129,7 @@ dis	114878
 goeie	113364
 iets	112173
 alles	111569
-that	111558
+that	0
 almal	111026
 dink	110513
 sonder	110234
@@ -165,7 +165,7 @@ mag	91058
 verskillende	90889
 probeer	90406
 on	90296
-with	89691
+with	0
 suid-afrika	89601
 sodat	89274
 leer	89203
@@ -199,7 +199,7 @@ eers	76111
 gevolg	75853
 kind	75229
 nooit	74821
-this	74781
+this	0
 meeste	73694
 per	72940
 besluit	72913
@@ -282,7 +282,7 @@ beskikbaar	53305
 vanaf	53294
 laaste	52987
 lei	52804
-from	52531
+from	0
 week	52521
 koop	52100
 wys	51722
@@ -394,7 +394,7 @@ aanvaar	39774
 algemene	39705
 bevat	39637
 verhouding	39609
-have	39596
+have	0
 kant	39589
 stad	39583
 ontwikkeling	39563
@@ -524,9 +524,9 @@ spesiale	31630
 diegene	31616
 miljoen	31578
 waarde	31564
-which	31562
+which	0
 moeilik	31325
-their	31265
+their	0
 lede	31156
 vader	30983
 volle	30869
@@ -607,7 +607,7 @@ aangebied	26803
 new	26773
 herstel	26738
 weke	26712
-they	26694
+they	0
 sorg	26626
 plan	26624
 verduidelik	26619
@@ -874,7 +874,7 @@ voordeel	18689
 no	18687
 engelse	18686
 bloot	18677
-there	18667
+there	0
 oud	18666
 versoek	18640
 daai	18626
@@ -949,7 +949,7 @@ swaar	17117
 bedoel	17115
 if	17114
 vergadering	17087
-about	17076
+about	0
 behoeftes	17076
 evangelie	17075
 had	17053
@@ -1124,7 +1124,7 @@ faktore	14545
 suiker	14527
 hospitaal	14524
 reageer	14522
-between	14501
+between	0
 gebruikers	14481
 mengsel	14463
 spesifiek	14457
@@ -1357,7 +1357,7 @@ dieet	12195
 johannesburg	12185
 broer	12178
 nogal	12177
-most	12169
+most	0
 gelê	12168
 orde	12134
 jode	12130
@@ -1422,7 +1422,7 @@ perfekte	11705
 minstens	11697
 hoofstuk	11689
 wakker	11633
-would	11625
+would	0
 mee	11615
 private	11603
 kantoor	11600
@@ -1433,7 +1433,7 @@ denke	11536
 bene	11535
 maandag	11516
 goud	11516
-through	11511
+through	0
 wissel	11504
 jerusalem	11485
 mis	11481
@@ -1692,7 +1692,7 @@ spring	9658
 meet	9654
 belangstelling	9649
 gemaklik	9649
-during	9638
+during	0
 ja	9635
 antwoorde	9631
 gevoelens	9631
@@ -1854,7 +1854,7 @@ toename	8791
 voortgaan	8789
 skuldig	8787
 bykomende	8787
-different	8786
+different	0
 eerstens	8778
 instellings	8765
 dans	8761
@@ -1922,7 +1922,7 @@ navorsers	8423
 wette	8419
 egipte	8411
 primêre	8400
-because	8399
+because	0
 slim	8393
 klem	8392
 straat	8390
@@ -2292,7 +2292,7 @@ ondervind	6955
 toegeken	6954
 ontken	6949
 huil	6942
-process	6930
+process	0
 stroom	6922
 skape	6919
 hierbo	6912
@@ -2337,7 +2337,7 @@ geskied	6793
 valse	6791
 fliek	6789
 voorwerpe	6782
-management	6780
+management	0
 best	6775
 goedkoop	6771
 seine	6771
@@ -2457,7 +2457,7 @@ free	6496
 skei	6492
 sprake	6491
 wiskunde	6488
-children	6487
+children	0
 gebreek	6482
 bors	6482
 standpunt	6478
@@ -2575,7 +2575,7 @@ beseer	6153
 verskuif	6151
 aankoop	6150
 mobiele	6148
-important	6141
+important	0
 planeet	6139
 advies	6137
 interpretasie	6137
@@ -2696,7 +2696,7 @@ ruim	5866
 demokratiese	5865
 art	5863
 behoorlike	5857
-family	5856
+family	0
 parys	5854
 verbaas	5851
 honderd	5847
@@ -2823,7 +2823,7 @@ klippe	5573
 sterkte	5569
 ring	5567
 omring	5563
-control	5561
+control	0
 vereiste	5557
 eerlik	5555
 bord	5555
@@ -3014,7 +3014,7 @@ daad	5141
 geskikte	5141
 health	5138
 gevaarlik	5138
-local	5137
+local	0
 reuse	5136
 naas	5135
 perde	5132
@@ -3045,7 +3045,7 @@ advertensies	5071
 publikasie	5071
 allerhande	5070
 versekering	5069
-quality	5069
+quality	0
 various	5067
 aanpas	5067
 gemak	5061
@@ -3135,7 +3135,7 @@ bekendste	4903
 hawe	4903
 risiko's	4902
 afwesigheid	4898
-design	4897
+design	0
 knowledge	4894
 ergste	4888
 genetiese	4886
@@ -3161,7 +3161,7 @@ trump	4852
 gesing	4849
 onderteken	4848
 el	4847
-article	4846
+article	0
 prosedure	4846
 real	4843
 onderkant	4840
@@ -3455,7 +3455,7 @@ eu	4355
 opstand	4352
 gely	4352
 soektog	4349
-government	4348
+government	0
 aangesig	4346
 services	4344
 koppies	4343
@@ -3713,7 +3713,7 @@ play	3952
 emosioneel	3950
 berus	3947
 literature	3947
-production	3947
+production	0
 volgorde	3947
 matige	3944
 vennote	3942
@@ -3738,7 +3738,7 @@ become	3922
 letters	3921
 etiese	3920
 speletjie	3920
-things	3919
+things	0
 vinger	3918
 erf	3913
 toepas	3911
@@ -4068,7 +4068,7 @@ wederkoms	3556
 uitsluitlik	3556
 insette	3555
 sesde	3554
-political	3554
+political	0
 gestap	3554
 koloniale	3553
 gronde	3552
@@ -4076,7 +4076,7 @@ indrukwekkende	3552
 simbole	3552
 vrygelaat	3552
 riviere	3550
-growth	3547
+growth	0
 spyskaart	3546
 rapporteer	3544
 aansoeke	3540
@@ -4148,7 +4148,7 @@ leeu	3469
 vrystelling	3467
 battery	3466
 robert	3465
-economic	3463
+economic	0
 vakke	3459
 newe-effekte	3459
 full	3458
@@ -4446,7 +4446,7 @@ spreker	3150
 tenk	3149
 mat	3148
 verpligtinge	3148
-relationship	3146
+relationship	0
 uitstalling	3146
 vennootskap	3145
 oorsee	3145
@@ -4485,7 +4485,7 @@ joubert	3117
 kleinkinders	3117
 sewende	3116
 prosedures	3112
-theory	3112
+theory	0
 onse	3112
 vandeesweek	3112
 gelos	3112
@@ -4958,7 +4958,7 @@ aim	2767
 verteenwoordiger	2766
 risk	2766
 geluid	2764
-fact	2761
+fact	0
 wordpress	2761
 blaai	2760
 certain	2759
@@ -5442,7 +5442,7 @@ faith	2463
 swede	2461
 geklop	2461
 deelnemer	2460
-thesis	2460
+thesis	0
 sinvol	2460
 matriek	2459
 bay	2459
@@ -5674,7 +5674,7 @@ wraak	2337
 vanself	2337
 betoog	2336
 middele	2336
-understand	2336
+understand	0
 gelag	2336
 moeilikste	2335
 turkye	2334
@@ -6275,7 +6275,7 @@ riebeeck	2050
 bloeding	2050
 dirk	2049
 waardevol	2049
-regard	2048
+regard	0
 similar	2048
 ways	2047
 afrikaanssprekendes	2047
@@ -6861,7 +6861,7 @@ strepe	1825
 opvallende	1825
 onderskat	1824
 bokse	1824
-difference	1823
+difference	0
 maandeliks	1823
 skadu	1823
 wyte	1823

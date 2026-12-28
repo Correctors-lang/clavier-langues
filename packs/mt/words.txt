@@ -23,7 +23,7 @@ tiegħek	436421
 jekk	424513
 aktar	392075
 hemm	388375
-the	385874
+the	0
 ħafna	375567
 meta	372556
 tiegħu	328005
@@ -48,7 +48,7 @@ kull	248254
 biss	245314
 dak	244555
 a	221967
-and	220646
+and	0
 jistgħu	218837
 tagħha	218446
 iżda	214635
@@ -153,7 +153,7 @@ for	74455
 żewġ	73219
 lura	70390
 jagħmel	70173
-with	70108
+with	0
 kbir	69968
 bla	69577
 kwalunkwe	69173
@@ -234,7 +234,7 @@ fil	45596
 is-sena	45442
 personali	45432
 fiha	45046
-that	44907
+that	0
 sakemm	44781
 xogħol	44588
 we	44189
@@ -275,7 +275,7 @@ l-użu	38623
 llum	38315
 miljun	37875
 f'din	37867
-this	37757
+this	0
 kamra	37340
 il-post	37335
 f'malta	37320
@@ -303,7 +303,7 @@ minkejja	35273
 sew	34838
 ewropej	34553
 diffiċli	34530
-from	34317
+from	0
 l-informazzjoni	34261
 qiegħed	34232
 mill-ġdid	34219
@@ -382,7 +382,7 @@ inkluż	28850
 saru	28793
 maltin	28776
 simili	28752
-have	28738
+have	0
 ikollok	28730
 uffiċjali	28655
 minuta	28629
@@ -854,7 +854,7 @@ kura	15093
 com	15069
 jitkellem	15037
 baqa	15023
-which	15023
+which	0
 kontenut	15016
 tal-kumpanija	15009
 kun	15004
@@ -1079,7 +1079,7 @@ el	12544
 programmi	12543
 storja	12492
 mard	12485
-their	12478
+their	0
 jfisser	12477
 ħarsa	12476
 familja	12474
@@ -1328,7 +1328,7 @@ s-servizzi	10490
 spiritwali	10490
 jaqsmu	10478
 sinjal	10473
-there	10472
+there	0
 tal-plastik	10471
 għodod	10456
 riżultat	10429
@@ -1374,7 +1374,7 @@ tal-karozzi	10231
 tas-servizzi	10230
 l-aċċess	10222
 attiv	10221
-they	10215
+they	0
 camilleri	10210
 que	10210
 potenzjali	10207
@@ -1515,7 +1515,7 @@ tal-bejgħ	9487
 il-livell	9485
 gawdi	9480
 il-ħtieġa	9475
-about	9456
+about	0
 il-grupp	9452
 omm	9438
 app	9434
@@ -1906,7 +1906,7 @@ rata	7768
 tlett	7764
 tal-kwalità	7755
 fil-proċess	7754
-beautiful	7737
+beautiful	0
 il-ħadd	7733
 l-iskop	7726
 miljuni	7726
@@ -2058,7 +2058,7 @@ sitwazzjoni	7242
 simon	7241
 ċert	7239
 emerġenza	7237
-world	7234
+world	0
 l-iskema	7231
 dokument	7225
 tippreżenta	7224
@@ -2317,7 +2317,7 @@ stejjer	6485
 ruħ	6483
 il-pandemija	6481
 nemmnu	6478
-would	6477
+would	0
 attent	6476
 d-dinja	6471
 s-servizz	6470
@@ -2326,7 +2326,7 @@ pożizzjoni	6464
 charles	6462
 l-familja	6461
 galea	6460
-during	6459
+during	0
 tieqaf	6457
 tkopri	6453
 ir-rekwiżiti	6449
@@ -2659,7 +2659,7 @@ sensiela	5746
 aħbarijiet	5743
 jinstab	5743
 kemm-il	5742
-most	5742
+most	0
 los	5738
 tabib	5738
 fl-isptar	5737
@@ -2707,7 +2707,7 @@ jippromwovu	5637
 meħuda	5634
 netwerk	5631
 inaqqas	5629
-through	5626
+through	0
 rekwiżiti	5626
 uffiċjalment	5622
 nistennew	5615
@@ -2810,7 +2810,7 @@ awtomatiku	5457
 d-dejta	5456
 għall-protezzjoni	5455
 l-kura	5454
-were	5451
+were	0
 mill-awtoritajiet	5447
 sitwazzjonijiet	5446
 il-bank	5445
@@ -2976,7 +2976,7 @@ vidjows	5167
 tal-partijiet	5166
 mistoqsi	5162
 l-membri	5161
-international	5159
+international	0
 il-gżira	5158
 une	5158
 hand	5156
@@ -3295,7 +3295,7 @@ separata	4715
 moviment	4714
 taqsima	4713
 tinvolvi	4711
-small	4704
+small	0
 seħħet	4704
 il-verżjoni	4702
 l-imħallef	4701
@@ -3371,11 +3371,11 @@ ngħata	4616
 jirreferi	4615
 ibbażata	4612
 town	4609
-property	4609
+property	0
 l-iskart	4608
 within	4608
 jiddependu	4605
-social	4603
+social	0
 tiċċekkja	4602
 miżmuma	4601
 fl-istat	4600
@@ -3385,7 +3385,7 @@ notevoli	4599
 ekonomija	4598
 fil-liġi	4597
 l-prodott	4596
-sea	4594
+sea	0
 mill-ue	4590
 funzjoni	4588
 niltaqgħu	4586
@@ -3500,7 +3500,7 @@ bniet	4457
 l-awtur	4455
 f'ħin	4454
 privatezza	4453
-between	4453
+between	0
 luqa	4448
 tiffranka	4448
 il-konferenza	4447
@@ -3653,7 +3653,7 @@ fix-xahar	4278
 green	4278
 inkomplu	4277
 jeżisti	4276
-services	4275
+services	0
 taqbad	4272
 rinnovabbli	4272
 morali	4271
@@ -3853,7 +3853,7 @@ famuż	4059
 team	4057
 l-integrazzjoni	4053
 awtoritajiet	4052
-water	4052
+water	0
 bil-quddiem	4049
 neċessarji	4047
 ghandhom	4047
@@ -3950,7 +3950,7 @@ tletin	3961
 mindu	3960
 taġixxi	3958
 mogħdijiet	3957
-garden	3957
+garden	0
 sports	3956
 netflix	3954
 tbatija	3953
@@ -4395,7 +4395,7 @@ tal-passiġġieri	3560
 ħlasijiet	3559
 tal-frott	3559
 nitgħallmu	3558
-government	3558
+government	0
 klassika	3558
 wirjiet	3558
 s-setgħa	3557
@@ -4530,7 +4530,7 @@ inhu	3464
 miżżewġa	3464
 il-progress	3463
 tax-xorb	3463
-children	3462
+children	0
 iservi	3461
 rġiel	3460
 obbligu	3459
@@ -4710,7 +4710,7 @@ maskili	3328
 iħalli	3327
 jkopri	3327
 il-firxa	3327
-different	3327
+different	0
 leġiżlazzjoni	3326
 tal-inbid	3326
 l-aġenda	3325
@@ -4773,7 +4773,7 @@ l-verità	3290
 għat-turiżmu	3290
 jitnaqqsu	3289
 sqallija	3289
-bathroom	3289
+bathroom	0
 l-ħolqien	3288
 tikkonferma	3288
 irregolari	3287
@@ -4783,7 +4783,7 @@ l-proċeduri	3286
 l-imsieħba	3286
 mill-arrest	3285
 f'pazjenti	3285
-cozy	3283
+cozy	0
 s-soċjetà	3279
 assoċjat	3279
 tal-mediċina	3279
@@ -5199,7 +5199,7 @@ x'kien	3018
 tal-fondi	3016
 tinsa	3016
 iż-żejt	3015
-because	3015
+because	0
 tiffaċilita	3014
 ix-xogħlijiet	3014
 kburi	3014
@@ -5708,7 +5708,7 @@ jesploraw	2740
 tal-investiment	2739
 ir-rati	2739
 morda	2738
-friends	2736
+friends	0
 tal-wirt	2735
 jafux	2735
 ti	2734
@@ -5970,7 +5970,7 @@ viża	2619
 l-ħsieb	2618
 tal-attivitajiet	2617
 it-telf	2617
-important	2617
+important	0
 għall-ikel	2616
 l-proċedura	2615
 tal-virus	2615
@@ -6395,7 +6395,7 @@ flash	2435
 cabin	2435
 il-biża	2434
 jibqax	2434
-unique	2434
+unique	0
 night	2434
 sodi	2433
 l-inklużjoni	2432
@@ -6480,7 +6480,7 @@ raġun	2402
 kisi	2402
 tinsiex	2401
 nodfa	2401
-economic	2400
+economic	0
 newtrali	2400
 blue	2400
 titneħħa	2400
@@ -6547,7 +6547,7 @@ għall-inqas	2380
 needs	2379
 sammut	2379
 jammontaw	2378
-palm	2378
+palm	0
 għall-vaganzi	2378
 issuq	2377
 assigurat	2377
@@ -7390,7 +7390,7 @@ jissemma	2095
 tal-konferenza	2095
 primarji	2095
 tan-nu	2095
-spacious	2095
+spacious	0
 programme	2094
 għall-agħar	2094
 approva	2094
@@ -8341,7 +8341,7 @@ victor	1825
 flat	1825
 il-kamera	1825
 l-attivita	1824
-peaceful	1824
+peaceful	0
 kroniku	1823
 id-diversi	1823
 dnub	1823
@@ -8747,7 +8747,7 @@ prodotta	1734
 l-korp	1733
 l-i	1733
 niltaqa	1732
-takes	1732
+takes	0
 osservazzjoni	1731
 inutli	1731
 kastilja	1731
@@ -9717,7 +9717,7 @@ d-diffikultajiet	1536
 konċernati	1536
 kompetizzjonijiet	1536
 tixgħel	1536
-explore	1536
+explore	0
 tad-dokument	1535
 saqajh	1535
 għadis	1535
@@ -14571,7 +14571,7 @@ organisations	931
 jipprojbixxu	931
 għat-tibdil	931
 spettru	931
-understand	931
+understand	0
 l-ħitan	931
 saħħan	931
 taħtu	931

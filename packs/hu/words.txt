@@ -96,7 +96,7 @@ jól	100880
 ő	98637
 mivel	97481
 es	95962
-the	95524
+the	0
 annak	94901
 teljes	92867
 vannak	91741
@@ -215,7 +215,7 @@ szintén	46948
 mindenki	46936
 gyakran	46879
 kicsit	46744
-and	46585
+and	0
 rendszer	46268
 természetesen	46200
 azzal	46120
@@ -1062,7 +1062,7 @@ oktatási	12408
 budapesten	12393
 eu	12388
 sorozat	12381
-with	12369
+with	0
 h	12336
 évre	12331
 nincsenek	12311
@@ -1560,7 +1560,7 @@ nemi	8968
 tanács	8962
 zenekar	8957
 évet	8951
-that	8924
+that	0
 életre	8923
 km	8915
 megbízható	8907
@@ -1636,7 +1636,7 @@ hatását	8505
 helyét	8502
 kézzel	8497
 ingatlan	8496
-this	8485
+this	0
 andrás	8484
 napra	8483
 spanyol	8483
@@ -2008,7 +2008,7 @@ optimális	7012
 sokféle	7003
 csapatok	6999
 hotel	6996
-from	6996
+from	0
 parlament	6992
 távol	6990
 mesterséges	6989
@@ -2943,7 +2943,7 @@ vásárolt	4857
 izraeli	4857
 lásd	4856
 élők	4854
-have	4852
+have	0
 mentes	4852
 romantikus	4842
 változást	4842
@@ -4825,7 +4825,7 @@ célzó	2976
 veszünk	2976
 vedd	2975
 jövedelem	2975
-which	2975
+which	0
 technológiával	2975
 magasan	2973
 kifejlesztett	2973
@@ -5044,7 +5044,7 @@ hangzott	2845
 alma	2845
 fát	2844
 megjelölt	2844
-about	2843
+about	0
 használatára	2843
 szemében	2842
 akartak	2841
@@ -5314,7 +5314,7 @@ technikák	2706
 otthonról	2706
 próbált	2706
 néznek	2705
-they	2705
+they	0
 kortól	2705
 látnak	2705
 gondolta	2704
@@ -5466,7 +5466,7 @@ tétel	2623
 benyújtott	2623
 sör	2622
 tudjanak	2621
-their	2621
+their	0
 ukrajna	2621
 életünket	2621
 di	2620
@@ -6373,7 +6373,7 @@ alakultak	2258
 üzem	2258
 mnb	2258
 firstname	2257
-there	2257
+there	0
 ágnes	2257
 hajók	2257
 születési	2256
@@ -10328,7 +10328,7 @@ tervezet	1351
 bevont	1351
 dohányzó	1351
 reprezentatív	1350
-would	1350
+would	0
 beszámolót	1350
 vád	1350
 kimutatható	1350
@@ -12614,7 +12614,7 @@ veszélyeztető	1097
 összegben	1097
 homogén	1097
 kedvezően	1096
-through	1096
+through	0
 horgász	1096
 rajthoz	1096
 betegségekkel	1096
@@ -13476,7 +13476,7 @@ fejfájást	1021
 rendel	1021
 postán	1021
 állapítja	1020
-between	1020
+between	0
 tervezői	1020
 ismerek	1020
 négyen	1020
@@ -14026,7 +14026,7 @@ hittel	980
 áldozatainak	980
 lázas	980
 díjas	980
-because	979
+because	0
 pesten	979
 becsületes	979
 filmnek	979
@@ -15419,7 +15419,7 @@ szab	881
 alaptörvény	881
 bevezetésre	881
 vásárlásra	881
-different	881
+different	0
 mozgatni	881
 származási	881
 másodperccel	881
@@ -22581,7 +22581,7 @@ létrehozták	579
 analitikai	579
 fénylő	579
 fogságban	579
-important	579
+important	0
 vonala	579
 emailt	579
 protected	579
@@ -37376,7 +37376,7 @@ szabadlábra	320
 változatait	320
 világvége	320
 megkeresése	320
-government	320
+government	0
 mindkettőnek	320
 felszólalt	320
 beépítését	320
@@ -51803,7 +51803,7 @@ vehicle	214
 ernyő	214
 orvosának	214
 forradalmárok	214
-understand	214
+understand	0
 magyarokról	214
 gondod	214
 agent	214

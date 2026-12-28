@@ -17,7 +17,7 @@ gan	1085537
 bod	986525
 sy'n	908273
 mewn	872959
-the	862272
+the	0
 i'r	825224
 cael	755076
 o'r	754184
@@ -40,7 +40,7 @@ ni	492932
 at	488314
 gyda	482466
 chi	471703
-and	465566
+and	0
 mae'n	451069
 gael	449829
 yw	441538
@@ -77,7 +77,7 @@ rhai	250298
 nad	247804
 bob	234992
 mwy	230806
-that	230525
+that	0
 eraill	225810
 pan	225516
 â'r	224827
@@ -168,7 +168,7 @@ ddod	114444
 du	113953
 unig	113461
 ni'n	112633
-with	112613
+with	0
 wedi'u	111240
 ifanc	110594
 gofal	110387
@@ -200,7 +200,7 @@ as	98709
 byw	97950
 cynllun	97501
 flwyddyn	96899
-this	95114
+this	0
 cymdeithasol	94865
 addysg	93748
 rwy'n	93578
@@ -211,7 +211,7 @@ gwybod	92249
 arbennig	91562
 ystyried	91251
 nhw'n	91074
-have	91008
+have	0
 all	90997
 efallai	90881
 fawr	90488
@@ -317,7 +317,7 @@ agored	64920
 lefel	64691
 creu	64419
 gymru	64262
-from	64063
+from	0
 broses	63854
 our	63644
 rheoli	63195
@@ -464,7 +464,7 @@ tymor	44952
 eglwys	44875
 ddweud	44825
 phobl	44825
-they	44801
+they	0
 annog	44754
 not	44661
 amgylchedd	44597
@@ -475,7 +475,7 @@ wnaeth	44415
 agos	44403
 blwyddyn	44328
 abertawe	44209
-their	44086
+their	0
 falch	44053
 cyfarfod	44021
 bawb	43956
@@ -532,7 +532,7 @@ rwyf	39854
 chael	39803
 rhannu	39775
 ymuno	39732
-there	39481
+there	0
 cymunedol	39426
 nes	39403
 go	39211
@@ -599,13 +599,13 @@ presennol	36061
 gweithwyr	35989
 wir	35921
 teimlo	35859
-about	35859
+about	0
 dyna	35828
 ddigon	35778
 gyfrifol	35769
 diolch	35752
 gwerth	35679
-which	35606
+which	0
 dwi'n	35560
 iddyn	35548
 gafodd	35524
@@ -654,7 +654,7 @@ gysylltiedig	33722
 cynnydd	33702
 ychwanegu	33694
 lloegr	33686
-government	33684
+government	0
 na'r	33590
 e	33567
 rhagor	33566
@@ -834,7 +834,7 @@ ewch	26792
 mhob	26754
 addysgu	26750
 leiaf	26725
-would	26687
+would	0
 mwynhau	26682
 pwysau	26679
 anifeiliaid	26563
@@ -1316,7 +1316,7 @@ ma	16789
 ionawr	16778
 ddylai	16766
 alban	16739
-through	16735
+through	0
 blaenorol	16733
 sylfaen	16718
 uned	16708
@@ -1567,7 +1567,7 @@ trafnidiaeth	13939
 awdur	13919
 parti	13915
 canu	13901
-because	13883
+because	0
 phosibl	13881
 adroddiadau	13877
 awst	13872
@@ -1791,7 +1791,7 @@ chafodd	11893
 sefydlwyd	11890
 trydan	11880
 ceredigion	11866
-important	11866
+important	0
 gwylio	11858
 dyfu	11845
 egwyddorion	11843
@@ -1959,7 +1959,7 @@ grym	10672
 deuluoedd	10664
 anelu	10661
 gwelliannau	10659
-most	10659
+most	0
 cadeirydd	10657
 ffioedd	10641
 arddull	10628
@@ -2002,7 +2002,7 @@ such	10383
 thrwy	10382
 fenywod	10378
 fodlon	10368
-after	10367
+after	0
 canser	10361
 ti'n	10353
 symptomau	10349
@@ -2040,7 +2040,7 @@ llunio	10129
 posib	10125
 life	10120
 cynghorydd	10110
-ensure	10108
+ensure	0
 datgelu	10105
 nodwedd	10101
 gorchymyn	10099
@@ -2214,7 +2214,7 @@ number	9231
 ddolen	9222
 cystadleuaeth	9222
 tsieina	9220
-language	9219
+language	0
 bont	9218
 gwefannau	9212
 gyfeiriad	9209
@@ -2288,7 +2288,7 @@ byddem	8850
 prifysgolion	8835
 darparwyr	8833
 blentyn	8810
-between	8806
+between	0
 nodir	8793
 ddrama	8792
 daw'r	8788
@@ -2587,7 +2587,7 @@ sbwriel	7696
 eiriau	7693
 dosbarthiadau	7690
 araf	7689
-experience	7687
+experience	0
 blaenau	7686
 firstname	7683
 haearn	7679
@@ -2600,7 +2600,7 @@ almaen	7647
 cefndir	7644
 loteri	7640
 myned	7636
-different	7629
+different	0
 ymosodiad	7627
 thu	7623
 ffatri	7621
@@ -2646,7 +2646,7 @@ mlaen	7487
 cymhwyster	7484
 drafodaeth	7483
 ddosbarth	7480
-point	7477
+point	0
 pethau'n	7475
 bodloni	7474
 fro	7466
@@ -2725,7 +2725,7 @@ wrthod	7238
 dadlau	7238
 geisiadau	7236
 enillydd	7235
-development	7235
+development	0
 north	7234
 wylio	7232
 including	7229
@@ -2791,7 +2791,7 @@ yntau	6987
 ryfel	6973
 bara	6973
 modelau	6973
-skills	6970
+skills	0
 diweddaru	6963
 rhywogaethau	6961
 tad	6959
@@ -2942,7 +2942,7 @@ hannog	6571
 blasus	6571
 hyfforddwr	6568
 swyddfeydd	6557
-food	6557
+food	0
 llysiau	6556
 ynghlwm	6552
 ymlacio	6547
@@ -3135,7 +3135,7 @@ annisgwyl	6082
 bartneriaid	6079
 arfog	6078
 masnachu	6078
-music	6077
+music	0
 taro	6076
 gyfartal	6074
 fron	6073
@@ -3170,7 +3170,7 @@ integredig	6009
 sicrhau'r	6009
 cryfder	6009
 gweithredoedd	6006
-following	6004
+following	0
 ddarparu'r	6001
 ngholeg	5999
 dail	5998
@@ -3189,7 +3189,7 @@ fenyw	5962
 ôl-raddedig	5958
 gwahaniaethu	5953
 centre	5952
-whether	5952
+whether	0
 phd	5951
 rhwydd	5951
 gwr	5949
@@ -3242,7 +3242,7 @@ cyfuniad	5858
 used	5857
 trais	5851
 ydi'r	5847
-issues	5847
+issues	0
 carchar	5847
 pwerus	5843
 fyned	5840
@@ -3286,7 +3286,7 @@ cwmpasu	5770
 rheilffyrdd	5770
 diweddaf	5768
 lun	5764
-family	5760
+family	0
 gyfrifoldeb	5754
 deledu	5748
 cymharu	5730
@@ -3422,7 +3422,7 @@ brechlyn	5420
 addewid	5419
 mangor	5418
 dân	5418
-training	5417
+training	0
 rhyngweithio	5416
 modiwlau	5414
 too	5411
@@ -3559,9 +3559,9 @@ siwgr	5152
 dwr	5151
 gydymffurfio	5151
 toriadau	5149
-english	5147
+english	0
 addasiadau	5147
-issue	5146
+issue	0
 phrifysgol	5145
 big	5144
 argymhellir	5142
@@ -3629,7 +3629,7 @@ gadwyn	5015
 key	5014
 phrif	5013
 dyletswydd	5012
-understand	5009
+understand	0
 ymyrraeth	5009
 chwarel	5007
 cysyniad	5001
@@ -3648,10 +3648,10 @@ rhagoriaeth	4976
 ynysoedd	4975
 brown	4974
 benderfynol	4970
-town	4970
+town	0
 gyfryngau	4966
 breifat	4964
-meet	4963
+meet	0
 poblogaeth	4955
 taken	4950
 pennu	4948
@@ -3703,7 +3703,7 @@ heffeithio	4883
 weled	4883
 clasurol	4881
 ymadael	4879
-event	4879
+event	0
 na'i	4876
 atebolrwydd	4875
 ergyd	4874
@@ -3747,7 +3747,7 @@ gyflymach	4821
 bwydydd	4821
 gymharol	4819
 ariennir	4818
-questions	4816
+questions	0
 hadnabod	4816
 few	4812
 ddechreuodd	4810
@@ -3813,8 +3813,8 @@ ombwdsmon	4709
 targedu	4706
 dydyn	4706
 bywiog	4703
-advice	4702
-show	4697
+advice	0
+show	0
 partneriaethau	4695
 dyfod	4694
 hael	4687
@@ -3886,7 +3886,7 @@ datganoledig	4574
 rhestru	4570
 diddordebau	4567
 tirwedd	4567
-develop	4565
+develop	0
 ffigyrau	4561
 normal	4560
 brawd	4557
@@ -3929,7 +3929,7 @@ cymharol	4508
 saws	4506
 assembly	4504
 dysgwr	4503
-share	4502
+share	0
 diwrnodau	4501
 neud	4499
 cynghrair	4499
@@ -3957,7 +3957,7 @@ cynyddu'r	4468
 drwm	4460
 ddisgrifio	4460
 love	4459
-website	4458
+website	0
 aelwydydd	4457
 israddedig	4455
 chweched	4452
@@ -3965,7 +3965,7 @@ chynhyrchu	4450
 egnïol	4449
 dethol	4447
 gyfoethog	4446
-history	4446
+history	0
 cuddio	4445
 cent	4440
 oesoedd	4439
@@ -4142,7 +4142,7 @@ beiciau	4177
 nghyd-destun	4175
 fund	4174
 rhifau	4173
-arts	4172
+arts	0
 rywogaethau	4170
 weinyddiaeth	4170
 ddioddef	4168
@@ -4165,7 +4165,7 @@ actor	4151
 archif	4145
 gweled	4144
 awyren	4143
-families	4140
+families	0
 hidlo	4138
 bydden	4137
 ltd	4135
@@ -4370,7 +4370,7 @@ wahardd	3890
 cyfranogiad	3888
 cleient	3886
 diweddariadau	3885
-improve	3883
+improve	0
 gynghorau	3883
 quality	3882
 cadair	3879
@@ -4401,7 +4401,7 @@ prentisiaethau	3849
 cyfansoddiad	3844
 job	3843
 lôn	3841
-means	3839
+means	0
 pay	3839
 parents	3838
 wnaethoch	3838
@@ -4457,7 +4457,7 @@ print	3788
 significant	3788
 gwerthiant	3785
 nam	3785
-hear	3785
+hear	0
 plas	3785
 early	3785
 cyhoeddi'r	3783
@@ -4664,7 +4664,7 @@ focus	3563
 prinder	3563
 gyflwynir	3561
 lygad	3561
-evidence	3560
+evidence	0
 breswylwyr	3560
 boddhad	3559
 dra	3556
@@ -4857,7 +4857,7 @@ weeks	3362
 cytundebau	3361
 cyflogadwyedd	3361
 mlwyddyn	3361
-line	3360
+line	0
 barri	3359
 tatŵ	3359
 tudful	3356
@@ -5172,7 +5172,7 @@ hoffai	3077
 rwystro	3077
 anhysbys	3076
 agorwyd	3075
-guidance	3075
+guidance	0
 pâr	3075
 prydferth	3074
 arwyddocâd	3073
@@ -5364,7 +5364,7 @@ cynta	2926
 potential	2925
 state	2925
 fwrdeistref	2924
-concerns	2924
+concerns	0
 close	2923
 neilltuol	2921
 gynhwysfawr	2921
@@ -5760,7 +5760,7 @@ erw	2670
 ban	2669
 chartref	2669
 pennod	2668
-month	2667
+month	0
 etholedig	2666
 ffa	2666
 draeth	2665
@@ -5851,7 +5851,7 @@ sweden	2620
 gasglwyd	2619
 lawrlwytho'r	2618
 natural	2618
-benefit	2617
+benefit	0
 cynorthwyol	2615
 erchyll	2615
 lliniaru	2614
@@ -5888,7 +5888,7 @@ bost	2596
 wyllt	2596
 gynlluniwyd	2595
 success	2595
-worked	2595
+worked	0
 gyfieithu	2595
 arabaidd	2594
 ddringo	2594
@@ -6041,7 +6041,7 @@ phrosiect	2509
 gweithred	2509
 pot	2509
 eithriadau	2508
-enjoy	2508
+enjoy	0
 storfa	2507
 canrifoedd	2507
 cefnogol	2507
@@ -6971,7 +6971,7 @@ linellau	2045
 asiantau	2044
 archfarchnadoedd	2044
 garbon	2044
-well-being	2044
+well-being	0
 ddarlithydd	2043
 llythrennol	2043
 bellter	2043

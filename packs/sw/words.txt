@@ -112,7 +112,7 @@ chama	162004
 baadhi	161855
 kupitia	160773
 taifa	158527
-the	157838
+the	0
 sheria	157687
 bora	155861
 yetu	155331
@@ -222,7 +222,7 @@ simu	91233
 a	91216
 kiwango	91164
 mkutano	91039
-and	91024
+and	0
 nzuri	90818
 pili	90455
 duniani	90444
@@ -923,7 +923,7 @@ mchango	23156
 sherehe	23137
 marafiki	23083
 kuuza	23079
-with	23077
+with	0
 wingi	23029
 utamaduni	22936
 mvua	22859
@@ -935,7 +935,7 @@ kupanda	22751
 ruto	22725
 ahadi	22695
 kimoja	22684
-that	22626
+that	0
 barani	22612
 kumbukumbu	22600
 unataka	22575
@@ -1112,7 +1112,7 @@ syria	18929
 vipi	18923
 mchana	18845
 kutatua	18815
-this	18804
+this	0
 kwasababu	18804
 vijijini	18791
 unapaswa	18754
@@ -1347,7 +1347,7 @@ imesema	15132
 sijui	15122
 mwelekeo	15117
 kufa	15113
-from	15104
+from	0
 uwanjani	15104
 zilizo	15102
 mtendaji	15090
@@ -1425,7 +1425,7 @@ nazo	14320
 mauzo	14317
 takribani	14317
 facebook	14286
-have	14285
+have	0
 enzi	14274
 korea	14273
 inasema	14262
@@ -2175,7 +2175,7 @@ madereva	8242
 wanatumia	8235
 e	8233
 nyuklia	8230
-they	8218
+they	0
 kusudi	8216
 inafaa	8205
 ikiwamo	8198
@@ -2279,7 +2279,7 @@ up	7687
 tunapaswa	7683
 wanakuwa	7680
 blog	7674
-time	7669
+time	0
 matamshi	7663
 pasi	7660
 kifua	7654
@@ -2356,7 +2356,7 @@ akiongea	7378
 sokoni	7368
 huzuni	7343
 shambulizi	7334
-their	7333
+their	0
 k	7332
 walipata	7319
 mgongo	7313
@@ -2770,7 +2770,7 @@ maaskofu	5873
 kupelekea	5873
 uchafuzi	5873
 mwenza	5872
-about	5871
+about	0
 ukiangalia	5862
 sugar	5859
 wanaona	5850
@@ -3009,7 +3009,7 @@ wavuvi	5190
 manunuzi	5186
 kikazi	5186
 prof	5186
-which	5183
+which	0
 home	5180
 kulima	5176
 ruvuma	5171
@@ -3136,7 +3136,7 @@ wataendelea	4930
 ibn	4930
 mtaalam	4929
 usindikaji	4924
-there	4922
+there	0
 jk	4920
 kumpiga	4919
 inayofuata	4918
@@ -3318,7 +3318,7 @@ mbingu	4554
 upana	4553
 also	4553
 tabaka	4551
-other	4550
+other	0
 tabianchi	4550
 wamarekani	4550
 mwishowe	4549
@@ -4749,7 +4749,7 @@ udhalilishaji	2779
 kukarabati	2779
 coastal	2777
 tafakari	2776
-because	2775
+because	0
 rejea	2775
 usomaji	2775
 support	2774
@@ -4818,7 +4818,7 @@ kuota	2727
 adamu	2727
 kuongezwa	2725
 mlimani	2723
-through	2722
+through	0
 social	2720
 kusaga	2720
 co	2718
@@ -4965,7 +4965,7 @@ mikahawa	2605
 ameshinda	2604
 uvunjifu	2603
 uliopangwa	2602
-government	2602
+government	0
 ameagiza	2601
 kubahatisha	2600
 zinaonekana	2599
@@ -4982,7 +4982,7 @@ guardiola	2595
 marudiano	2595
 anastahili	2594
 zenyewe	2594
-would	2593
+would	0
 wadi	2593
 dj	2592
 kutengenezwa	2591
@@ -5580,7 +5580,7 @@ utafanya	2224
 okwi	2224
 kejeli	2223
 maradufu	2223
-enjoy	2223
+enjoy	0
 haupo	2220
 kujitahidi	2220
 dawati	2219
@@ -7527,7 +7527,7 @@ inaongozwa	1472
 umewekwa	1472
 imeshinda	1472
 majarida	1471
-between	1471
+between	0
 misemo	1471
 uoga	1471
 roketi	1471
@@ -7839,7 +7839,7 @@ gofu	1393
 kuuwa	1393
 hua	1393
 tanzu	1393
-different	1393
+different	0
 butiama	1393
 gunia	1393
 sea	1392
@@ -9493,7 +9493,7 @@ ngos	1078
 haupaswi	1078
 vishawishi	1077
 walianzisha	1077
-important	1077
+important	0
 true	1077
 kuoana	1076
 humfanya	1076
@@ -14252,7 +14252,7 @@ mkabaji	621
 kebwe	621
 aman	621
 nakupa	620
-understand	620
+understand	0
 walikuta	620
 wahutu	620
 imepunguza	620

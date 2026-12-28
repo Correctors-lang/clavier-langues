@@ -19,7 +19,7 @@ upang	773640
 buhok	730395
 si	694220
 pa	658620
-the	657699
+the	0
 o	641959
 mask	615041
 mula	607076
@@ -33,7 +33,7 @@ naman	480627
 siya	465542
 nang	464496
 of	446327
-and	444727
+and	0
 to	443011
 iyong	435761
 paano	434840
@@ -128,7 +128,7 @@ laban	139522
 bago	139221
 bansa	138590
 naging	138586
-that	136936
+that	0
 niyang	136824
 anak	136141
 itong	135703
@@ -157,7 +157,7 @@ pagbaba	115373
 lugar	114749
 dalawang	113953
 cream	112168
-with	111668
+with	0
 kang	110351
 daw	109902
 gawin	106435
@@ -190,7 +190,7 @@ silang	88142
 pilipinas	87745
 paa	87413
 parang	87177
-this	86708
+this	0
 produkto	86479
 my	85865
 gumawa	85425
@@ -263,9 +263,9 @@ your	63610
 ginagawa	62249
 will	62178
 epekto	62127
-have	61629
+have	0
 city	61608
-from	61496
+from	0
 sanhi	61257
 pangunahing	61222
 mayroong	61026
@@ -397,7 +397,7 @@ muling	42146
 love	41980
 magulang	41848
 pagpapalaki	41841
-they	41656
+they	0
 resulta	41271
 makikita	41217
 pigment	41209
@@ -468,7 +468,7 @@ personal	35776
 kalusugan	35741
 sapagkat	35736
 account	35713
-about	35703
+about	0
 grupo	35664
 barangay	35630
 laro	35587
@@ -483,7 +483,7 @@ tiyak	34886
 pelikula	34867
 meron	34638
 manila	34629
-their	34389
+their	0
 like	34374
 tinatawag	34333
 who	33907
@@ -655,10 +655,10 @@ program	24454
 tanging	24338
 gumagawa	24296
 pagtaas	24289
-because	24287
+because	0
 epektibong	24206
-there	24093
-government	24090
+there	0
+government	0
 dagdagan	24050
 nangangailangan	24007
 pagsasanay	23972
@@ -886,7 +886,7 @@ anim	18361
 kawalan	18358
 uminom	18307
 platform	18302
-which	18273
+which	0
 pinsala	18240
 film	18217
 utak	18210
@@ -914,7 +914,7 @@ laman	17774
 pananaw	17721
 totoong	17700
 ugat	17684
-would	17647
+would	0
 dalaga	17627
 parasitiko	17601
 aktres	17598
@@ -1494,7 +1494,7 @@ name	11225
 naninirahan	11213
 daigdig	11212
 parte	11211
-through	11195
+through	0
 gusali	11165
 eksena	11162
 pinapayagan	11161
@@ -1906,7 +1906,7 @@ mall	8932
 kalaban	8928
 mabigat	8927
 pagkamatay	8925
-country	8925
+country	0
 kanser	8918
 feces	8916
 oatmeal	8913
@@ -2274,7 +2274,7 @@ id	7440
 pakinabang	7433
 patayin	7427
 queen	7418
-industry	7415
+industry	0
 isinasagawa	7412
 pamumuno	7410
 magpatuloy	7408
@@ -2549,7 +2549,7 @@ paborito	6652
 play	6652
 proud	6651
 bagyong	6650
-everything	6646
+everything	0
 word	6646
 watch	6645
 matigas	6642
@@ -2651,7 +2651,7 @@ nagpapasalamat	6401
 pumapasok	6400
 can't	6399
 blue	6398
-different	6395
+different	0
 hita	6395
 resurfacing	6391
 entertainment	6387
@@ -2862,7 +2862,7 @@ tapusin	5915
 projects	5913
 pinsan	5912
 eksaktong	5909
-between	5904
+between	0
 fashion	5903
 makitang	5902
 benta	5902
@@ -3763,7 +3763,7 @@ paalala	4441
 panganay	4439
 pagbabakuna	4438
 having	4436
-morning	4436
+morning	0
 possible	4434
 cost	4434
 found	4432
@@ -3926,7 +3926,7 @@ kapital	4242
 lansangan	4241
 kinumpirma	4239
 pag-download	4238
-important	4237
+important	0
 branch	4236
 myself	4235
 assistant	4234
@@ -4017,7 +4017,7 @@ equipment	4128
 billion	4127
 natatanggap	4125
 bust	4125
-kind	4124
+kind	0
 nothing	4124
 america	4122
 developer	4121
@@ -4062,7 +4062,7 @@ pulitiko	4069
 ex	4067
 mean	4066
 people's	4066
-environment	4065
+environment	0
 tawa	4061
 puntahan	4060
 orange	4060
@@ -4089,7 +4089,7 @@ done	4045
 haring	4044
 trial	4044
 pagmamaneho	4043
-interior	4043
+interior	0
 pasig	4040
 gulat	4038
 image	4036
@@ -4326,7 +4326,7 @@ protesta	3778
 kapanahunan	3778
 hinihikayat	3778
 started	3777
-coming	3777
+coming	0
 antibodies	3777
 nagpapatunay	3774
 sense	3770
@@ -5058,7 +5058,7 @@ kamakailang	3125
 purong	3124
 saang	3123
 makausap	3121
-understand	3120
+understand	0
 highway	3120
 bomba	3119
 tuklasin	3119
@@ -5284,7 +5284,7 @@ nandiyan	2956
 build	2955
 parke	2955
 tas	2954
-symptoms	2954
+symptoms	0
 academy	2952
 pila	2951
 tulfo	2951

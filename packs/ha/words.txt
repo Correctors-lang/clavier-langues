@@ -349,7 +349,7 @@ wato	65594
 dauke	65540
 abun	65441
 abuja	65279
-the	65175
+the	0
 kaduna	65041
 bayanai	65019
 karamar	64823
@@ -708,7 +708,7 @@ samfurin	31967
 biliyan	31939
 abincin	31927
 talata	31920
-and	31883
+and	0
 tabbas	31875
 fannin	31704
 taro	31690
@@ -2252,7 +2252,7 @@ c	7554
 dinta	7552
 tsakani	7538
 tazo	7538
-that	7538
+that	0
 idris	7535
 muni	7529
 ibada	7528
@@ -2309,7 +2309,7 @@ tufafi	7377
 tilas	7371
 rawaito	7369
 ramadan	7366
-with	7362
+with	0
 dangin	7355
 haifa	7351
 are	7350
@@ -2361,7 +2361,7 @@ fashe	7128
 ƙi	7128
 john	7125
 motsin	7120
-this	7118
+this	0
 kankara	7116
 mashi	7112
 yakar	7107
@@ -3249,12 +3249,12 @@ sana'o'i	4446
 tsananta	4444
 yaye	4442
 jawabinsa	4439
-from	4438
+from	0
 bakar	4436
 buɗewa	4434
 hanzari	4434
 dabi'a	4433
-have	4428
+have	0
 ipad	4427
 zangar	4423
 yansandan	4421
@@ -5035,7 +5035,7 @@ acan	2240
 ta'allaka	2237
 dannawa	2235
 bom	2234
-about	2233
+about	0
 buhun	2232
 juyi	2231
 golf	2230
@@ -5277,7 +5277,7 @@ nadamar	2059
 azabar	2057
 amintacce	2056
 model	2056
-they	2056
+they	0
 shike	2055
 hoda	2054
 finafinai	2054
@@ -5731,7 +5731,7 @@ kausar	1797
 hiv	1796
 kiyasin	1796
 akalar	1795
-their	1795
+their	0
 baraka	1794
 salwantar	1794
 top	1794
@@ -6415,7 +6415,7 @@ halicce	1497
 umahi	1496
 iyakacin	1495
 tarzomar	1494
-which	1494
+which	0
 kudanci	1493
 zartas	1493
 ɗaurin	1492
@@ -6797,7 +6797,7 @@ haskawa	1371
 tsayuwar	1371
 biyafara	1371
 gurgunta	1370
-there	1370
+there	0
 ginshikin	1370
 sassaka	1370
 nscdc	1369
@@ -7354,7 +7354,7 @@ fid	1206
 ikeja	1206
 hore	1206
 fulawa	1206
-government	1205
+government	0
 tsai	1205
 yaudari	1205
 malika	1205
@@ -7936,7 +7936,7 @@ khairat	1068
 iyalina	1067
 show	1066
 rarrafe	1066
-because	1066
+because	0
 amurkar	1065
 france	1065
 darekta	1065
@@ -9480,7 +9480,7 @@ addu	802
 easter	802
 nemawa	802
 kafet	802
-would	801
+would	0
 gwanjo	801
 maraya	801
 ofayan	801
@@ -9996,7 +9996,7 @@ safofin	730
 junairu	729
 hello	729
 ssl	729
-through	729
+through	0
 akande	729
 abiya	729
 takeso	729
@@ -12506,7 +12506,7 @@ jb	498
 lawn	497
 musguna	497
 sifeton	497
-different	497
+different	0
 small	497
 oyeyemi	497
 misalign	497
@@ -13345,7 +13345,7 @@ abdussalam	446
 fida	446
 sanina	446
 indiyawa	446
-between	446
+between	0
 tambayeni	446
 aminatu	446
 sassarfa	446
@@ -14922,7 +14922,7 @@ sanyashi	373
 rahamarsa	373
 rijiyoyi	373
 metadata	373
-important	373
+important	0
 clark	373
 cas	373
 rako	373
@@ -17510,7 +17510,7 @@ alƙalami	286
 zinder	286
 kisani	286
 cubic	286
-understand	286
+understand	0
 adibas	286
 surutan	286
 jarabawan	286
