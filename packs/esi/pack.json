@@ -1,0 +1,12 @@
+{
+  "id": "esi",
+  "name": "Iñupiatun",
+  "locale": "esi",
+  "version": 1,
+  "layout": "latn_esi.json",
+  "files": {
+    "words": "words.txt",
+    "typography": "typography.json",
+    "bigrams": "bigrams.txt"
+  }
+}
