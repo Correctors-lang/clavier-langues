@@ -10,6 +10,7 @@
     "capitalized": "capitalized.txt",
     "places": "places.txt",
     "bigrams": "bigrams.txt",
-    "germanVerbs": "verbs.txt"
+    "germanVerbs": "verbs.txt",
+    "brands": "marques.txt"
   }
 }

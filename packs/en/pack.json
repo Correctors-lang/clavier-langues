@@ -11,6 +11,7 @@
     "irregularVerbs": "irregular_verbs.txt",
     "verbs": "verbs.txt",
     "rules": "rules.json",
-    "bigrams": "bigrams.txt"
+    "bigrams": "bigrams.txt",
+    "brands": "marques.txt"
   }
 }

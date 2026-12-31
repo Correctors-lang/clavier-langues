@@ -1,0 +1,237 @@
+# Marques et modèles : appareils, assistants, services et enseignes.
+# Liste écrite pour le clavier — travail original, 2026-12-02, complétée le
+# 2026-12-31 — pas tirée d'un corpus. (Le contrôle des licences cherche
+# « travail original » sur UNE ligne : le couper par un retour à la ligne le
+# rend invisible.)
+#
+# POURQUOI UN FICHIER À PART. Le chargeur connaissait déjà le genre
+# « marque » et n'avait rien pour l'alimenter. Un nom de produit ne peut pas
+# venir du corpus : « alexa » y est à zéro, et les marques naissent plus vite
+# qu'un corpus ne se refait.
+#
+# POURQUOI LA MÊME LISTE DANS TOUTES LES LANGUES. Une marque s'écrit pareil
+# partout — c'est sa raison d'être. Et c'est dans les écritures NON LATINES
+# qu'elle sert le plus : là, le constructeur filtre le corpus sur l'alphabet
+# de la langue, donc aucun nom latin n'y entrera jamais de lui-même. Le pack
+# arabe n'avait pas une marque, et le correcteur soulignait « Dolby » dans un
+# avis de barre de son.
+#
+# Généré par tools/generateurs/poser_marques.py — compléter les familles là.
+
+
+# assistants et enceintes
+Alexa
+Echo
+Siri
+Cortana
+HomePod
+Nest
+Sonos
+Bose
+Firestick
+Chromecast
+Roku
+Shield
+
+# systèmes et plateformes
+Android
+iPhone
+iPad
+iOS
+macOS
+Windows
+Linux
+Ubuntu
+Debian
+Fedora
+Raspberry
+Arduino
+Bluetooth
+Wifi
+ChromeOS
+watchOS
+tvOS
+Chromebook
+
+# son et image
+Dolby
+Atmos
+DTS
+JBL
+Sennheiser
+Beats
+Marshall
+Harman
+Kardon
+Yamaha
+Denon
+Klipsch
+Sony
+Bang
+Olufsen
+HDMI
+eARC
+OLED
+QLED
+Blu-ray
+Hi-Fi
+
+# constructeurs
+Apple
+Samsung
+Huawei
+Xiaomi
+Oppo
+Vivo
+OnePlus
+Nokia
+Motorola
+Lenovo
+Asus
+Acer
+Dell
+Toshiba
+Panasonic
+Philips
+Sharp
+Hisense
+Realme
+Honor
+Google
+Microsoft
+Intel
+AMD
+Nvidia
+Qualcomm
+Snapdragon
+MediaTek
+Logitech
+Garmin
+Fitbit
+GoPro
+Canon
+Nikon
+Fujifilm
+Olympus
+Leica
+DJI
+
+# services et réseaux
+Facebook
+Messenger
+Instagram
+WhatsApp
+Telegram
+Signal
+Snapchat
+TikTok
+Twitter
+LinkedIn
+Reddit
+Discord
+Twitch
+YouTube
+Netflix
+Spotify
+Deezer
+Disney
+Amazon
+Prime
+Hulu
+Shazam
+Pinterest
+Tumblr
+Viber
+WeChat
+Zoom
+Skype
+Teams
+Slack
+Dropbox
+OneDrive
+iCloud
+Gmail
+Outlook
+Firefox
+Chrome
+Safari
+Edge
+Opera
+Vivaldi
+Brave
+
+# paiement et transport
+PayPal
+Visa
+Mastercard
+Revolut
+Stripe
+Uber
+Lyft
+Airbnb
+Bolt
+Tesla
+Renault
+Peugeot
+Citroën
+Toyota
+Honda
+Hyundai
+Volkswagen
+BMW
+Audi
+Mercedes
+Volvo
+Nissan
+Kia
+Ford
+
+# sport et habillement
+Nike
+Adidas
+Puma
+Reebok
+Asics
+Decathlon
+Zara
+Uniqlo
+Levi
+Converse
+Vans
+
+# boissons et alimentation
+Coca-Cola
+Pepsi
+Nestlé
+Danone
+Nutella
+Lipton
+Nespresso
+Starbucks
+McDonald
+Heineken
+
+# jeu
+PlayStation
+Xbox
+Nintendo
+Switch
+Steam
+Minecraft
+Fortnite
+Roblox
+Pokémon
+Sega
+Ubisoft
+
+# intelligence artificielle
+Claude
+Anthropic
+ChatGPT
+OpenAI
+Gemini
+Copilot
+Midjourney
+Mistral
+Llama
+Whisper

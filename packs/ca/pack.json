@@ -9,6 +9,7 @@
     "typography": "typography.json",
     "places": "places.txt",
     "lexicon": "lexicon.tsv",
-    "bigrams": "bigrams.txt"
+    "bigrams": "bigrams.txt",
+    "brands": "marques.txt"
   }
 }

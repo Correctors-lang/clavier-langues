@@ -8,6 +8,7 @@
     "words": "words.txt",
     "typography": "typography.json",
     "bigrams": "bigrams.txt",
-    "places": "places.txt"
+    "places": "places.txt",
+    "brands": "marques.txt"
   }
 }
