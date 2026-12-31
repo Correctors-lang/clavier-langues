@@ -1,3 +1,8 @@
+# Lexique morphologique — produit par tools/generateurs/build_gl_verbes.py.
+# Sources : FineWeb-2 glg_Latn (ODC-By 1.0) pour les radicaux ; conjugueur écrit
+# pour le clavier (tools/generateurs/conjugueur_gl.py) pour les terminaisons.
+# forme<TAB>lemme<TAB>pos<TAB>genre<TAB>nombre
+# pos: DET NOM ADJ PRO VER AUX ADV PRE CON NUM   genre: m f e -   nombre: s p e -
 abafa	abafar	VER	-	-
 abafaba	abafar	VER	-	-
 abafabades	abafar	VER	-	-
