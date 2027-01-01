@@ -1006,3 +1006,14 @@ babtou
 blédard
 blédarde
 starfullah
+
+# ------------------------------------------- manquants (2027-01-01)
+# « dingueries » n'avait AUCUNE proposition juste : le correcteur n'en
+# connaissait pas le singulier non plus, et sa seule suggestion était la
+# coupure absurde « di guéries ». Mot familier courant, de la même famille
+# que « dingue » (750) et « dingues » (159), qui sont au corpus, et du même
+# registre que « connerie » (356) / « conneries » (467), qui y sont aussi.
+# Le corpus ne l'atteste pas assez pour que le générateur le retienne, et
+# aucune famille ne l'engendre : l'ajout à la main est donc le bon endroit.
+dinguerie
+dingueries
